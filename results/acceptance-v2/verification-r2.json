@@ -1,0 +1,3596 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "source_and_inputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_queue_shape_fix_v2.py",
+      "passed": true
+    },
+    {
+      "name": "source_and_inputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\test_acceptance_queue_shape_fix_v2.py",
+      "passed": true
+    },
+    {
+      "name": "source_and_inputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_queue_v2.py",
+      "passed": true
+    },
+    {
+      "name": "source_and_inputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\cache_binding.json",
+      "passed": true
+    },
+    {
+      "name": "source_and_inputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\..\\data\\processed\\x_panel.npz",
+      "passed": true
+    },
+    {
+      "name": "source_and_inputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\rerun-20261011\\x_noted_cf_rerun.npz",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\alignment_selection_trace.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\audit_clarifications.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\follower_tie_diagnostic.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\output_checksums.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\population.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\reproduction.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\run_manifest.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\shape_paired_comparisons.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\summary.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\tuning.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\back_loaded_shape_aligned_s0_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\back_loaded_shape_aligned_s0_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\back_loaded_shape_aligned_s1_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\back_loaded_shape_aligned_s1_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\back_loaded_shape_aligned_s2_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\back_loaded_shape_aligned_s2_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.15_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l2.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l6.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.1_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_const_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_published_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s0_followers_stress_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.15_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l2.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l6.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.1_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_const_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_published_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s1_followers_stress_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.15_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l2.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l6.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.1_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_const_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_published_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_aligned_s2_followers_stress_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.15_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l2.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l6.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.1_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_const_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_published_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s0_followers_stress_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.15_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l2.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l6.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.1_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_const_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_published_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s1_followers_stress_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.15_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l2.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l6.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.1_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_const_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_published_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.02_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.05_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.2_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_legacy_s2_followers_stress_c0.5_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_shape_aligned_s0_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_shape_aligned_s0_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_shape_aligned_s1_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_shape_aligned_s1_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_shape_aligned_s2_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\corrected_shape_aligned_s2_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\front_loaded_shape_aligned_s0_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\front_loaded_shape_aligned_s0_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\front_loaded_shape_aligned_s1_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\front_loaded_shape_aligned_s1_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\front_loaded_shape_aligned_s2_const_c0.15_l7.json",
+      "passed": true
+    },
+    {
+      "name": "prior_outputs:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\queue\\checkpoints\\front_loaded_shape_aligned_s2_const_c0.1_l0.json",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed0_back_loaded.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed0_corrected.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed0_front_loaded.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed1_back_loaded.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed1_corrected.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed1_front_loaded.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed2_back_loaded.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed2_corrected.npz",
+      "passed": true
+    },
+    {
+      "name": "private_original_score_cache_sha256:WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\queue\\scores_seed2_front_loaded.npz",
+      "passed": true
+    },
+    {
+      "name": "46 aggregate cells",
+      "passed": true
+    },
+    {
+      "name": "archive gate remains failed",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "back_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.15_l7.json:corrected greedy parity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s0_const_c0.1_l0.json:corrected greedy parity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.15_l7.json:corrected greedy parity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s1_const_c0.1_l0.json:corrected greedy parity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.15_l7.json:corrected greedy parity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "corrected_shape_aligned_s2_const_c0.1_l0.json:corrected greedy parity",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s0_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s1_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.15_l7.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly pred_remaining",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly velocity",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly pred_virality_pois_minus_N",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly hoarc",
+      "passed": true
+    },
+    {
+      "name": "front_loaded_shape_aligned_s2_const_c0.1_l0.json:same weekly community_notes_observed",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.1, 0.0):paired point reconstructs",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.15, 7.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.15, 7.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.15, 7.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.15, 7.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.15, 7.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('back_loaded', 'shape_aligned', 'const', 0.15, 7.0):paired point reconstructs",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.02, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.05, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 2.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 6.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.1, 7.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.15, 7.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.2, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'const', 0.5, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.02, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.05, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.2, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_published', 0.5, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.02, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.05, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.2, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'aligned', 'followers_stress', 0.5, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.02, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.05, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 2.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 6.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.1, 7.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.15, 7.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.2, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'const', 0.5, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.02, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.05, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.2, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_published', 0.5, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.02, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.05, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.2, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)random:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)fifo:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)fifo_stale:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)newest_flag:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)followers:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)size_so_far:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)pred_virality:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)hawkes:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)pred_remaining_x_rho:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)greedy_oracle:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'legacy', 'followers_stress', 0.5, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.1, 0.0):paired point reconstructs",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.15, 7.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.15, 7.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.15, 7.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.15, 7.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.15, 7.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('corrected', 'shape_aligned', 'const', 0.15, 7.0):paired point reconstructs",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.1, 0.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.1, 0.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.1, 0.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.1, 0.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.1, 0.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.1, 0.0):paired point reconstructs",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.15, 7.0)pred_remaining:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.15, 7.0)velocity:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.15, 7.0)pred_virality_pois_minus_N:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.15, 7.0)hoarc:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.15, 7.0)community_notes_observed:non-greedy total preserved",
+      "passed": true
+    },
+    {
+      "name": "('front_loaded', 'shape_aligned', 'const', 0.15, 7.0):paired point reconstructs",
+      "passed": true
+    }
+  ],
+  "checker_sha256": "fff1c06fa6ba2fc3517991f5adf82d9e92aa0f3e14af9cf3dde902190dcda72c",
+  "supersedes": "Initial verification.json did not detect shape-mode routing. It remains preserved; current shape evidence is queue-r2.",
+  "scientific_gate": "Full archive promotion still failed. Numerical repair does not validate causal/inference assumptions."
+}

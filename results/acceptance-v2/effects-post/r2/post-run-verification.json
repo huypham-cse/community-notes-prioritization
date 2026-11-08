@@ -1,0 +1,30 @@
+{
+  "all_source_input_hashes_unchanged": true,
+  "checks": {
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\primary_pairs.npz": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261106.pkl": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261106.json": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\execution_manifest.json": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\..\\data\\processed\\x_panel.npz": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_effects_post_v2.py": true,
+    "<WORKSPACE>\\revision-work\\A2-A3-POST-PROTOCOL.md": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_effects_v2.py": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\core.py": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\config.json": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_experiment.py": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_queue.py": true,
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_effects.py": true
+  },
+  "outputs": {
+    "attempt-reconciliation.json": "ad779d908fbb06f0f012e45b8338b1487bea8d1a6775f10fc1e4d7fa89a779d2",
+    "execution_manifest.json": "e44f7cfc0abc2e2e4cd2688ebef3118504147a18f4df6d5225149686f54245b4",
+    "identity-multinomial-sensitivity.json": "82b4b99404fd25ff0d763307a744f13fb37589c74c97cc655459a2c4743d2b88",
+    "monthly-leverage-bounds.json": "bcf3ef67b0b799523b8d5860203c9b991c99262f47545a66c70ea92d7b342f10",
+    "onehour-fit-role.json": "5042a105f746db00016207d035059d151dcf4b7cb168c637868cd323e99ba3e2",
+    "predisplay-onehour.json": "71487e0a4add62cf90e8a7ef827c80bb515b30caa0dc3f30a3c28efc6f5a47e7",
+    "predisplay-status.json": "30e7472e4345fbac94ee8c6b5d5904cf4f46f848f5da737f47397f7e7466a4b8"
+  },
+  "tests_passed": 4,
+  "source_not_modified_after_fit": true,
+  "onehour_model_sha256": "6c137a7ea5ab8c95582a7266bf157154d59843abdbd732ef745aaa6fede7a48a"
+}

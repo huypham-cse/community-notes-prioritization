@@ -1,0 +1,859 @@
+{
+  "scenario": "within_week_oracle",
+  "configuration": {
+    "effect": 0.4,
+    "correction": "oracle",
+    "week_sd": 0.35,
+    "ar": 0.0
+  },
+  "mode": "fixed_design",
+  "replicates": 200,
+  "bootstrap_draws": 399,
+  "mean_max_donor_reuse": 109.0,
+  "matching_construction_bias_treated_policy": {
+    "mean": 0.0,
+    "monte_carlo_se": 0.0,
+    "normal_mc_range": [
+      0.0,
+      0.0
+    ]
+  },
+  "statistics": {
+    "fixed_contribution_week_percentile": {
+      "treated_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.09514043503171471,
+          "monte_carlo_se": 0.6588212949083544,
+          "normal_mc_range": [
+            -1.1961493029886598,
+            1.3864301730520892
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 35.318708776697484,
+          "monte_carlo_se": 0.8364811699112966,
+          "normal_mc_range": [
+            33.67920568367134,
+            36.95821186972363
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.92,
+          "n": 200,
+          "monte_carlo_se": 0.019183326093250873,
+          "wilson95": [
+            0.8740105117328576,
+            0.9501594141102394
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.92,
+          "n": 200,
+          "monte_carlo_se": 0.019183326093250873,
+          "wilson95": [
+            0.8740105117328576,
+            0.9501594141102394
+          ]
+        }
+      },
+      "placebo_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.23368582455262257,
+          "monte_carlo_se": 1.141550239970578,
+          "normal_mc_range": [
+            -2.00375264578971,
+            2.471124294894955
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 56.51621008210157,
+          "monte_carlo_se": 1.787153189033377,
+          "normal_mc_range": [
+            53.01338983159616,
+            60.01903033260699
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.92,
+          "n": 200,
+          "monte_carlo_se": 0.019183326093250873,
+          "wilson95": [
+            0.8740105117328576,
+            0.9501594141102394
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.92,
+          "n": 200,
+          "monte_carlo_se": 0.019183326093250873,
+          "wilson95": [
+            0.8740105117328576,
+            0.9501594141102394
+          ]
+        }
+      },
+      "joint_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.1385453895209082,
+          "monte_carlo_se": 1.292116065417762,
+          "normal_mc_range": [
+            -2.6710928777397216,
+            2.3940020986979054
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 67.70007665843053,
+          "monte_carlo_se": 1.9382115685485435,
+          "normal_mc_range": [
+            63.901181984075386,
+            71.49897133278567
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.915,
+          "n": 200,
+          "monte_carlo_se": 0.019719913792915014,
+          "wilson95": [
+            0.8681041292843459,
+            0.9462542498225237
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.915,
+          "n": 200,
+          "monte_carlo_se": 0.019719913792915014,
+          "wilson95": [
+            0.8681041292843459,
+            0.9462542498225237
+          ]
+        }
+      },
+      "treated_ratio": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.012296538308956361,
+          "monte_carlo_se": 0.006709914123067456,
+          "normal_mc_range": [
+            -0.025447969990168576,
+            0.0008548933722558535
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 0.32588253234730513,
+          "monte_carlo_se": 0.007861238295416325,
+          "normal_mc_range": [
+            0.3104745052882891,
+            0.34129055940632114
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.935,
+          "n": 200,
+          "monte_carlo_se": 0.01743201078476031,
+          "wilson95": [
+            0.8919809207009326,
+            0.9616236453508464
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.935,
+          "n": 200,
+          "monte_carlo_se": 0.01743201078476031,
+          "wilson95": [
+            0.8919809207009326,
+            0.9616236453508464
+          ]
+        }
+      },
+      "placebo_ratio": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.0005605180002706242,
+          "monte_carlo_se": 0.008959986397752065,
+          "normal_mc_range": [
+            -0.01812209133986467,
+            0.017001055339323425
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 0.42288954973507875,
+          "monte_carlo_se": 0.010553849435756664,
+          "normal_mc_range": [
+            0.40220400484099567,
+            0.44357509462916184
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.895,
+          "n": 200,
+          "monte_carlo_se": 0.021676600286945368,
+          "wilson95": [
+            0.8448196800887713,
+            0.9302925120731891
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.895,
+          "n": 200,
+          "monte_carlo_se": 0.021676600286945368,
+          "wilson95": [
+            0.8448196800887713,
+            0.9302925120731891
+          ]
+        }
+      }
+    },
+    "fixed_contribution_iid_identity_percentile": {
+      "treated_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.09514043503171471,
+          "monte_carlo_se": 0.6588212949083544,
+          "normal_mc_range": [
+            -1.1961493029886598,
+            1.3864301730520892
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 38.5544718873166,
+          "monte_carlo_se": 0.7625944907536936,
+          "normal_mc_range": [
+            37.05978668543936,
+            40.04915708919384
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.955,
+          "n": 200,
+          "monte_carlo_se": 0.014658615214269054,
+          "wilson95": [
+            0.9167032959981817,
+            0.9761474569985066
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.955,
+          "n": 200,
+          "monte_carlo_se": 0.014658615214269054,
+          "wilson95": [
+            0.9167032959981817,
+            0.9761474569985066
+          ]
+        }
+      },
+      "placebo_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.23368582455262257,
+          "monte_carlo_se": 1.141550239970578,
+          "normal_mc_range": [
+            -2.00375264578971,
+            2.471124294894955
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 59.879518680669044,
+          "monte_carlo_se": 2.023858654737186,
+          "normal_mc_range": [
+            55.91275571738416,
+            63.84628164395393
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.915,
+          "n": 200,
+          "monte_carlo_se": 0.019719913792915014,
+          "wilson95": [
+            0.8681041292843459,
+            0.9462542498225237
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.915,
+          "n": 200,
+          "monte_carlo_se": 0.019719913792915014,
+          "wilson95": [
+            0.8681041292843459,
+            0.9462542498225237
+          ]
+        }
+      },
+      "joint_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.1385453895209082,
+          "monte_carlo_se": 1.292116065417762,
+          "normal_mc_range": [
+            -2.6710928777397216,
+            2.3940020986979054
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 73.8433907875482,
+          "monte_carlo_se": 2.1508576532375434,
+          "normal_mc_range": [
+            69.62770978720262,
+            78.05907178789379
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.945,
+          "n": 200,
+          "monte_carlo_se": 0.016120638945153514,
+          "wilson95": [
+            0.904213001227693,
+            0.9690146582965407
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.945,
+          "n": 200,
+          "monte_carlo_se": 0.016120638945153514,
+          "wilson95": [
+            0.904213001227693,
+            0.9690146582965407
+          ]
+        }
+      },
+      "treated_ratio": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.012296538308956361,
+          "monte_carlo_se": 0.006709914123067456,
+          "normal_mc_range": [
+            -0.025447969990168576,
+            0.0008548933722558535
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 0.3454048417161077,
+          "monte_carlo_se": 0.007610788240031976,
+          "normal_mc_range": [
+            0.33048769676564504,
+            0.36032198666657034
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.975,
+          "n": 200,
+          "monte_carlo_se": 0.011039701082909813,
+          "wilson95": [
+            0.9428216595933592,
+            0.9892752803482385
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.975,
+          "n": 200,
+          "monte_carlo_se": 0.011039701082909813,
+          "wilson95": [
+            0.9428216595933592,
+            0.9892752803482385
+          ]
+        }
+      },
+      "placebo_ratio": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.0005605180002706242,
+          "monte_carlo_se": 0.008959986397752065,
+          "normal_mc_range": [
+            -0.01812209133986467,
+            0.017001055339323425
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 0.44370383826433524,
+          "monte_carlo_se": 0.010209584533662287,
+          "normal_mc_range": [
+            0.42369305257835715,
+            0.4637146239503133
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.925,
+          "n": 200,
+          "monte_carlo_se": 0.01862458053218917,
+          "wilson95": [
+            0.8799563897637069,
+            0.9540250828156175
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.925,
+          "n": 200,
+          "monte_carlo_se": 0.01862458053218917,
+          "wilson95": [
+            0.8799563897637069,
+            0.9540250828156175
+          ]
+        }
+      }
+    },
+    "target_only_naive_percentile": {
+      "treated_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.09514043503171471,
+          "monte_carlo_se": 0.6588212949083544,
+          "normal_mc_range": [
+            -1.1961493029886598,
+            1.3864301730520892
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 34.412987384009696,
+          "monte_carlo_se": 0.7542685273221821,
+          "normal_mc_range": [
+            32.93462107045822,
+            35.89135369756117
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.935,
+          "n": 200,
+          "monte_carlo_se": 0.01743201078476031,
+          "wilson95": [
+            0.8919809207009326,
+            0.9616236453508464
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.935,
+          "n": 200,
+          "monte_carlo_se": 0.01743201078476031,
+          "wilson95": [
+            0.8919809207009326,
+            0.9616236453508464
+          ]
+        }
+      },
+      "placebo_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.23368582455262257,
+          "monte_carlo_se": 1.141550239970578,
+          "normal_mc_range": [
+            -2.00375264578971,
+            2.471124294894955
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 60.51521801382907,
+          "monte_carlo_se": 2.0947562966760667,
+          "normal_mc_range": [
+            56.40949567234398,
+            64.62094035531416
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.905,
+          "n": 200,
+          "monte_carlo_se": 0.02073342711661533,
+          "wilson95": [
+            0.8563983883518023,
+            0.9383368972826127
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.905,
+          "n": 200,
+          "monte_carlo_se": 0.02073342711661533,
+          "wilson95": [
+            0.8563983883518023,
+            0.9383368972826127
+          ]
+        }
+      },
+      "joint_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.1385453895209082,
+          "monte_carlo_se": 1.292116065417762,
+          "normal_mc_range": [
+            -2.6710928777397216,
+            2.3940020986979054
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 71.3869524641191,
+          "monte_carlo_se": 2.017189658375293,
+          "normal_mc_range": [
+            67.43326073370353,
+            75.34064419453468
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.93,
+          "n": 200,
+          "monte_carlo_se": 0.01804161855266871,
+          "wilson95": [
+            0.8859451911438951,
+            0.9578478281716567
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.93,
+          "n": 200,
+          "monte_carlo_se": 0.01804161855266871,
+          "wilson95": [
+            0.8859451911438951,
+            0.9578478281716567
+          ]
+        }
+      },
+      "treated_ratio": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.012296538308956361,
+          "monte_carlo_se": 0.006709914123067456,
+          "normal_mc_range": [
+            -0.025447969990168576,
+            0.0008548933722558535
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 0.2704903148288833,
+          "monte_carlo_se": 0.007785074793869778,
+          "normal_mc_range": [
+            0.25523156823289855,
+            0.28574906142486806
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.825,
+          "n": 200,
+          "monte_carlo_se": 0.02686773157525585,
+          "wilson95": [
+            0.7663556885175118,
+            0.8713948493372656
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.825,
+          "n": 200,
+          "monte_carlo_se": 0.02686773157525585,
+          "wilson95": [
+            0.7663556885175118,
+            0.8713948493372656
+          ]
+        }
+      },
+      "placebo_ratio": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.0005605180002706242,
+          "monte_carlo_se": 0.008959986397752065,
+          "normal_mc_range": [
+            -0.01812209133986467,
+            0.017001055339323425
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 0.5839223982820996,
+          "monte_carlo_se": 0.01284546615700882,
+          "normal_mc_range": [
+            0.5587452846143622,
+            0.6090995119498369
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.97,
+          "n": 200,
+          "monte_carlo_se": 0.012062338081814825,
+          "wilson95": [
+            0.936105707545482,
+            0.9861796856598883
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.97,
+          "n": 200,
+          "monte_carlo_se": 0.012062338081814825,
+          "wilson95": [
+            0.936105707545482,
+            0.9861796856598883
+          ]
+        }
+      }
+    },
+    "known_DGP_variance_normal_benchmark": {
+      "treated_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.09514043503171471,
+          "monte_carlo_se": 0.6588212949083544,
+          "normal_mc_range": [
+            -1.1961493029886598,
+            1.3864301730520892
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 36.62699542434825,
+          "monte_carlo_se": 5.270729462253358e-16,
+          "normal_mc_range": [
+            36.62699542434825,
+            36.62699542434825
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.945,
+          "n": 200,
+          "monte_carlo_se": 0.016120638945153514,
+          "wilson95": [
+            0.904213001227693,
+            0.9690146582965407
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.945,
+          "n": 200,
+          "monte_carlo_se": 0.016120638945153514,
+          "wilson95": [
+            0.904213001227693,
+            0.9690146582965407
+          ]
+        }
+      },
+      "placebo_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": 0.23368582455262257,
+          "monte_carlo_se": 1.141550239970578,
+          "normal_mc_range": [
+            -2.00375264578971,
+            2.471124294894955
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 69.94680197746575,
+          "monte_carlo_se": 1.027330852467876e-15,
+          "normal_mc_range": [
+            69.94680197746575,
+            69.94680197746575
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.965,
+          "n": 200,
+          "monte_carlo_se": 0.012995191418367032,
+          "wilson95": [
+            0.9295293884777106,
+            0.9829444579914325
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.965,
+          "n": 200,
+          "monte_carlo_se": 0.012995191418367032,
+          "wilson95": [
+            0.9295293884777106,
+            0.9829444579914325
+          ]
+        }
+      },
+      "joint_policy": {
+        "invalid_replicates": {
+          "estimate": 0.0,
+          "n": 200,
+          "monte_carlo_se": 0.0,
+          "wilson95": [
+            0.0,
+            0.018845326377265555
+          ]
+        },
+        "mean_invalid_draw_fraction": 0.0,
+        "bias_to_finite_expected_effect": {
+          "mean": -0.1385453895209082,
+          "monte_carlo_se": 1.292116065417762,
+          "normal_mc_range": [
+            -2.6710928777397216,
+            2.3940020986979054
+          ]
+        },
+        "mean_width_valid": {
+          "mean": 80.54061018881812,
+          "monte_carlo_se": 1.007380781471079e-15,
+          "normal_mc_range": [
+            80.54061018881812,
+            80.54061018881812
+          ]
+        },
+        "coverage_finite_truth_all_runs": {
+          "estimate": 0.965,
+          "n": 200,
+          "monte_carlo_se": 0.012995191418367032,
+          "wilson95": [
+            0.9295293884777106,
+            0.9829444579914325
+          ]
+        },
+        "coverage_finite_truth_valid_only": {
+          "estimate": 0.965,
+          "n": 200,
+          "monte_carlo_se": 0.012995191418367032,
+          "wilson95": [
+            0.9295293884777106,
+            0.9829444579914325
+          ]
+        }
+      }
+    }
+  }
+}

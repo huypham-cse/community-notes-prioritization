@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "tests": [
+    "direct expected-effect reconstruction",
+    "self exclusion",
+    "shared donor coefficient perturbation",
+    "known covariance formula",
+    "analytic population target sanity"
+  ],
+  "population_truth": 6.420528130124239,
+  "large_draw_sanity": 6.492949366249059,
+  "cpu_threads": 1
+}

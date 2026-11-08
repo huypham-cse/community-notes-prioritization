@@ -1,0 +1,112 @@
+{
+  "treated_28": {
+    "original_n": 12366,
+    "retained_n": 12366,
+    "excluded_n": 0,
+    "minimum_other_eligible_donors": 3582,
+    "distance_mean": 0.16629603412228197,
+    "retained_ids_sha256": "26ba89cb2598bef4f44cf6123b19bd48fdf8d7c3edf64faee6f9a054530b1f25",
+    "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "excluded_characteristics": {
+      "n": 0,
+      "age_bins": [],
+      "creation_month_counts": {}
+    }
+  },
+  "placebo_sampler": {
+    "empty_eligible_age_pool": 1357,
+    "candidates_with_age": 87648,
+    "sampled_n": 12366,
+    "ventile_edges": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      11.0,
+      16.0,
+      22.0,
+      29.0,
+      40.0,
+      53.0,
+      72.0,
+      99.0,
+      136.0,
+      193.0,
+      282.0,
+      435.0,
+      774.0
+    ]
+  },
+  "placebo_28": {
+    "original_n": 12366,
+    "retained_n": 12366,
+    "excluded_n": 0,
+    "minimum_other_eligible_donors": 3882,
+    "distance_mean": 0.12862541794433519,
+    "retained_ids_sha256": "aa309c39742cc85e81e941786b35655144629f2b29fe383f81989a6a17b29170",
+    "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "excluded_characteristics": {
+      "n": 0,
+      "age_bins": [],
+      "creation_month_counts": {}
+    }
+  },
+  "treated_7": {
+    "original_n": 12366,
+    "retained_n": 12366,
+    "excluded_n": 0,
+    "minimum_other_eligible_donors": 920,
+    "distance_mean": 0.2430676757390217,
+    "retained_ids_sha256": "26ba89cb2598bef4f44cf6123b19bd48fdf8d7c3edf64faee6f9a054530b1f25",
+    "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "excluded_characteristics": {
+      "n": 0,
+      "age_bins": [],
+      "creation_month_counts": {}
+    }
+  },
+  "placebo_7": {
+    "original_n": 12366,
+    "retained_n": 12366,
+    "excluded_n": 0,
+    "minimum_other_eligible_donors": 1219,
+    "distance_mean": 0.19939536825643261,
+    "retained_ids_sha256": "aa309c39742cc85e81e941786b35655144629f2b29fe383f81989a6a17b29170",
+    "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "excluded_characteristics": {
+      "n": 0,
+      "age_bins": [],
+      "creation_month_counts": {}
+    }
+  },
+  "treated_56": {
+    "original_n": 12366,
+    "retained_n": 12366,
+    "excluded_n": 0,
+    "minimum_other_eligible_donors": 6363,
+    "distance_mean": 0.14105283860669232,
+    "retained_ids_sha256": "26ba89cb2598bef4f44cf6123b19bd48fdf8d7c3edf64faee6f9a054530b1f25",
+    "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "excluded_characteristics": {
+      "n": 0,
+      "age_bins": [],
+      "creation_month_counts": {}
+    }
+  },
+  "placebo_56": {
+    "original_n": 12366,
+    "retained_n": 12366,
+    "excluded_n": 0,
+    "minimum_other_eligible_donors": 6582,
+    "distance_mean": 0.10652709134317076,
+    "retained_ids_sha256": "aa309c39742cc85e81e941786b35655144629f2b29fe383f81989a6a17b29170",
+    "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "excluded_characteristics": {
+      "n": 0,
+      "age_bins": [],
+      "creation_month_counts": {}
+    }
+  }
+}

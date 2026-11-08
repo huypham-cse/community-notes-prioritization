@@ -1,0 +1,80 @@
+{
+  "status": "before_any_new_fit",
+  "sources_inputs": {
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_loss_screen_v8.py": "0467dfeddaab40517514c091421ae0ecd703770cca8ad925199b73bdf58cc85c",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\test_research_loss_screen_v8.py": "e9b0ebcd484cb397f2826ff6e6008c082c803523a10eced37a1c438db522072e",
+    "revision-work\\EXECUTION-v8\\LOSS-SCREEN-PROTOCOL.md": "3648841ad9298ec6603339ff87f7f64dedf32bbb016c47e6c9ed4ca177ca78c6",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\core.py": "ffbc41b14235950790efe5c7280d68b9d7c7b31658fdcaa353f9b63768fd8912",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\config.json": "b8a43b5e705761fb4c3b5c75fb51f9822fe463cd55713d763f9f1a298b46dd01",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_queue.py": "c42725305a21e12d9a8f70d745adedba12011cbc2dbae3ed753472666e641fb8",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_experiment.py": "9352b90839ec09bb4cbc8808e1bc8933398a096186ede51e3cb7ed14df40dec5",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_recovery_v5.py": "ae740bb3935095d8f842464850f62eb87853ee049cf8006caa742b678c25934a",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_queue_features_v6.py": "38721a38b623520227ad7c5e66291aed435ac0184ab3c74a108cd15fdebdf2b3",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_queue_v2.py": "fd93a26ac9ede4142d22c6d9410fac90b40301e83e9a4a142153d7eb4c966997",
+    "WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\research_queue_stress_v5.py": "7cdc0e004c3d0ac06e67d42e2ad38d3164156cd4e8e516fe01567df7b4b212b1"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budgets": [
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "models": [
+    "log_squared",
+    "raw_poisson"
+  ],
+  "evaluation_bin": 32,
+  "strict_training_outcome_end_before_epoch": 1704067200,
+  "data_cutoff_is_not_an_untouched_holdout": true,
+  "protocol_scope": "exploratory retrospective fixed-age loss screen",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+        "version": "0.3.34.106.0",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ]
+  },
+  "new_models_planned": 6,
+  "no_queue_or_stage2_execution": true
+}

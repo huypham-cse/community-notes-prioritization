@@ -1,0 +1,462 @@
+{
+  "role": {
+    "primary_correction_n": 32074,
+    "retained_onehour_n": 31975,
+    "excluded_late_flag_n": 99,
+    "age_rows_n": 127900,
+    "primary_correction_ids_hash": "d57f6f2f78b1e9f396b2c803f5cbd9963a744b9ad93d0afa31e42794f5f83ffc",
+    "retained_ids_hash": "ff098f7a4ccb115185d6e48524ff987e05e77c27688d7cad58f5a75b04458d29",
+    "ages_sha256": "00bdbdc8f01f03f2e49101687a1be90cb6807f22955e6f2cecd19b7ce798d0ac",
+    "age_seed": 20261117,
+    "model_seed": 3,
+    "status": "before_fit"
+  },
+  "diagnostics": {
+    "4": {
+      "treated": {
+        "original_n": 12366,
+        "target_age_flag_eligible_n": 12366,
+        "matching_support": {
+          "original_n": 12366,
+          "retained_n": 12366,
+          "excluded_n": 0,
+          "minimum_other_eligible_donors": 2150,
+          "distance_mean": 0.17439817781335712,
+          "retained_ids_sha256": "26ba89cb2598bef4f44cf6123b19bd48fdf8d7c3edf64faee6f9a054530b1f25",
+          "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "excluded_characteristics": {
+            "n": 0,
+            "age_bins": [],
+            "creation_month_counts": {}
+          }
+        },
+        "retained": {
+          "n": 12366,
+          "mean_age_h": 12.3810245835355,
+          "mean_log1p_followers": 11.559268930377266,
+          "mean_first_hour_count": 157.3710981724082,
+          "month_counts": {
+            "2024-01": 2301,
+            "2024-02": 1772,
+            "2024-03": 2660,
+            "2024-04": 2593,
+            "2024-05": 2371,
+            "2024-06": 669
+          }
+        },
+        "target_ineligible": {
+          "n": 0
+        },
+        "donor_unsupported": {
+          "n": 0
+        },
+        "full_global_k": 1237,
+        "retained_global_R_selected_n": 1237,
+        "retained_global_velocity_selected_n": 1237,
+        "scope": "one-hour pre-display diagnostic; same frozen primary selection and denominator on retained subset; no effect identification",
+        "raw_donor_mean": {
+          "n": 12366,
+          "negative_predictions": 0,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 75.22917677502831,
+          "mean_prediction": 61.05936842956494,
+          "mean_residual": -14.169808345463368,
+          "mae": 30.5908337376678,
+          "rmse": 107.00095663500888,
+          "aggregate_reduction_ratio": -0.2320660810930096,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": 6.727405012126112
+        },
+        "onehour_gbm_corrected": {
+          "n": 12366,
+          "negative_predictions": 178,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 75.22917677502831,
+          "mean_prediction": 75.28814778267551,
+          "mean_residual": 0.05897100764721064,
+          "mae": 15.490149713825128,
+          "rmse": 61.126110651293686,
+          "aggregate_reduction_ratio": 0.0007832707987110344,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": 0.13015382377299156
+        },
+        "target_raw_forecast_calibration": {
+          "n": 12366,
+          "negative_predictions": 9,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 75.22917677502831,
+          "mean_prediction": 77.71680020582664,
+          "mean_residual": 2.48762343079835,
+          "mae": 16.161234379098516,
+          "rmse": 66.28747539875816,
+          "aggregate_reduction_ratio": 0.03200882465837607,
+          "ratio_status": "supported"
+        },
+        "donor_raw_forecast_calibration": {
+          "n": 247320,
+          "negative_predictions": 137,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 61.059368429564934,
+          "mean_prediction": 63.488020852716076,
+          "mean_residual": 2.42865242315114,
+          "mae": 12.840618877109055,
+          "rmse": 56.83603057992012,
+          "aggregate_reduction_ratio": 0.03825371133847905,
+          "ratio_status": "supported"
+        }
+      },
+      "placebo": {
+        "original_n": 12366,
+        "target_age_flag_eligible_n": 11436,
+        "matching_support": {
+          "original_n": 11436,
+          "retained_n": 11436,
+          "excluded_n": 0,
+          "minimum_other_eligible_donors": 2318,
+          "distance_mean": 0.13196572838196804,
+          "retained_ids_sha256": "1a173e2c38e9ecaabc908c4ee8eb0a551606cd93b72fadabd7a8fc11ce999c9c",
+          "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "excluded_characteristics": {
+            "n": 0,
+            "age_bins": [],
+            "creation_month_counts": {}
+          }
+        },
+        "retained": {
+          "n": 11436,
+          "mean_age_h": 17.634072228051767,
+          "mean_log1p_followers": 11.426564622844193,
+          "mean_first_hour_count": 194.07869884575027,
+          "month_counts": {
+            "2024-01": 2260,
+            "2024-02": 1689,
+            "2024-03": 2222,
+            "2024-04": 2171,
+            "2024-05": 2286,
+            "2024-06": 808
+          }
+        },
+        "target_ineligible": {
+          "n": 930,
+          "mean_age_h": 15.40241935483871,
+          "mean_log1p_followers": 11.661974725360457,
+          "mean_first_hour_count": 191.96989247311828,
+          "month_counts": {
+            "2024-01": 199,
+            "2024-02": 120,
+            "2024-03": 183,
+            "2024-04": 190,
+            "2024-05": 188,
+            "2024-06": 50
+          }
+        },
+        "donor_unsupported": {
+          "n": 0
+        },
+        "full_global_k": 1237,
+        "retained_global_R_selected_n": 1078,
+        "retained_global_velocity_selected_n": 1072,
+        "scope": "one-hour pre-display diagnostic; same frozen primary selection and denominator on retained subset; no effect identification",
+        "raw_donor_mean": {
+          "n": 11436,
+          "negative_predictions": 0,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 48.72892619797132,
+          "mean_prediction": 42.805237845400484,
+          "mean_residual": -5.923688352570829,
+          "mae": 18.848548443511717,
+          "rmse": 98.1379066073547,
+          "aggregate_reduction_ratio": -0.13838699773063737,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": 5.646523848019402
+        },
+        "onehour_gbm_corrected": {
+          "n": 11436,
+          "negative_predictions": 529,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 48.72892619797132,
+          "mean_prediction": 47.89275259635445,
+          "mean_residual": -0.8361736016168653,
+          "mae": 10.229988936897687,
+          "rmse": 71.80348714391114,
+          "aggregate_reduction_ratio": -0.017459293030497352,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": 0.41297601779386583
+        },
+        "target_raw_forecast_calibration": {
+          "n": 11436,
+          "negative_predictions": 10,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 48.72892619797132,
+          "mean_prediction": 50.116840939486956,
+          "mean_residual": 1.3879147415156305,
+          "mae": 10.704535540936387,
+          "rmse": 75.94268062676105,
+          "aggregate_reduction_ratio": 0.027693579952324875,
+          "ratio_status": "supported"
+        },
+        "donor_raw_forecast_calibration": {
+          "n": 228720,
+          "negative_predictions": 208,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 42.80523784540049,
+          "mean_prediction": 45.02932618853298,
+          "mean_residual": 2.224088343132496,
+          "mae": 9.282250477831747,
+          "rmse": 52.30338160642505,
+          "aggregate_reduction_ratio": 0.049391996980378425,
+          "ratio_status": "supported"
+        }
+      },
+      "treated_minus_placebo": {
+        "raw_donor_mean": {
+          "mean_residual_difference": -8.246119992892538,
+          "partial_fixed_policy_contrast_difference": 1.0808811641067093,
+          "scope": "different retained group populations; descriptive residual contrast; no confidence interval"
+        },
+        "onehour_gbm_corrected": {
+          "mean_residual_difference": 0.8951446092640759,
+          "partial_fixed_policy_contrast_difference": -0.2828221940208743,
+          "scope": "different retained group populations; descriptive residual contrast; no confidence interval"
+        }
+      }
+    },
+    "8": {
+      "treated": {
+        "original_n": 12366,
+        "target_age_flag_eligible_n": 12078,
+        "matching_support": {
+          "original_n": 12078,
+          "retained_n": 12078,
+          "excluded_n": 0,
+          "minimum_other_eligible_donors": 626,
+          "distance_mean": 0.18112452742637544,
+          "retained_ids_sha256": "6473d2e4a922efdda89810eca3b38d08b23c8db21f9d3c0e1d4dcc899112f388",
+          "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "excluded_characteristics": {
+            "n": 0,
+            "age_bins": [],
+            "creation_month_counts": {}
+          }
+        },
+        "retained": {
+          "n": 12078,
+          "mean_age_h": 11.562054975989403,
+          "mean_log1p_followers": 11.542543903690419,
+          "mean_first_hour_count": 154.83349892366286,
+          "month_counts": {
+            "2024-01": 2120,
+            "2024-02": 1741,
+            "2024-03": 2638,
+            "2024-04": 2579,
+            "2024-05": 2340,
+            "2024-06": 660
+          }
+        },
+        "target_ineligible": {
+          "n": 288,
+          "mean_age_h": 3.7890625,
+          "mean_log1p_followers": 12.26067473705692,
+          "mean_first_hour_count": 263.7916666666667,
+          "month_counts": {
+            "2024-01": 181,
+            "2024-02": 31,
+            "2024-03": 22,
+            "2024-04": 14,
+            "2024-05": 31,
+            "2024-06": 9
+          }
+        },
+        "donor_unsupported": {
+          "n": 0
+        },
+        "full_global_k": 1237,
+        "retained_global_R_selected_n": 1167,
+        "retained_global_velocity_selected_n": 1161,
+        "scope": "one-hour pre-display diagnostic; same frozen primary selection and denominator on retained subset; no effect identification",
+        "raw_donor_mean": {
+          "n": 12078,
+          "negative_predictions": 0,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 83.2260307998013,
+          "mean_prediction": 63.69428299387316,
+          "mean_residual": -19.531747805928134,
+          "mae": 36.13509273058454,
+          "rmse": 137.7847771862598,
+          "aggregate_reduction_ratio": -0.3066483660363509,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": 7.734599838318513
+        },
+        "onehour_gbm_corrected": {
+          "n": 12078,
+          "negative_predictions": 144,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 83.2260307998013,
+          "mean_prediction": 80.98916987411235,
+          "mean_residual": -2.2368609256889482,
+          "mae": 18.91959801157203,
+          "rmse": 93.55052556851837,
+          "aggregate_reduction_ratio": -0.027619259824071193,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": 0.5718663004144293
+        },
+        "target_raw_forecast_calibration": {
+          "n": 12078,
+          "negative_predictions": 11,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 83.2260307998013,
+          "mean_prediction": 83.06873516488893,
+          "mean_residual": -0.15729563491236864,
+          "mae": 19.57619679051893,
+          "rmse": 97.21416212934014,
+          "aggregate_reduction_ratio": -0.001893560009071302,
+          "ratio_status": "supported"
+        },
+        "donor_raw_forecast_calibration": {
+          "n": 241560,
+          "negative_predictions": 104,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 63.69428299387316,
+          "mean_prediction": 65.77384828464974,
+          "mean_residual": 2.07956529077658,
+          "mae": 14.072174970862608,
+          "rmse": 67.38175257078127,
+          "aggregate_reduction_ratio": 0.03161690162595986,
+          "ratio_status": "supported"
+        }
+      },
+      "placebo": {
+        "original_n": 12366,
+        "target_age_flag_eligible_n": 10477,
+        "matching_support": {
+          "original_n": 10477,
+          "retained_n": 10477,
+          "excluded_n": 0,
+          "minimum_other_eligible_donors": 1001,
+          "distance_mean": 0.13434624496423003,
+          "retained_ids_sha256": "8d1d93081905337347749743a25472294975927db59fbdfb37c9e6399142b22f",
+          "excluded_ids_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "excluded_characteristics": {
+            "n": 0,
+            "age_bins": [],
+            "creation_month_counts": {}
+          }
+        },
+        "retained": {
+          "n": 10477,
+          "mean_age_h": 16.943710031497567,
+          "mean_log1p_followers": 11.417417510965992,
+          "mean_first_hour_count": 191.27937386656487,
+          "month_counts": {
+            "2024-01": 2045,
+            "2024-02": 1540,
+            "2024-03": 2055,
+            "2024-04": 2002,
+            "2024-05": 2092,
+            "2024-06": 743
+          }
+        },
+        "target_ineligible": {
+          "n": 1889,
+          "mean_age_h": 13.818025410269984,
+          "mean_log1p_followers": 11.59319547858165,
+          "mean_first_hour_count": 208.566437268396,
+          "month_counts": {
+            "2024-01": 414,
+            "2024-02": 269,
+            "2024-03": 350,
+            "2024-04": 359,
+            "2024-05": 382,
+            "2024-06": 115
+          }
+        },
+        "donor_unsupported": {
+          "n": 0
+        },
+        "full_global_k": 1237,
+        "retained_global_R_selected_n": 897,
+        "retained_global_velocity_selected_n": 892,
+        "scope": "one-hour pre-display diagnostic; same frozen primary selection and denominator on retained subset; no effect identification",
+        "raw_donor_mean": {
+          "n": 10477,
+          "negative_predictions": 0,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 49.02958862269734,
+          "mean_prediction": 43.4688842225828,
+          "mean_residual": -5.5607044001145365,
+          "mae": 18.96201202634342,
+          "rmse": 89.82848255977655,
+          "aggregate_reduction_ratio": -0.12792378961559955,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": 5.303597413096201
+        },
+        "onehour_gbm_corrected": {
+          "n": 10477,
+          "negative_predictions": 487,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 49.02958862269734,
+          "mean_prediction": 48.41330759375897,
+          "mean_residual": -0.6162810289383647,
+          "mae": 10.25080350674305,
+          "rmse": 62.15999446527452,
+          "aggregate_reduction_ratio": -0.012729579108902081,
+          "ratio_status": "supported",
+          "partial_cohort_fixed_global_policy_contrast": -0.2248581793735785
+        },
+        "target_raw_forecast_calibration": {
+          "n": 10477,
+          "negative_predictions": 13,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 49.02958862269734,
+          "mean_prediction": 50.432857817737656,
+          "mean_residual": 1.403269195040314,
+          "mae": 10.824141683054178,
+          "rmse": 69.15221101900582,
+          "aggregate_reduction_ratio": 0.02782450282931959,
+          "ratio_status": "supported"
+        },
+        "donor_raw_forecast_calibration": {
+          "n": 209540,
+          "negative_predictions": 152,
+          "nonfinite_predictions": 0,
+          "status": "finite",
+          "mean_observed": 43.4688842225828,
+          "mean_prediction": 45.48843444656148,
+          "mean_residual": 2.019550223978679,
+          "mae": 9.54297403797933,
+          "rmse": 54.35835119966167,
+          "aggregate_reduction_ratio": 0.044397004393527534,
+          "ratio_status": "supported"
+        }
+      },
+      "treated_minus_placebo": {
+        "raw_donor_mean": {
+          "mean_residual_difference": -13.971043405813598,
+          "partial_fixed_policy_contrast_difference": 2.431002425222312,
+          "scope": "different retained group populations; descriptive residual contrast; no confidence interval"
+        },
+        "onehour_gbm_corrected": {
+          "mean_residual_difference": -1.6205798967505836,
+          "partial_fixed_policy_contrast_difference": 0.7967244797880078,
+          "scope": "different retained group populations; descriptive residual contrast; no confidence interval"
+        }
+      }
+    }
+  },
+  "scope": "exploratory pre-display outcome diagnostic; no treatment-effect identification"
+}

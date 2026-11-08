@@ -1,0 +1,14 @@
+{
+  "monthly-leverage-bounds.json": {
+    "byte_identical": true,
+    "sha256": "bcf3ef67b0b799523b8d5860203c9b991c99262f47545a66c70ea92d7b342f10"
+  },
+  "identity-multinomial-sensitivity.json": {
+    "byte_identical": true,
+    "sha256": "82b4b99404fd25ff0d763307a744f13fb37589c74c97cc655459a2c4743d2b88"
+  },
+  "attempt1_onehour_model_sha256": "6c137a7ea5ab8c95582a7266bf157154d59843abdbd732ef745aaa6fede7a48a",
+  "r2_onehour_model_sha256": "6c137a7ea5ab8c95582a7266bf157154d59843abdbd732ef745aaa6fede7a48a",
+  "attempt1_source_reconstructed_exact_sha256": "3516f2cf1cfb6bd9c5cc2153fa6a3fe5323ac56d1333f3eecc3f6c79547caea4",
+  "onehour_models_byte_identical": true
+}

@@ -1,0 +1,6 @@
+fixed 1 0 72
+fixed 2 0 152
+fixed 4 0 224
+fixed 8 0 291
+fixed 16 0 360
+fixed 24 0 425

@@ -1,0 +1,42 @@
+{
+  "signature": "f1398bc99ffa806bc84b9e9549374cfd4ced21f413fb9aa063fc345030938f3a",
+  "source_hashes": {
+    "artifact\\code\\..\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "artifact\\code\\acceptance_effects_v2.py": "a47852cb968975f193eac5144beabaf0ab4dde279c4f8d18c5699b9fe58cb84a",
+    "artifact\\code\\core.py": "ffbc41b14235950790efe5c7280d68b9d7c7b31658fdcaa353f9b63768fd8912",
+    "artifact\\code\\config.json": "b8a43b5e705761fb4c3b5c75fb51f9822fe463cd55713d763f9f1a298b46dd01",
+    "artifact\\code\\x_effects.py": "a794de3de252c1d9d91bf27b678b30f9c88f1e69cfd47e540c44bc196917922a",
+    "artifact\\code\\x_queue.py": "c42725305a21e12d9a8f70d745adedba12011cbc2dbae3ed753472666e641fb8",
+    "artifact\\code\\x_experiment.py": "9352b90839ec09bb4cbc8808e1bc8933398a096186ede51e3cb7ed14df40dec5",
+    "artifact\\code\\revision_joint.py": "4860306564c0526caecfaafe947837a7960457eb551353c80ea7f654cf48af71",
+    "<WORKSPACE>\\revision-work\\V2-NEXT-EXPERIMENT-PROTOCOL.md": "4d36294a30980079d5bae0d501cd604db86eb6faf9a29f2f68f124733679301f",
+    "<WORKSPACE>\\revision-work\\A2-A3-EXECUTION.md": "fc9093d25a14fd0e52ad76a01f890db15828c44f5bddb1d5c3b01745399851da"
+  },
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1",
+  "seeds": [
+    20261106,
+    20261111,
+    20261112,
+    20261113,
+    20261114,
+    20261115
+  ],
+  "historical_eligible_n": 80186,
+  "evaluation_untreated_n": 89005,
+  "evaluation_treated_before_support_n": 12366,
+  "historical_ids_sha256": "fe5b3b261d5f3630afc761806794c881e5bcad95af8f0c1ee8d0c2fa5cde861a",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "scipy": "1.18.1",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "original_figures_and_manuscript": "not read as outputs; never written",
+  "status": "pre_fit"
+}

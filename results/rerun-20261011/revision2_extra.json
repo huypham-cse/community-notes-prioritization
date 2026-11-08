@@ -1,0 +1,122 @@
+{
+ "n": 26523,
+ "rho_refreshed": 0.5073889275491066,
+ "deciles_refreshed": [
+  0.5255146955703272,
+  0.513881283486041,
+  0.49185778246841616,
+  0.4652255188028046,
+  0.41841093056581946,
+  0.2967879623129366,
+  0.1672898047456488
+ ],
+ "bounded": {
+  "n_negative": 183,
+  "rho": 0.5077838089927179,
+  "deciles": [
+   0.5255146955703272,
+   0.5141663491711808,
+   0.49213383745436867,
+   0.46544448045769593,
+   0.4188045927576425,
+   0.2987253670348585,
+   0.18101388830982346
+  ],
+  "rho_excluding_negative": 0.5081061965093672
+ },
+ "topic_matched": {
+  "strata": "politics x science cells, log account age added to matching features",
+  "rho": 0.5180370240857926,
+  "deciles": [
+   0.536698797495875,
+   0.5239198631828184,
+   0.49876687326377445,
+   0.47969681986320445,
+   0.41970058802307786,
+   0.2949051756203558,
+   0.1813333468080942
+  ],
+  "balance": {
+   "politics": {
+    "smd_main": -0.21132702193761155,
+    "smd_topic_matched": 0.0
+   },
+   "science": {
+    "smd_main": 0.13654104730953823,
+    "smd_topic_matched": 0.0
+   },
+   "log_account_age": {
+    "smd_main": -0.12804663485169232,
+    "smd_topic_matched": -0.019155577892306548
+   }
+  },
+  "n_fallback_bins": 0
+ },
+ "benchmark": {
+  "groups": {
+   "followers": {
+    "rho_without": 0.4974290656123298,
+    "b_G": 0.019817823227107012
+   },
+   "recent_trajectory": {
+    "rho_without": 0.5127399276931663,
+    "b_G": -0.010981815355250557
+   },
+   "long_trajectory": {
+    "rho_without": 0.5092519131192269,
+    "b_G": -0.0037962156550859216
+   },
+   "add_topic_and_age": {
+    "rho_with": 0.5180370240857926,
+    "b_G": -0.022093183644424252
+   }
+  },
+  "tipping_b": 0.5073889275491066,
+  "max_abs_b_G": 0.022093183644424252,
+  "tipping_over_max": 22.96585841656906,
+  "definition": "b_G is the relative change in the mean corrected counterfactual when an observed covariate group is dropped from (or, for topic and age, added to) matching. A hidden confounder as strong as the strongest observed group would move the counterfactual mean by about b_G; erasing the effect needs b = tipping_b."
+ },
+ "aipw_block": [
+  {
+   "clip": 0.01,
+   "rho": 0.5161962641749605,
+   "block_interval": [
+    0.36759309407324464,
+    0.5977843065839654
+   ],
+   "n_blocks": 89,
+   "scope": "nuisance models fixed; creation-week blocks resampled jointly for treated and controls"
+  },
+  {
+   "clip": 0.025,
+   "rho": 0.515140669081873,
+   "block_interval": [
+    0.365917984694941,
+    0.5970186781403235
+   ],
+   "n_blocks": 89,
+   "scope": "nuisance models fixed; creation-week blocks resampled jointly for treated and controls"
+  },
+  {
+   "clip": 0.05,
+   "rho": 0.5068713647471357,
+   "block_interval": [
+    0.3523032387173249,
+    0.5906668271786125
+   ],
+   "n_blocks": 89,
+   "scope": "nuisance models fixed; creation-week blocks resampled jointly for treated and controls"
+  }
+ ],
+ "provenance": {
+  "seed": 20261915,
+  "script_sha256": "538a1bf35e0719bdbbeded214fa00d96da243c12ed4a47e110b6e00e8c4a0856",
+  "versions": {
+   "python": "3.12.3",
+   "numpy": "2.5.3",
+   "sklearn": "1.9.1"
+  },
+  "panel_sha256": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+  "runtime_s": 34
+ }
+}

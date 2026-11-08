@@ -1,0 +1,91 @@
+{
+  "draws": 2000,
+  "seed": 20261118,
+  "union_actual_identity_n": 95544,
+  "scope": "fixed-estimator identity multinomial sensitivity; not confidence intervals; not creation-week inference",
+  "individual": {
+    "log_gbm/treated": {
+      "point": 36.49023057621767,
+      "percentile_sensitivity_range": [
+        -2.2254312811029586,
+        74.95089614084107
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    },
+    "log_gbm/placebo": {
+      "point": -9.540926049573546,
+      "percentile_sensitivity_range": [
+        -24.86007608120086,
+        5.575477259921094
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    },
+    "linear/treated": {
+      "point": -33.60812611561763,
+      "percentile_sensitivity_range": [
+        -203.8812406728592,
+        109.74573215745393
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    },
+    "linear/placebo": {
+      "point": -21.161022682963576,
+      "percentile_sensitivity_range": [
+        -85.96206519777884,
+        20.8927033122157
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    },
+    "poisson/treated": {
+      "point": 46.146042896653974,
+      "percentile_sensitivity_range": [
+        6.639833059410845,
+        85.40707428516514
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    },
+    "poisson/placebo": {
+      "point": -11.190888968969213,
+      "percentile_sensitivity_range": [
+        -26.616643570447003,
+        4.285013973276004
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    }
+  },
+  "treated_minus_placebo": {
+    "log_gbm": {
+      "point": 46.03115662579121,
+      "percentile_sensitivity_range": [
+        5.610213732512748,
+        87.4594569121377
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    },
+    "linear": {
+      "point": -12.447103432654053,
+      "percentile_sensitivity_range": [
+        -196.1473901334824,
+        153.16276371895083
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    },
+    "poisson": {
+      "point": 57.336931865623185,
+      "percentile_sensitivity_range": [
+        17.022459040841177,
+        99.45984768061652
+      ],
+      "invalid_draws": 0,
+      "status": "supported"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+models 18
+treated 26523 54
+placebo 26523 90
+noted_plain 0.462 [0.4499637801193528, 0.4748473538314265] {'random': 0.001, 'followers': 0.168, 'size_so_far': 0.549, 'pred_virality': 0.598, 'pred_virality_pois_minus_N': -0.048, 'velocity': 0.614, 'pred_remaining': 0.659}
+noted_scaled 0.474 [0.4621224798094608, 0.4861698159676843] {'random': 0.0, 'followers': 0.17, 'size_so_far': 0.558, 'pred_virality': 0.611, 'pred_virality_pois_minus_N': -0.037, 'velocity': 0.631, 'pred_remaining': 0.675}
+noted_biascorr 0.511 [0.49969013345934254, 0.5219843972391398] {'random': -0.002, 'followers': 0.176, 'size_so_far': 0.576, 'pred_virality': 0.647, 'pred_virality_pois_minus_N': 0.031, 'velocity': 0.742, 'pred_remaining': 0.759}
+placebo_plain -0.057 [-0.08139200634864553, -0.03183861003152466] {'random': -0.003, 'followers': 0.085, 'size_so_far': 0.16, 'pred_virality': 0.157, 'pred_virality_pois_minus_N': -0.162, 'velocity': 0.086, 'pred_remaining': 0.131}
+placebo_scaled -0.045 [-0.0666898857645589, -0.021221217949036645] {'random': -0.003, 'followers': 0.085, 'size_so_far': 0.164, 'pred_virality': 0.162, 'pred_virality_pois_minus_N': -0.159, 'velocity': 0.095, 'pred_remaining': 0.139}
+placebo_biascorr -0.01 [-0.030143676318389878, 0.010733431607121827] {'random': 0.008, 'followers': 0.065, 'size_so_far': 0.121, 'pred_virality': 0.134, 'pred_virality_pois_minus_N': -0.045, 'velocity': 0.187, 'pred_remaining': 0.189}
+done 199

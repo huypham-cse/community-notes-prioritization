@@ -1,0 +1,18 @@
+{
+ "negative_delay_events_dropped": 802,
+ "duplicate_user_events_dropped": 11499,
+ "duplicates_across_sets": 169,
+ "per_set": {
+  "twitter15": 1490,
+  "twitter16": 818
+ },
+ "unique_cascades": 2139,
+ "events": 890144,
+ "label_counts": {
+  "false": 575,
+  "true": 579,
+  "unverified": 406,
+  "non-rumor": 579
+ },
+ "mean_share_of_events_attached_to_root": 0.7666405832808428
+}

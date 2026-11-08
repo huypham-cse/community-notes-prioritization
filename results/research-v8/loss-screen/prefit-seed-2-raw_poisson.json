@@ -1,0 +1,40 @@
+{
+  "seed": 2,
+  "sampling_rng_seed": 20261007,
+  "n_training_rows": 320744,
+  "array_hashes": {
+    "rows": "35027c415195235cc9fa8750361888bac58dd8ca78020ba9b41be223fea51555",
+    "ages": "f14b60714abb0e7d823f6ee36d8fe449a4ba31edfb5f88031259197818b8d865",
+    "features": "1947da61016f6f796adedbecaafabc2e52b03ef1a12b7c4b442b312a028c27d5",
+    "true_R": "088414536298cd1585da9f20bf9061e4fc8fd003025b36fbf5bde49d14915799"
+  },
+  "features": "original columns1/3:log(age_hours),log1p(last_hour_reposts)",
+  "negative_flag_handling": "Inherited age lower bound clipped to1..143; counts reported rather than removed.",
+  "model": "raw_poisson",
+  "params": {
+    "categorical_features": "from_dtype",
+    "early_stopping": "auto",
+    "interaction_cst": null,
+    "l2_regularization": 0.0,
+    "learning_rate": 0.08,
+    "loss": "poisson",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 200,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 50,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 2,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "fit_target_sha256": "088414536298cd1585da9f20bf9061e4fc8fd003025b36fbf5bde49d14915799",
+  "target": "raw R",
+  "stage": "before_fit"
+}

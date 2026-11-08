@@ -1,0 +1,57 @@
+{
+  "seed": 20261117,
+  "landmarks_hours": [
+    2,
+    6,
+    12
+  ],
+  "window_hours": 0.25,
+  "features": [
+    "log_count",
+    "log_age",
+    "log_last_15min",
+    "log_last_hour",
+    "log_last_6h",
+    "log_first_15min",
+    "log_first_hour",
+    "log_bins_since_last_repost",
+    "half_count_fraction",
+    "log_time_since_first_flag",
+    "creation_days_since_2024",
+    "creation_hour_UTC_sin",
+    "creation_hour_UTC_cos"
+  ],
+  "model": {
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 100,
+    "learning_rate": 0.08,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 20261117
+  },
+  "folds": 5,
+  "fold_unit": "Actual post identity, same fold across all landmark rows",
+  "row_count": 136797,
+  "unique_posts": 70133,
+  "identity_sha256": "a8f6eab482d8b7edc3471e787f8e838836a3c2896b9964549a97558746ef6fc8",
+  "fold_assignment_sha256": "47accefeab9de668f883b2a93ede063d147d116a3bacec81268f9a4248a3521f",
+  "binding": {
+    "artifact/code/acceptance_overlap_v2.py": "a98f775bbe1840900c43279b5ec6c98e558d950f46f67279c24f546aedf9b2fb",
+    "artifact/data/raw/chuai_osf/tweet_feature_data.parquet": "6c81609c4c9c007db88e91880e9b5821753601a142a0c212e247bc2933f9aec8",
+    "artifact/data/raw/chuai_osf/note_feature_data.parquet": "7cdb5ad9d8c4766c6a56f40e343edeb5c5d64d19c4f5a70673e2cabba329ba35",
+    "artifact/data/raw/chuai_osf/retweet_ts_quarter_hour_data.parquet": "27ceaf5f30b3ef1ba060f04d0b5f51983a26bff7dba7a2f68082fef6f0fb5d76"
+  },
+  "timing_audit": {
+    "raw_rollout_posts": 237746,
+    "rollout_posts_created_2024": 118975,
+    "eval_unknown_helpful_time_posts": 6,
+    "eval_invalid_first_display_time_posts": 0,
+    "eval_missing_or_negative_flag_posts": 3324,
+    "candidate_union": 70816,
+    "selection": "Any misleading-class flag by at least one landmark; no ANY prior helpful display at that landmark. No never-displayed future-status selection.",
+    "unknown_timing_policy": "Exclude posts with any note reported ever helpful but missing its first-helpful timestamp; chronology otherwise unknowable. This is a data-availability restriction."
+  },
+  "outcome": "First ANY helpful note display in(s,s+15min] vs no display in that window, conditional on flag bys and no display<=s.",
+  "scope": "Assignment/overlap feasibility only; later-display controls are natural-course deferral, not sustained no-note controls. No treatment-effect estimation."
+}

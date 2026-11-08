@@ -1,0 +1,28 @@
+{
+  "source_hashes": {
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\primary_pairs.npz": "02f539465c59aa8bd456b2b3b12b6c4937315915d6a1bc933b4a2b7567540666",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\work\\acceptance-v2\\effects-r3\\models-20261106.pkl": "a0e6e534411412d655cbb627e5323cafe49c5fcadd47078a8c81821f9eb0d76c",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\roles-20261106.json": "b0ed3fd47ead401dbaf2f9f31320c536623509df0122bd003380f6ce363e5fa0",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\results\\acceptance-v2\\effects\\execution_manifest.json": "a611c3c3e9402b623c664cc63c75aa6fe47c0a3043e4662d6d3bf34dd445ff23",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\..\\data\\processed\\x_panel.npz": "27d1181739bf6b8074896fea2449d88deb36332e277f1f9f7bf2c023d96cbd74",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_effects_post_v2.py": "3516f2cf1cfb6bd9c5cc2153fa6a3fe5323ac56d1333f3eecc3f6c79547caea4",
+    "<WORKSPACE>\\revision-work\\A2-A3-POST-PROTOCOL.md": "0622bbf7d6559e171b2110cb1521b624aa3f08dafc9bad71b44db15b6fadcc5f",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\acceptance_effects_v2.py": "a47852cb968975f193eac5144beabaf0ab4dde279c4f8d18c5699b9fe58cb84a",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\core.py": "ffbc41b14235950790efe5c7280d68b9d7c7b31658fdcaa353f9b63768fd8912",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\config.json": "b8a43b5e705761fb4c3b5c75fb51f9822fe463cd55713d763f9f1a298b46dd01",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_experiment.py": "9352b90839ec09bb4cbc8808e1bc8933398a096186ede51e3cb7ed14df40dec5",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_queue.py": "c42725305a21e12d9a8f70d745adedba12011cbc2dbae3ed753472666e641fb8",
+    "<WORKSPACE>\\WSDM-10-CounterAct\\WSDM-10-CounterAct\\artifact\\code\\x_effects.py": "a794de3de252c1d9d91bf27b678b30f9c88f1e69cfd47e540c44bc196917922a"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "primary_signature": "f1398bc99ffa806bc84b9e9549374cfd4ced21f413fb9aa063fc345030938f3a",
+  "signature": "c783ed44a863ba948d64e5472ada1a55167fc52f06682b92ac25ef397c9a2e73"
+}

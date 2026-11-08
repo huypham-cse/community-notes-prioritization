@@ -1,0 +1,94 @@
+{
+  "binding": {
+    "script_sha256": "2763cdb2f8a9938622f36bde969fd8360e6d6bc53b5a0e909935668ed9029e83",
+    "protocol_sha256": "4d36294a30980079d5bae0d501cd604db86eb6faf9a29f2f68f124733679301f",
+    "seed": 20261116,
+    "dimensions": {
+      "n_treated": 600,
+      "n_donors": 360,
+      "n_placebo": 240,
+      "weeks": 24,
+      "K": 20,
+      "q": 0.1
+    },
+    "individual_gamma_shape": 0.5,
+    "log_mean_intercept": 3.0,
+    "log_mean_coefficients": [
+      0.9,
+      0.6,
+      0.2
+    ],
+    "ranking_coefficients": [
+      1.0,
+      0.5,
+      0.1
+    ],
+    "velocity_coefficients": [
+      0.9,
+      0.3,
+      0.65
+    ]
+  },
+  "scenarios": {
+    "iid_oracle": {
+      "effect": 0.4,
+      "correction": "oracle",
+      "week_sd": 0.0,
+      "ar": 0.0
+    },
+    "within_week_oracle": {
+      "effect": 0.4,
+      "correction": "oracle",
+      "week_sd": 0.35,
+      "ar": 0.0
+    },
+    "serial_week_oracle": {
+      "effect": 0.4,
+      "correction": "oracle",
+      "week_sd": 0.35,
+      "ar": 0.7
+    },
+    "serial_week_misspecified": {
+      "effect": 0.4,
+      "correction": "compressed_log",
+      "week_sd": 0.35,
+      "ar": 0.7
+    },
+    "iid_null": {
+      "effect": 0.0,
+      "correction": "oracle",
+      "week_sd": 0.0,
+      "ar": 0.0
+    },
+    "serial_week_null": {
+      "effect": 0.0,
+      "correction": "oracle",
+      "week_sd": 0.35,
+      "ar": 0.7
+    },
+    "serial_week_misspecified_null": {
+      "effect": 0.0,
+      "correction": "compressed_log",
+      "week_sd": 0.35,
+      "ar": 0.7
+    }
+  },
+  "sources": {
+    "bootstrap_failure": "https://economics.mit.edu/sites/default/files/publications/ON%20THE%20FAILURE%20OF%20THE%20BOOTSTRAP%20FOR.pdf",
+    "bias_corrected_matching": "https://economics.mit.edu/sites/default/files/publications/Bias-Corrected%20Matching%20Estimators%20for.pdf",
+    "otsu_rai_author_working_paper": "https://sticerd.lse.ac.uk/dps/em/em580.pdf",
+    "otsu_rai_published": "https://doi.org/10.1080/01621459.2016.1231613",
+    "rate_published_author_manuscript": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12002561/"
+  },
+  "estimands": {
+    "fixed_design": "Expected benefit contrast for this fixed covariate/match/score cohort over repeated outcome shocks; not realized individual effects.",
+    "redrawn_design": "Both finite-design expected benefit and exact Gaussian/lognormal population top-q benefit; matching and empirical ranks reconstructed across Monte Carlo datasets but held fixed within sensitivity draws."
+  },
+  "scope": "Empirical failure-mode audit of conditional sensitivity procedures; no full-pipeline fitting or theorem-valid CI claim.",
+  "methods": [
+    "fixed_contribution_week_percentile",
+    "fixed_contribution_iid_identity_percentile",
+    "target_only_naive_percentile",
+    "known_DGP_variance_normal_benchmark"
+  ]
+}

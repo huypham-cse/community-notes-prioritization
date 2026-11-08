@@ -1,0 +1,45 @@
+{
+  "completed": [
+    {
+      "fold": 0,
+      "train_n": 109520,
+      "test_n": 27277,
+      "train_initiations": 270,
+      "test_initiations": 66,
+      "status": "fitted"
+    },
+    {
+      "fold": 1,
+      "train_n": 109383,
+      "test_n": 27414,
+      "train_initiations": 255,
+      "test_initiations": 81,
+      "status": "fitted"
+    },
+    {
+      "fold": 2,
+      "train_n": 109498,
+      "test_n": 27299,
+      "train_initiations": 277,
+      "test_initiations": 59,
+      "status": "fitted"
+    },
+    {
+      "fold": 3,
+      "train_n": 109384,
+      "test_n": 27413,
+      "train_initiations": 279,
+      "test_initiations": 57,
+      "status": "fitted"
+    },
+    {
+      "fold": 4,
+      "train_n": 109403,
+      "test_n": 27394,
+      "train_initiations": 263,
+      "test_initiations": 73,
+      "status": "fitted"
+    }
+  ],
+  "elapsed_seconds": 7.079715967178345
+}

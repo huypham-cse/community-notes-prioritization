@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "script_binding_matches": true,
+  "cells": 14,
+  "repetitions_per_cell": 200,
+  "nonzero_identity_perturbations": {
+    "treated": {
+      "nonzero_coefficient": -0.016666666666666666,
+      "observed_statistic_change": -0.11666666666666714,
+      "expected_statistic_change": -0.11666666666666667
+    },
+    "placebo": {
+      "nonzero_coefficient": 0.041666666666666664,
+      "observed_statistic_change": 0.29166666666666663,
+      "expected_statistic_change": 0.29166666666666663
+    }
+  },
+  "note": "Independent added nonzero perturbation check; initial self-test donor happened to have zero net policy coefficient."
+}

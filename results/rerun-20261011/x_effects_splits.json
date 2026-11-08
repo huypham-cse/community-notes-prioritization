@@ -1,0 +1,1275 @@
+{
+ "n_splits": 10,
+ "splits": [
+  {
+   "split_seed": 20261105,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.45244259211376203,
+     0.49883243602519584,
+     0.4856799584033762,
+     0.49294153176578437,
+     0.4572446290578333,
+     0.39308319679946985,
+     0.31131922436015064
+    ],
+    "slope5": 0.03713169628731125,
+    "slope7": -2.3689425394922456,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1735.2044306184014,
+     "pred_virality_pois_minus_N": 1967.0524698340876,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1977.0861425339365
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 362.06137812982706,
+     "pred_virality|pred_remaining": 152.60236095435218,
+     "pred_remaining|size_so_far": 472.5465221282995,
+     "size_so_far|pred_remaining": 116.74660048805697,
+     "pred_remaining|velocity": 283.8340298658446,
+     "velocity|pred_remaining": 126.45134976669085
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5104040304053358,
+    "deciles_rho": [
+     0.5287762264636551,
+     0.5209204217570982,
+     0.4925306040831123,
+     0.4631322240665405,
+     0.39868438477976686,
+     0.2845239108566368,
+     0.13829013272342383
+    ],
+    "slope5": -3.17971881058334,
+    "slope7": -6.20749115116057,
+    "capture10": {
+     "random": 406.1331519882419,
+     "followers": 659.6886974953472,
+     "size_so_far": 1839.8204328136442,
+     "pred_virality": 2289.679787220412,
+     "pred_virality_pois_minus_N": 2628.9755234962245,
+     "velocity": 2631.5160422820404,
+     "pred_remaining": 2684.8816449309975
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 540.9957331893257,
+     "pred_virality|pred_remaining": 169.0172475965499,
+     "pred_remaining|size_so_far": 657.8100485862745,
+     "size_so_far|pred_remaining": 106.45862444661302,
+     "pred_remaining|velocity": 348.43857274338995,
+     "velocity|pred_remaining": 253.5326520340699
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5074128466371279,
+    "deciles_rho": [
+     0.5234414669986824,
+     0.5204179683918545,
+     0.5034558620724804,
+     0.45607951587247986,
+     0.38784597149777184,
+     0.2964113681143317,
+     0.1676260924690989
+    ],
+    "slope5": -3.3552944352119582,
+    "slope7": -5.825247195423227,
+    "capture10": {
+     "random": 404.9804066282371,
+     "followers": 655.8667876364163,
+     "size_so_far": 1805.2577320149542,
+     "pred_virality": 2264.031524188204,
+     "pred_virality_pois_minus_N": 2588.4976078772397,
+     "velocity": 2583.311473448509,
+     "pred_remaining": 2630.4373005056264
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 527.4125702298682,
+     "pred_virality|pred_remaining": 160.46573666977366,
+     "pred_remaining|size_so_far": 645.3188768692927,
+     "size_so_far|pred_remaining": 98.94107353316159,
+     "pred_remaining|velocity": 339.9906148275433,
+     "velocity|pred_remaining": 251.5417276608723
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5366954290189421,
+    "deciles_rho": [
+     0.5254677907363446,
+     0.5978722951105553,
+     0.5581414866285646,
+     0.5205585820930485,
+     0.4743698939021373,
+     0.40828412051573776,
+     0.3382167120673596
+    ],
+    "slope5": -1.7950950668592125,
+    "slope7": -3.6596470640107683,
+    "capture10": {
+     "random": 388.112117941666,
+     "followers": 579.6288362189459,
+     "size_so_far": 2019.40413719821,
+     "pred_virality": 2364.981893225549,
+     "pred_virality_pois_minus_N": 2651.4177516138716,
+     "velocity": 2792.0390639212214,
+     "pred_remaining": 2649.619576685244
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 443.7615723066626,
+     "pred_virality|pred_remaining": 286.9985188683748,
+     "pred_remaining|size_so_far": 656.580996077342,
+     "size_so_far|pred_remaining": 245.73191767868474,
+     "pred_remaining|velocity": 317.9224090070321,
+     "velocity|pred_remaining": 257.7591433185538
+    }
+   }
+  },
+  {
+   "split_seed": 20261106,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.4511063732612985,
+     0.5011943320088051,
+     0.49583382144522464,
+     0.4785384522934231,
+     0.4487362548146858,
+     0.38522253329831063,
+     0.28966284132905157
+    ],
+    "slope5": -0.27396116608607524,
+    "slope7": -2.72632771374381,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1744.3026960784314,
+     "pred_virality_pois_minus_N": 1969.3394419306185,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1972.7250377073906
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 362.2337886010586,
+     "pred_virality|pred_remaining": 151.90884110156728,
+     "pred_remaining|size_so_far": 474.6467369694965,
+     "size_so_far|pred_remaining": 115.65680533881672,
+     "pred_remaining|velocity": 282.22221342951417,
+     "velocity|pred_remaining": 125.33966408789902
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5119118689874336,
+    "deciles_rho": [
+     0.5315118551996326,
+     0.5164816582256059,
+     0.49587314509972,
+     0.4677176421767586,
+     0.41324787643274014,
+     0.2948795360653023,
+     0.13613817138422066
+    ],
+    "slope5": -2.8529197358263243,
+    "slope7": -6.1141091586922185,
+    "capture10": {
+     "random": 404.6072534174253,
+     "followers": 666.8380448318657,
+     "size_so_far": 1863.2405488254076,
+     "pred_virality": 2349.0363913306646,
+     "pred_virality_pois_minus_N": 2692.637814423969,
+     "velocity": 2669.0074256407156,
+     "pred_remaining": 2722.531493336171
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 552.3883525806981,
+     "pred_virality|pred_remaining": 177.15989861152036,
+     "pred_remaining|size_so_far": 668.9075631991664,
+     "size_so_far|pred_remaining": 106.91856656764632,
+     "pred_remaining|velocity": 361.3129546392582,
+     "velocity|pred_remaining": 270.8869106506998
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5101383784034228,
+    "deciles_rho": [
+     0.5289343908359613,
+     0.5149234382997877,
+     0.49120186883877787,
+     0.4707887740256101,
+     0.4124140373083966,
+     0.3095220579661538,
+     0.25187186861584976
+    ],
+    "slope5": -2.7717537132930685,
+    "slope7": -4.717064853064221,
+    "capture10": {
+     "random": 407.5477213519217,
+     "followers": 656.9175013059591,
+     "size_so_far": 1830.8291803178581,
+     "pred_virality": 2305.5146408310043,
+     "pred_virality_pois_minus_N": 2645.875695439867,
+     "velocity": 2646.651192150707,
+     "pred_remaining": 2687.316600257865
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 543.8701806053774,
+     "pred_virality|pred_remaining": 171.97471711247462,
+     "pred_remaining|size_so_far": 657.7988646753317,
+     "size_so_far|pred_remaining": 99.4875743737687,
+     "pred_remaining|velocity": 354.1132071145971,
+     "velocity|pred_remaining": 269.0396338680099
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5365700518336229,
+    "deciles_rho": [
+     0.5243309080677726,
+     0.5952961264502754,
+     0.5693827149397215,
+     0.5130215047639872,
+     0.4838617050651938,
+     0.40406366087898266,
+     0.3309543843216609
+    ],
+    "slope5": -1.6321302769144503,
+    "slope7": -3.743269686626594,
+    "capture10": {
+     "random": 397.72076970881636,
+     "followers": 581.2673581428285,
+     "size_so_far": 2031.7276275170468,
+     "pred_virality": 2387.319052384463,
+     "pred_virality_pois_minus_N": 2846.0746606167036,
+     "velocity": 2793.35388263345,
+     "pred_remaining": 2645.4580909564465
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 448.34208125356525,
+     "pred_virality|pred_remaining": 291.0174459775255,
+     "pred_remaining|size_so_far": 654.289284409984,
+     "size_so_far|pred_remaining": 249.70996136153184,
+     "pred_remaining|velocity": 267.4155315852613,
+     "velocity|pred_remaining": 267.7185359315621
+    }
+   }
+  },
+  {
+   "split_seed": 20261107,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.4532634119613299,
+     0.49599349616740446,
+     0.48951588913994215,
+     0.48736898726814365,
+     0.4434108940429542,
+     0.3819608963740518,
+     0.28251448749200997
+    ],
+    "slope5": -0.28329544736012274,
+    "slope7": -2.8086320288987583,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1730.2337669683259,
+     "pred_virality_pois_minus_N": 1521.4370286576168,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1981.7686840120664
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 364.6775954647699,
+     "pred_virality|pred_remaining": 153.15368575393757,
+     "pred_remaining|size_so_far": 473.16930657046305,
+     "size_so_far|pred_remaining": 112.04360813100895,
+     "pred_remaining|velocity": 279.47816303061717,
+     "velocity|pred_remaining": 124.15929074653313
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5037853981452072,
+    "deciles_rho": [
+     0.5199280815794084,
+     0.5145924089863286,
+     0.48869370159459724,
+     0.46842157689402497,
+     0.4129151033911512,
+     0.30953882836025387,
+     0.14957015104933105
+    ],
+    "slope5": -2.60196788468818,
+    "slope7": -5.70342696802081,
+    "capture10": {
+     "random": 391.98351475739395,
+     "followers": 631.9554439637726,
+     "size_so_far": 1780.7540352753513,
+     "pred_virality": 2215.285800395519,
+     "pred_virality_pois_minus_N": 2126.2593337137764,
+     "velocity": 2532.810739788581,
+     "pred_remaining": 2589.31507129126
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 524.608611861835,
+     "pred_virality|pred_remaining": 166.82532725722245,
+     "pred_remaining|size_so_far": 637.2187516910195,
+     "size_so_far|pred_remaining": 100.54565071811571,
+     "pred_remaining|velocity": 344.85860261505485,
+     "velocity|pred_remaining": 247.31655864708515
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5039928209415537,
+    "deciles_rho": [
+     0.5181172224952536,
+     0.5213153001324594,
+     0.48630431326338264,
+     0.4703147063788613,
+     0.4227111052492742,
+     0.3073943388926362,
+     0.22790119267157416
+    ],
+    "slope5": -2.4181282824555645,
+    "slope7": -4.864582928445683,
+    "capture10": {
+     "random": 390.919017072128,
+     "followers": 631.821205844491,
+     "size_so_far": 1762.6923796866504,
+     "pred_virality": 2226.9435912635477,
+     "pred_virality_pois_minus_N": 2203.181193261705,
+     "velocity": 2529.514984067788,
+     "pred_remaining": 2575.3570525557384
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 522.1032872963553,
+     "pred_virality|pred_remaining": 165.37763511135967,
+     "pred_remaining|size_so_far": 634.6486597644011,
+     "size_so_far|pred_remaining": 90.23950279188395,
+     "pred_remaining|velocity": 339.5094642138639,
+     "velocity|pred_remaining": 248.67030630522737
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5441161309567237,
+    "deciles_rho": [
+     0.5300295086385771,
+     0.6142799782776948,
+     0.5649816330715469,
+     0.5060739461379423,
+     0.48128296123724007,
+     0.4100726275958355,
+     0.3282015536508316
+    ],
+    "slope5": -2.0569912694242665,
+    "slope7": -3.9199901362902123,
+    "capture10": {
+     "random": 377.9426786061491,
+     "followers": 550.5887655762195,
+     "size_so_far": 2047.8932451182768,
+     "pred_virality": 2402.9920460482044,
+     "pred_virality_pois_minus_N": 2074.813633739432,
+     "velocity": 2898.2269154231826,
+     "pred_remaining": 2696.153819429208
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 443.4352347170182,
+     "pred_virality|pred_remaining": 292.0752474050553,
+     "pred_remaining|size_so_far": 680.4840145433291,
+     "size_so_far|pred_remaining": 254.17728620971602,
+     "pred_remaining|velocity": 300.56877412548766,
+     "velocity|pred_remaining": 269.4160156349493
+    }
+   }
+  },
+  {
+   "split_seed": 20261108,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.4515741650516877,
+     0.4998766951746224,
+     0.49111735971474635,
+     0.48566715268481847,
+     0.454505198934047,
+     0.37316588541536977,
+     0.2961823305850291
+    ],
+    "slope5": -0.08347474725085273,
+    "slope7": -2.7007474417827866,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1729.1529977375565,
+     "pred_virality_pois_minus_N": 1964.251018099548,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1971.9700226244345
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 361.4143753218057,
+     "pred_virality|pred_remaining": 156.5830070919447,
+     "pred_remaining|size_so_far": 470.5472265631661,
+     "size_so_far|pred_remaining": 117.68831421998873,
+     "pred_remaining|velocity": 280.7684458332054,
+     "velocity|pred_remaining": 126.65478471792798
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5053447052649057,
+    "deciles_rho": [
+     0.520987887195675,
+     0.519309364934907,
+     0.4940032605625631,
+     0.4639299966425175,
+     0.41216252473345477,
+     0.27899962773630677,
+     0.16285060405940488
+    ],
+    "slope5": -2.7303009321683014,
+    "slope7": -5.845971641553992,
+    "capture10": {
+     "random": 398.4570143128687,
+     "followers": 650.6206273512302,
+     "size_so_far": 1813.5949036601571,
+     "pred_virality": 2247.480861481603,
+     "pred_virality_pois_minus_N": 2578.56122727918,
+     "velocity": 2559.8023237635803,
+     "pred_remaining": 2604.8021860940585
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 526.1725348203958,
+     "pred_virality|pred_remaining": 174.18744761274314,
+     "pred_remaining|size_so_far": 640.348363158482,
+     "size_so_far|pred_remaining": 109.84476831274944,
+     "pred_remaining|velocity": 346.4362165435831,
+     "velocity|pred_remaining": 252.18271655313484
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5034726945665392,
+    "deciles_rho": [
+     0.5171443132862032,
+     0.5232946671514762,
+     0.4918072494188214,
+     0.46125054809025984,
+     0.4198284777002552,
+     0.28774129327171005,
+     0.17428807548523115
+    ],
+    "slope5": -2.5667579023311218,
+    "slope7": -5.6130508317179,
+    "capture10": {
+     "random": 393.20932918642677,
+     "followers": 645.4420708209218,
+     "size_so_far": 1780.3993278473888,
+     "pred_virality": 2214.1391509582677,
+     "pred_virality_pois_minus_N": 2548.2892130367413,
+     "velocity": 2518.873122044772,
+     "pred_remaining": 2567.1500575448986
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 520.7711283688628,
+     "pred_virality|pred_remaining": 167.9810164348158,
+     "pred_remaining|size_so_far": 633.3530900647969,
+     "size_so_far|pred_remaining": 101.15758593911309,
+     "pred_remaining|velocity": 343.13782825626555,
+     "velocity|pred_remaining": 251.44983668648447
+    }
+   },
+   "linear": {
+    "rho_hat": 0.543160907665705,
+    "deciles_rho": [
+     0.5293697842450789,
+     0.6118436236439022,
+     0.5714264678520586,
+     0.4989182000848432,
+     0.48335674725170474,
+     0.3914579843250131,
+     0.3339321589259128
+    ],
+    "slope5": -2.0495149754580724,
+    "slope7": -3.9826924114129576,
+    "capture10": {
+     "random": 393.6730213409305,
+     "followers": 577.3876715113913,
+     "size_so_far": 2054.7430913042767,
+     "pred_virality": 2401.303817869336,
+     "pred_virality_pois_minus_N": 2683.4906448447314,
+     "velocity": 2883.7705611135734,
+     "pred_remaining": 2693.6743154613055
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 503.92593676813505,
+     "pred_virality|pred_remaining": 293.64736535681345,
+     "pred_remaining|size_so_far": 675.8894288495778,
+     "size_so_far|pred_remaining": 252.3701238207429,
+     "pred_remaining|velocity": 251.54405337737853,
+     "velocity|pred_remaining": 272.79039199443565
+    }
+   }
+  },
+  {
+   "split_seed": 20261109,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.4511148693146378,
+     0.5016683097805739,
+     0.4907699467278313,
+     0.48447318340232853,
+     0.4530566694274879,
+     0.37815964348325504,
+     0.29532652429588363
+    ],
+    "slope5": -0.13311526152544972,
+    "slope7": -2.686055874825864,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1734.441968325792,
+     "pred_virality_pois_minus_N": 1939.2848793363498,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1967.947605580694
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 363.97223464453896,
+     "pred_virality|pred_remaining": 158.28611338529964,
+     "pred_remaining|size_so_far": 473.4515677891933,
+     "size_so_far|pred_remaining": 116.02665847902358,
+     "pred_remaining|velocity": 283.273576806005,
+     "velocity|pred_remaining": 128.52800021072625
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5073701684171585,
+    "deciles_rho": [
+     0.5241068393573008,
+     0.5167689062066609,
+     0.4970500236328725,
+     0.46308551376079005,
+     0.4158999027283114,
+     0.2902797878881586,
+     0.15170726389788847
+    ],
+    "slope5": -2.7009726570384966,
+    "slope7": -5.897596728285004,
+    "capture10": {
+     "random": 400.82101884371315,
+     "followers": 648.8079749824981,
+     "size_so_far": 1818.9757275986105,
+     "pred_virality": 2278.168669820875,
+     "pred_virality_pois_minus_N": 2610.46807524244,
+     "velocity": 2581.8985178681937,
+     "pred_remaining": 2637.7761426818047
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 533.2232324018476,
+     "pred_virality|pred_remaining": 171.55146281294174,
+     "pred_remaining|size_so_far": 647.451750824657,
+     "size_so_far|pred_remaining": 106.26465717864826,
+     "pred_remaining|velocity": 358.88030450458325,
+     "velocity|pred_remaining": 256.18955957850295
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5092986030332508,
+    "deciles_rho": [
+     0.5275204206338843,
+     0.5199173661138415,
+     0.4873513780229095,
+     0.46256127330846597,
+     0.4165662677498034,
+     0.28891993514218745,
+     0.14879400413140784
+    ],
+    "slope5": -2.792643985735378,
+    "slope7": -5.960568649013722,
+    "capture10": {
+     "random": 403.4005528388061,
+     "followers": 651.1265068463869,
+     "size_so_far": 1827.474381100158,
+     "pred_virality": 2301.061118885529,
+     "pred_virality_pois_minus_N": 2649.2849283106175,
+     "velocity": 2621.976215092491,
+     "pred_remaining": 2670.8471345973285
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 536.5665971102798,
+     "pred_virality|pred_remaining": 170.4113990116103,
+     "pred_remaining|size_so_far": 655.5668725773254,
+     "size_so_far|pred_remaining": 103.49621139852115,
+     "pred_remaining|velocity": 353.42081836734053,
+     "velocity|pred_remaining": 263.65044690835623
+    }
+   },
+   "linear": {
+    "rho_hat": 0.542963212110732,
+    "deciles_rho": [
+     0.5289710803845903,
+     0.6121046434986248,
+     0.5629768605643761,
+     0.5199434515366409,
+     0.48267693014751845,
+     0.3929629549510986,
+     0.32237614348975036
+    ],
+    "slope5": -1.8474949243612764,
+    "slope7": -4.065600422130104,
+    "capture10": {
+     "random": 382.15260822808096,
+     "followers": 562.759431785324,
+     "size_so_far": 2035.4740817070394,
+     "pred_virality": 2400.497962806757,
+     "pred_virality_pois_minus_N": 2654.098585807076,
+     "velocity": 2892.1193701742063,
+     "pred_remaining": 2689.364822303967
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 550.0489831739824,
+     "pred_virality|pred_remaining": 299.72762992844685,
+     "pred_remaining|size_so_far": 678.0369247193067,
+     "size_so_far|pred_remaining": 252.71040552152454,
+     "pred_remaining|velocity": 303.43914233158375,
+     "velocity|pred_remaining": 280.5725644590859
+    }
+   }
+  },
+  {
+   "split_seed": 20261110,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.45272523573080126,
+     0.4975160254866932,
+     0.4911074523480853,
+     0.47931486995328804,
+     0.4598950620683664,
+     0.3848021162157616,
+     0.35902139652785886
+    ],
+    "slope5": -0.03861502858274949,
+    "slope7": -1.9205418801086018,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1745.6172511312213,
+     "pred_virality_pois_minus_N": 1565.1171191553544,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1978.1326546003015
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 360.6931224646255,
+     "pred_virality|pred_remaining": 155.05081084813497,
+     "pred_remaining|size_so_far": 473.47736404596037,
+     "size_so_far|pred_remaining": 113.03751272044902,
+     "pred_remaining|velocity": 282.10482343734554,
+     "velocity|pred_remaining": 124.01943250497793
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.509146799880991,
+    "deciles_rho": [
+     0.527996396141775,
+     0.5180529451550298,
+     0.4909966937114427,
+     0.4583882020150332,
+     0.4153345331864117,
+     0.28249826736048056,
+     0.07861597820933569
+    ],
+    "slope5": -2.8498846905072313,
+    "slope7": -6.767545606826592,
+    "capture10": {
+     "random": 408.6838159117188,
+     "followers": 666.7912920162383,
+     "size_so_far": 1824.5251465508763,
+     "pred_virality": 2294.874678233391,
+     "pred_virality_pois_minus_N": 2239.906042299982,
+     "velocity": 2624.1062176762503,
+     "pred_remaining": 2675.168289620834
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 543.3774104317574,
+     "pred_virality|pred_remaining": 167.64994560342993,
+     "pred_remaining|size_so_far": 659.4630162794243,
+     "size_so_far|pred_remaining": 96.93306228383744,
+     "pred_remaining|velocity": 355.21222387151136,
+     "velocity|pred_remaining": 258.59730182680994
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5072141597599911,
+    "deciles_rho": [
+     0.5236781753119177,
+     0.5191408700804602,
+     0.48857005273061693,
+     0.475877084698193,
+     0.4164187301868495,
+     0.2898790957141497,
+     0.21114591753861944
+    ],
+    "slope5": -2.5778267563240433,
+    "slope7": -5.243827302129578,
+    "capture10": {
+     "random": 407.7510933149696,
+     "followers": 664.986105676503,
+     "size_so_far": 1816.901664600916,
+     "pred_virality": 2254.3121082113666,
+     "pred_virality_pois_minus_N": 2621.124675521964,
+     "velocity": 2593.8660920505645,
+     "pred_remaining": 2636.8088909635862
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 537.9851795563966,
+     "pred_virality|pred_remaining": 165.97623254749777,
+     "pred_remaining|size_so_far": 648.4732983287593,
+     "size_so_far|pred_remaining": 103.08213597886666,
+     "pred_remaining|velocity": 349.9335359121143,
+     "velocity|pred_remaining": 253.01018258667742
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5491109820209821,
+    "deciles_rho": [
+     0.5344677956396556,
+     0.6235651849116742,
+     0.5615097038504805,
+     0.5205998092915894,
+     0.4848387766554028,
+     0.41674921201815784,
+     0.3742550221166492
+    ],
+    "slope5": -2.0222341358858986,
+    "slope7": -3.4676471198254593,
+    "capture10": {
+     "random": 380.60344163250346,
+     "followers": 570.7229945915235,
+     "size_so_far": 2073.7220064687885,
+     "pred_virality": 2480.6274918474796,
+     "pred_virality_pois_minus_N": 2180.754883070457,
+     "velocity": 2998.7297837842025,
+     "pred_remaining": 2745.5198416686617
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 447.9394990821117,
+     "pred_virality|pred_remaining": 309.03015012772255,
+     "pred_remaining|size_so_far": 702.6178676878657,
+     "size_so_far|pred_remaining": 261.4702605770165,
+     "pred_remaining|velocity": 260.5491759809212,
+     "velocity|pred_remaining": 290.8368045259923
+    }
+   }
+  },
+  {
+   "split_seed": 20261111,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.45202147318419056,
+     0.49831236739068374,
+     0.4907706233439203,
+     0.4851215325206912,
+     0.4508954961042724,
+     0.39113750423087645,
+     0.37804975226988285
+    ],
+    "slope5": -0.15442789029829163,
+    "slope7": -1.700500058222087,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1729.7102187028659,
+     "pred_virality_pois_minus_N": 1966.9099547511312,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1974.1018288084465
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 362.8498089994215,
+     "pred_virality|pred_remaining": 151.93399674187688,
+     "pred_remaining|size_so_far": 471.84099434133407,
+     "size_so_far|pred_remaining": 113.08105850782749,
+     "pred_remaining|velocity": 279.13526639831053,
+     "velocity|pred_remaining": 129.0335706497373
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5060386548109905,
+    "deciles_rho": [
+     0.5227694592117202,
+     0.5121504118982617,
+     0.49306282833516807,
+     0.4731618907671719,
+     0.41690030421724694,
+     0.31027289818750997,
+     0.2039765579917256
+    ],
+    "slope5": -2.5072683112003635,
+    "slope7": -5.129629482855026,
+    "capture10": {
+     "random": 399.41293190122633,
+     "followers": 650.585887990918,
+     "size_so_far": 1805.6500628837905,
+     "pred_virality": 2255.417161199834,
+     "pred_virality_pois_minus_N": 2599.38166293753,
+     "velocity": 2571.944743032581,
+     "pred_remaining": 2621.4310836390605
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 532.2079328184011,
+     "pred_virality|pred_remaining": 168.23553073130225,
+     "pred_remaining|size_so_far": 641.4001812442993,
+     "size_so_far|pred_remaining": 103.23256457882471,
+     "pred_remaining|velocity": 351.5183520811009,
+     "velocity|pred_remaining": 252.8626634697025
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5048089158307837,
+    "deciles_rho": [
+     0.520372604084186,
+     0.5176068790113492,
+     0.48623189209451595,
+     0.4728474650551746,
+     0.4188689199019619,
+     0.32829600933987924,
+     0.12459843694213386
+    ],
+    "slope5": -2.4776678232062257,
+    "slope7": -5.833240046291602,
+    "capture10": {
+     "random": 399.92359358995844,
+     "followers": 643.6311523300242,
+     "size_so_far": 1808.7283245238852,
+     "pred_virality": 2246.1763873817886,
+     "pred_virality_pois_minus_N": 2586.574429161524,
+     "velocity": 2556.918362134218,
+     "pred_remaining": 2596.4076492371605
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 524.8961285806636,
+     "pred_virality|pred_remaining": 174.0447507994633,
+     "pred_remaining|size_so_far": 637.1171262271188,
+     "size_so_far|pred_remaining": 109.87110247085079,
+     "pred_remaining|velocity": 345.2187132001348,
+     "velocity|pred_remaining": 255.35310561483394
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5317481763259475,
+    "deciles_rho": [
+     0.5178797508166025,
+     0.5954119525680223,
+     0.5491498021699535,
+     0.5243678989573408,
+     0.4846989665051287,
+     0.41040876801430354,
+     0.42440545608051555
+    ],
+    "slope5": -1.3740562223362935,
+    "slope7": -2.553143174930437,
+    "capture10": {
+     "random": 370.96303945019014,
+     "followers": 560.027714186826,
+     "size_so_far": 1963.366263351235,
+     "pred_virality": 2303.1121171030386,
+     "pred_virality_pois_minus_N": 2526.7661571072326,
+     "velocity": 2734.4766957969664,
+     "pred_remaining": 2570.7651484468283
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 400.6642350622716,
+     "pred_virality|pred_remaining": 276.5171324755177,
+     "pred_remaining|size_so_far": 644.3411137770447,
+     "size_so_far|pred_remaining": 235.80521435690625,
+     "pred_remaining|velocity": 270.7562711564011,
+     "velocity|pred_remaining": 261.9327070872595
+    }
+   }
+  },
+  {
+   "split_seed": 20261112,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.45183182089793333,
+     0.4983068160925946,
+     0.49284658049825525,
+     0.48121731946481544,
+     0.4640433835263808,
+     0.36715422888637184,
+     0.2833988116647145
+    ],
+    "slope5": 0.0733362862911586,
+    "slope7": -2.8443121395856266,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1734.109068627451,
+     "pred_virality_pois_minus_N": 1928.3680429864255,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1971.712556561086
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 362.35587315768,
+     "pred_virality|pred_remaining": 161.11612730606123,
+     "pred_remaining|size_so_far": 472.53715801357356,
+     "size_so_far|pred_remaining": 120.50446202348955,
+     "pred_remaining|velocity": 286.16678623631935,
+     "velocity|pred_remaining": 128.39198182603417
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.506442980541845,
+    "deciles_rho": [
+     0.5240998843409358,
+     0.5123449745140274,
+     0.49572488399990544,
+     0.4615542483117044,
+     0.42314406284743955,
+     0.2972078932669023,
+     0.14284333063555532
+    ],
+    "slope5": -2.5270236918931546,
+    "slope7": -5.880802302724486,
+    "capture10": {
+     "random": 406.4718687630165,
+     "followers": 661.7442023479771,
+     "size_so_far": 1793.9952370520014,
+     "pred_virality": 2254.4935684897423,
+     "pred_virality_pois_minus_N": 2579.162225910407,
+     "velocity": 2572.8056043528463,
+     "pred_remaining": 2634.745247432023
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 530.4527063654587,
+     "pred_virality|pred_remaining": 169.4686518100291,
+     "pred_remaining|size_so_far": 645.6492921134984,
+     "size_so_far|pred_remaining": 102.11816558876828,
+     "pred_remaining|velocity": 356.39199674034813,
+     "velocity|pred_remaining": 245.9075018470997
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5058890261395715,
+    "deciles_rho": [
+     0.5228847807076291,
+     0.5114886619255926,
+     0.49524716757429194,
+     0.46903390431900005,
+     0.4221566641789959,
+     0.29558260845337486,
+     0.14966722218802941
+    ],
+    "slope5": -2.4391099066385884,
+    "slope7": -5.801983163923314,
+    "capture10": {
+     "random": 402.57856301951625,
+     "followers": 660.0142147679211,
+     "size_so_far": 1782.4992787409394,
+     "pred_virality": 2241.4020369633536,
+     "pred_virality_pois_minus_N": 2585.0097999252184,
+     "velocity": 2574.022445232999,
+     "pred_remaining": 2620.097223533757
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 527.9384735267579,
+     "pred_virality|pred_remaining": 160.44179393769952,
+     "pred_remaining|size_so_far": 640.1018420627803,
+     "size_so_far|pred_remaining": 96.20927667019114,
+     "pred_remaining|velocity": 341.0770322593655,
+     "velocity|pred_remaining": 247.12421967820427
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5520368689990881,
+    "deciles_rho": [
+     0.5369441969531887,
+     0.6231831832705578,
+     0.5780997380234598,
+     0.5078864246631386,
+     0.5006199423763715,
+     0.4072074848879949,
+     0.32420723759964243
+    ],
+    "slope5": -1.8794526776105385,
+    "slope7": -4.09872168026018,
+    "capture10": {
+     "random": 385.64832473509773,
+     "followers": 589.0363571975272,
+     "size_so_far": 2122.781246469367,
+     "pred_virality": 2478.6603305504627,
+     "pred_virality_pois_minus_N": 2739.1415455967904,
+     "velocity": 3033.6125489196465,
+     "pred_remaining": 2774.126931062398
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 582.9796206137478,
+     "pred_virality|pred_remaining": 328.37139533397004,
+     "pred_remaining|size_so_far": 704.8656158869942,
+     "size_so_far|pred_remaining": 282.33961070405206,
+     "pred_remaining|velocity": 286.92023468544687,
+     "velocity|pred_remaining": 299.2861879722685
+    }
+   }
+  },
+  {
+   "split_seed": 20261113,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.45037292143140256,
+     0.5015008847078233,
+     0.4968881345201781,
+     0.4949172054692839,
+     0.4544941915658857,
+     0.38173161175601167,
+     0.3035174248496501
+    ],
+    "slope5": 0.016588610304272316,
+    "slope7": -2.5803534950113294,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1748.5382541478127,
+     "pred_virality_pois_minus_N": 1952.8802224736046,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1965.7654034690797
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 358.6007365870237,
+     "pred_virality|pred_remaining": 156.04154802620138,
+     "pred_remaining|size_so_far": 473.1452548758185,
+     "size_so_far|pred_remaining": 118.38461669948254,
+     "pred_remaining|velocity": 274.72107630589187,
+     "velocity|pred_remaining": 132.70072979003334
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5033801624051384,
+    "deciles_rho": [
+     0.5191958347054461,
+     0.5187103873696076,
+     0.4848219888128535,
+     0.4680843133381302,
+     0.40239366377006897,
+     0.2978059152747599,
+     0.15558384107929302
+    ],
+    "slope5": -2.8423041590223193,
+    "slope7": -5.768118750396202,
+    "capture10": {
+     "random": 399.5730875458121,
+     "followers": 631.4013573994986,
+     "size_so_far": 1788.543517155763,
+     "pred_virality": 2235.4304384201846,
+     "pred_virality_pois_minus_N": 2567.6435940749457,
+     "velocity": 2539.325154542368,
+     "pred_remaining": 2591.4244182335274
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 525.2075730345716,
+     "pred_virality|pred_remaining": 163.62671547479223,
+     "pred_remaining|size_so_far": 638.755590837002,
+     "size_so_far|pred_remaining": 105.12905017629092,
+     "pred_remaining|velocity": 343.5508496212699,
+     "velocity|pred_remaining": 252.49174657931022
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5028878846708398,
+    "deciles_rho": [
+     0.5198595074391839,
+     0.5143965653432864,
+     0.4870376636732218,
+     0.46480141347123693,
+     0.40334622458963887,
+     0.29458560332042544,
+     0.1576739299963986
+    ],
+    "slope5": -2.826217175711392,
+    "slope7": -5.749536055205923,
+    "capture10": {
+     "random": 397.1132221348943,
+     "followers": 625.7906975340492,
+     "size_so_far": 1760.6561254616706,
+     "pred_virality": 2200.4917686042686,
+     "pred_virality_pois_minus_N": 2557.5329757869276,
+     "velocity": 2541.1403088131046,
+     "pred_remaining": 2590.2611720088985
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 522.7353397694486,
+     "pred_virality|pred_remaining": 163.446286618743,
+     "pred_remaining|size_so_far": 633.9674845935604,
+     "size_so_far|pred_remaining": 95.2209163985616,
+     "pred_remaining|velocity": 333.9956972462892,
+     "velocity|pred_remaining": 244.31864868777978
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5426696682999914,
+    "deciles_rho": [
+     0.5274017090019681,
+     0.6157187772153523,
+     0.5631937767716947,
+     0.526482771002467,
+     0.479717766699766,
+     0.40290347740463334,
+     0.3290418174035187
+    ],
+    "slope5": -1.846038908172892,
+    "slope7": -3.9435224446025523,
+    "capture10": {
+     "random": 382.68465763807694,
+     "followers": 550.1208221635052,
+     "size_so_far": 2059.8063389569024,
+     "pred_virality": 2436.3737516326123,
+     "pred_virality_pois_minus_N": 2666.478856474568,
+     "velocity": 2897.792216404939,
+     "pred_remaining": 2677.8383887201726
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 499.62763251811157,
+     "pred_virality|pred_remaining": 305.01308947596164,
+     "pred_remaining|size_so_far": 676.8960030417871,
+     "size_so_far|pred_remaining": 269.9267221416031,
+     "pred_remaining|velocity": 255.8409816061033,
+     "velocity|pred_remaining": 293.89556480824365
+    }
+   }
+  },
+  {
+   "split_seed": 20261114,
+   "plain": {
+    "rho_hat": 0.4624401936623838,
+    "deciles_rho": [
+     0.4519243357006813,
+     0.49887064040022017,
+     0.49288443831448653,
+     0.480463514110272,
+     0.45373708831528237,
+     0.3782234606070148,
+     0.3748509385873425
+    ],
+    "slope5": -0.14781621060746028,
+    "slope7": -1.827363931877253,
+    "capture10": {
+     "random": 345.3511312217194,
+     "followers": 543.9531108597284,
+     "size_so_far": 1434.9620098039215,
+     "pred_virality": 1736.5205505279034,
+     "pred_virality_pois_minus_N": 1963.1699095022623,
+     "velocity": 1903.6870286576168,
+     "pred_remaining": 1973.9814856711916
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 361.02998775859544,
+     "pred_virality|pred_remaining": 157.61749378836802,
+     "pred_remaining|size_so_far": 473.3576798730622,
+     "size_so_far|pred_remaining": 118.04646543667327,
+     "pred_remaining|velocity": 281.2798383157101,
+     "velocity|pred_remaining": 126.82668238313488
+    }
+   },
+   "gbm": {
+    "rho_hat": 0.5078237316866229,
+    "deciles_rho": [
+     0.5254143344617377,
+     0.5200245989302336,
+     0.4925368956251617,
+     0.45823106803750835,
+     0.40784055421837273,
+     0.2875718016161766,
+     0.21614837635651613
+    ],
+    "slope5": -2.969410913794546,
+    "slope7": -5.276427894109165,
+    "capture10": {
+     "random": 397.03677765122916,
+     "followers": 660.4542983283783,
+     "size_so_far": 1814.2710672075168,
+     "pred_virality": 2279.540871509815,
+     "pred_virality_pois_minus_N": 2629.4131227778757,
+     "velocity": 2592.4643884092825,
+     "pred_remaining": 2650.4210530908276
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 539.0672319732648,
+     "pred_virality|pred_remaining": 164.7414661723718,
+     "pred_remaining|size_so_far": 654.1781556108083,
+     "size_so_far|pred_remaining": 100.2623446658728,
+     "pred_remaining|velocity": 354.39054448630696,
+     "velocity|pred_remaining": 248.74568399770837
+    }
+   },
+   "gbm_xfit": {
+    "rho_hat": 0.5087818398973726,
+    "deciles_rho": [
+     0.5253252783523551,
+     0.518107455191661,
+     0.5042565620299027,
+     0.4637867634194487,
+     0.4196863988875107,
+     0.2975296804011576,
+     0.20972655805386456
+    ],
+    "slope5": -2.6559845070190184,
+    "slope7": -5.259006691495961,
+    "capture10": {
+     "random": 400.46117910579903,
+     "followers": 659.0684399487023,
+     "size_so_far": 1824.8822452220693,
+     "pred_virality": 2280.0415547608977,
+     "pred_virality_pois_minus_N": 2629.6658553140765,
+     "velocity": 2608.4760861230975,
+     "pred_remaining": 2654.133664762445
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 533.2180988682097,
+     "pred_virality|pred_remaining": 166.70971460367693,
+     "pred_remaining|size_so_far": 654.4792485885998,
+     "size_so_far|pred_remaining": 106.98295474484878,
+     "pred_remaining|velocity": 351.17985980230037,
+     "velocity|pred_remaining": 255.19512750222125
+    }
+   },
+   "linear": {
+    "rho_hat": 0.5368112001442329,
+    "deciles_rho": [
+     0.5258044711931464,
+     0.5965997497022767,
+     0.5534228040772492,
+     0.5221125558939335,
+     0.49495869396640824,
+     0.3971362018542079,
+     0.3916481457826795
+    ],
+    "slope5": -1.3617874826181964,
+    "slope7": -3.070929221565637,
+    "capture10": {
+     "random": 372.97933993922305,
+     "followers": 589.2435651608313,
+     "size_so_far": 2021.737278993428,
+     "pred_virality": 2391.719169513156,
+     "pred_virality_pois_minus_N": 2636.6687427354755,
+     "velocity": 2810.641448478763,
+     "pred_remaining": 2654.6297062963577
+    },
+    "strat": {
+     "pred_remaining|pred_virality": 397.7362596481106,
+     "pred_virality|pred_remaining": 289.2292458025133,
+     "pred_remaining|size_so_far": 661.1323146222858,
+     "size_so_far|pred_remaining": 246.6078846406486,
+     "pred_remaining|velocity": 263.00558319011463,
+     "velocity|pred_remaining": 263.939582528693
+    }
+   }
+  }
+ ]
+}

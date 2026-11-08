@@ -1,0 +1,24 @@
+{
+  "status": "pre_fit_metadata_only",
+  "protocol": "revision-work/V2-NEXT-EXPERIMENT-PROTOCOL.md section10 overrides ambiguities",
+  "seed_roles": 20261106,
+  "role_counts_and_identity_hashes": {
+    "ranking": {
+      "n_posts": 32074,
+      "ids_sha256": "c83daacee3fbb50cfa7365d4c7dd2cb7525d1ad4e00b258d7036c0bf9a6ea1dc"
+    },
+    "correction": {
+      "n_posts": 32074,
+      "ids_sha256": "73d76820134e557f88a557a32176a07d635e36c998563473b9f145608e3ea095"
+    },
+    "validation": {
+      "n_posts": 16038,
+      "ids_sha256": "01836359a0ab4dcc4c196e8060c63805224c2d8d59394ad27d7a1d2ebfb68b68"
+    }
+  },
+  "historical_initial_posts": 80255,
+  "historical_late_flag_no_decision_bin_excluded": 69,
+  "new_models_fitted": false,
+  "repost_outcomes_used": false,
+  "protocol_sha256": "ba2325abcb0a69606be044f80d61cc28b8cd40fccbd1ecf7483867c59738ab85"
+}

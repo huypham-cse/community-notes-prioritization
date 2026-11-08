@@ -1,0 +1,12 @@
+{
+  "primary_correction_n": 32074,
+  "retained_onehour_n": 31975,
+  "excluded_late_flag_n": 99,
+  "age_rows_n": 127900,
+  "primary_correction_ids_hash": "d57f6f2f78b1e9f396b2c803f5cbd9963a744b9ad93d0afa31e42794f5f83ffc",
+  "retained_ids_hash": "ff098f7a4ccb115185d6e48524ff987e05e77c27688d7cad58f5a75b04458d29",
+  "ages_sha256": "00bdbdc8f01f03f2e49101687a1be90cb6807f22955e6f2cecd19b7ce798d0ac",
+  "age_seed": 20261117,
+  "model_seed": 3,
+  "status": "before_fit"
+}

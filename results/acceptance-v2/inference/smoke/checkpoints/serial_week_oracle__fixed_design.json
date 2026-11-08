@@ -1,0 +1,529 @@
+{
+  "settings": {
+    "binding": {
+      "script_sha256": "2763cdb2f8a9938622f36bde969fd8360e6d6bc53b5a0e909935668ed9029e83",
+      "protocol_sha256": "4d36294a30980079d5bae0d501cd604db86eb6faf9a29f2f68f124733679301f",
+      "seed": 20261116,
+      "dimensions": {
+        "n_treated": 600,
+        "n_donors": 360,
+        "n_placebo": 240,
+        "weeks": 24,
+        "K": 20,
+        "q": 0.1
+      },
+      "individual_gamma_shape": 0.5,
+      "log_mean_intercept": 3.0,
+      "log_mean_coefficients": [
+        0.9,
+        0.6,
+        0.2
+      ],
+      "ranking_coefficients": [
+        1.0,
+        0.5,
+        0.1
+      ],
+      "velocity_coefficients": [
+        0.9,
+        0.3,
+        0.65
+      ]
+    },
+    "scenario": "serial_week_oracle",
+    "mode": "fixed_design",
+    "repetitions": 3,
+    "bootstrap": 99
+  },
+  "records": [
+    {
+      "replicate": 0,
+      "point": [
+        6.524094835799533,
+        19.07138787173849,
+        -12.547293035938957,
+        0.40386453077406276,
+        0.149874332753576
+      ],
+      "finite_truth": [
+        5.491293553884988,
+        0.0,
+        5.491293553884988,
+        0.4,
+        0.0
+      ],
+      "population_truth": [
+        6.420528130124239,
+        0.0,
+        6.420528130124239,
+        0.4,
+        0.0
+      ],
+      "methods": {
+        "fixed_contribution_week_percentile": {
+          "treated_policy": {
+            "range": [
+              -7.451765904284992,
+              20.472128331588152
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -1.7857146261461203,
+              38.14514622490418
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -41.233381687632274,
+              17.203631270548346
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.20834498512205565,
+              0.5353507623324371
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              0.0029704840153025754,
+              0.25436402130397
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "fixed_contribution_iid_identity_percentile": {
+          "treated_policy": {
+            "range": [
+              -5.930773093471622,
+              21.34870895779532
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -0.3058763683000189,
+              39.24884432813522
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -36.8504367579478,
+              13.211612375186807
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.23043848237225867,
+              0.5183332911269145
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              0.0001106257853166208,
+              0.30987765326049593
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "target_only_naive_percentile": {
+          "treated_policy": {
+            "range": [
+              -4.39141216379765,
+              19.97950861894772
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              3.2241909698899924,
+              42.361309005124774
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -41.50511241520739,
+              8.976268183713245
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.25830917394862446,
+              0.5046278504022291
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              -0.07313945197400935,
+              0.3151254761135049
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "known_DGP_variance_normal_benchmark": {
+          "treated_policy": {
+            "range": [
+              -13.210378079764094,
+              26.258567751363163
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -17.246967086916495,
+              55.38974283039347
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -55.30023413666715,
+              30.205648064789237
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        }
+      },
+      "matching_construction_bias_treated_policy": 0.0,
+      "max_donor_reuse": 104,
+      "unique_donors": 360
+    },
+    {
+      "replicate": 1,
+      "point": [
+        1.6490948357995292,
+        12.358887871738485,
+        -10.709793035938956,
+        0.5284138750899791,
+        -0.19545400639628704
+      ],
+      "finite_truth": [
+        5.491293553884988,
+        0.0,
+        5.491293553884988,
+        0.4,
+        0.0
+      ],
+      "population_truth": [
+        6.420528130124239,
+        0.0,
+        6.420528130124239,
+        0.4,
+        0.0
+      ],
+      "methods": {
+        "fixed_contribution_week_percentile": {
+          "treated_policy": {
+            "range": [
+              -24.136218583930813,
+              23.68562956428409
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -1.6775725337784635,
+              27.815616220042905
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -40.85885260003825,
+              18.487042018488687
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.38162238652070557,
+              0.66013695510758
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              -0.5141315713882572,
+              0.08190583517655688
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "fixed_contribution_iid_identity_percentile": {
+          "treated_policy": {
+            "range": [
+              -24.96756753022028,
+              27.53574038688513
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              0.9877226665757053,
+              27.76673678243046
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -42.72115870057694,
+              19.04218116826041
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.40785612015026895,
+              0.6571246458563933
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              -0.5634034344882491,
+              0.0910824931723482
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "target_only_naive_percentile": {
+          "treated_policy": {
+            "range": [
+              -30.897218117367085,
+              24.13677950465816
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -5.939895644506255,
+              33.31094805135857
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -43.981575337902086,
+              17.310351493264513
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.42006306151813627,
+              0.6375653631794993
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              -0.6982603510734864,
+              0.1605412546454947
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "known_DGP_variance_normal_benchmark": {
+          "treated_policy": {
+            "range": [
+              -18.085378079764098,
+              21.38356775136316
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -23.9594670869165,
+              48.67724283039347
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -53.46273413666715,
+              32.043148064789236
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        }
+      },
+      "matching_construction_bias_treated_policy": 0.0,
+      "max_donor_reuse": 104,
+      "unique_donors": 360
+    },
+    {
+      "replicate": 2,
+      "point": [
+        12.340761502466199,
+        -13.651528794928183,
+        25.992290297394383,
+        0.44369802057951646,
+        0.07762934109306358
+      ],
+      "finite_truth": [
+        5.491293553884988,
+        0.0,
+        5.491293553884988,
+        0.4,
+        0.0
+      ],
+      "population_truth": [
+        6.420528130124239,
+        0.0,
+        6.420528130124239,
+        0.4,
+        0.0
+      ],
+      "methods": {
+        "fixed_contribution_week_percentile": {
+          "treated_policy": {
+            "range": [
+              -1.4543751660233393,
+              25.8468715453826
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -31.095609779030003,
+              5.186985324730284
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              2.1568248657691917,
+              47.44052972174715
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.34397249446879286,
+              0.5502272982981182
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              -0.10684810786608966,
+              0.21730165959825834
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "fixed_contribution_iid_identity_percentile": {
+          "treated_policy": {
+            "range": [
+              -1.7681760015051227,
+              25.50796152527988
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -36.33226436288055,
+              6.792215264089064
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              1.6178827265464306,
+              50.805069775249
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.2767881479189552,
+              0.569308120621273
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              -0.09241757688998893,
+              0.20876590511317178
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "target_only_naive_percentile": {
+          "treated_policy": {
+            "range": [
+              -1.8419725081331506,
+              25.235951026969857
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -46.547776117129494,
+              9.284618421265852
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              0.3776979189643876,
+              59.67981559626591
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "treated_ratio": {
+            "range": [
+              0.3439319069684471,
+              0.552422005632686
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_ratio": {
+            "range": [
+              -0.14989239941163385,
+              0.29386347865479184
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        },
+        "known_DGP_variance_normal_benchmark": {
+          "treated_policy": {
+            "range": [
+              -7.39371141309743,
+              32.07523441802983
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "placebo_policy": {
+            "range": [
+              -49.96988375358317,
+              22.666826163726803
+            ],
+            "invalid_draw_fraction": 0.0
+          },
+          "joint_policy": {
+            "range": [
+              -16.76065080333381,
+              68.74523139812257
+            ],
+            "invalid_draw_fraction": 0.0
+          }
+        }
+      },
+      "matching_construction_bias_treated_policy": 0.0,
+      "max_donor_reuse": 104,
+      "unique_donors": 360
+    }
+  ]
+}

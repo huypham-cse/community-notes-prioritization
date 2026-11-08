@@ -1,0 +1,24 @@
+{
+  "seed": 20261115,
+  "counts": [
+    32074,
+    32074,
+    16038
+  ],
+  "id_hashes": [
+    "37ee6802285c15615fd475c99916b3fb5cd13bd3b8840c24ff4055380aec9045",
+    "2bcf7c0aa4a3473ece98d8085bb5cab99777301512a2c48981eec0044245c52c",
+    "82b0243f333d1887bf84b39cdea228cf73a073b0f0cfd3b692f63cfd4ae6fcc6"
+  ],
+  "age_rng_seeds": [
+    20261109,
+    20261110,
+    20261108
+  ],
+  "model_random_states": [
+    1,
+    2
+  ],
+  "fitting_started": false,
+  "binding": "f1398bc99ffa806bc84b9e9549374cfd4ced21f413fb9aa063fc345030938f3a"
+}

@@ -1,0 +1,47 @@
+{
+  "status": "design_feasibility_only_no_repost_outcomes_or_new_models",
+  "seed": 20261106,
+  "historical_roles": {
+    "ranking": 32102,
+    "correction": 32102,
+    "validation": 16051
+  },
+  "evaluation_untreated": 89005,
+  "evaluation_displayed_targets": 12366,
+  "calendar_window_days": {
+    "7": {
+      "n_targets": 12366,
+      "n_with_at_least_21_donors": 12366,
+      "n_below_21": 0,
+      "eligible_donor_count_quantiles": [
+        920.0,
+        2808.0,
+        4789.0,
+        8542.0
+      ]
+    },
+    "28": {
+      "n_targets": 12366,
+      "n_with_at_least_21_donors": 12366,
+      "n_below_21": 0,
+      "eligible_donor_count_quantiles": [
+        3582.0,
+        9832.5,
+        17596.5,
+        32326.0
+      ]
+    },
+    "56": {
+      "n_targets": 12366,
+      "n_with_at_least_21_donors": 12366,
+      "n_below_21": 0,
+      "eligible_donor_count_quantiles": [
+        6363.0,
+        17030.5,
+        32097.5,
+        61396.0
+      ]
+    }
+  },
+  "retrospective_never_displayed_selection_retained": true
+}

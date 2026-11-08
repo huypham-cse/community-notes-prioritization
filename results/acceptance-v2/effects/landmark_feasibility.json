@@ -1,0 +1,23 @@
+{
+  "2": {
+    "eligible_n": 24610,
+    "initiate_within_next_15min": 27,
+    "defer_n": 24583,
+    "deferral_later_display_n": 4390,
+    "scope": "Timing feasibility only; deferral includes natural-course later display; no ATT fitted."
+  },
+  "6": {
+    "eligible_n": 47827,
+    "initiate_within_next_15min": 224,
+    "defer_n": 47603,
+    "deferral_later_display_n": 5599,
+    "scope": "Timing feasibility only; deferral includes natural-course later display; no ATT fitted."
+  },
+  "12": {
+    "eligible_n": 64339,
+    "initiate_within_next_15min": 85,
+    "defer_n": 64254,
+    "deferral_later_display_n": 4108,
+    "scope": "Timing feasibility only; deferral includes natural-course later display; no ATT fitted."
+  }
+}

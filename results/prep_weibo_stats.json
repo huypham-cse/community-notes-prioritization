@@ -1,0 +1,12 @@
+{
+ "negative_delay_events_dropped": 1,
+ "events_missing": 0,
+ "duplicate_user_events_dropped": 108657,
+ "unique_cascades": 4664,
+ "events": 3692334,
+ "label_counts": {
+  "false": 2313,
+  "non-rumor": 2351
+ },
+ "mean_share_of_events_attached_to_root": 0.6958541918693685
+}

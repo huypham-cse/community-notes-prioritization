@@ -1,0 +1,27 @@
+{
+  "training_posts": 80186,
+  "strict_historical_base_before_late_flag_exclusion": 80255,
+  "late_flag_no_eligible_complete_prefix_excluded": 69,
+  "training_rows_sha256": "22d4d5d7b469219f0340689fdb55d4b7509a72eaf31c458282d3e02e410bbd4e",
+  "training_ids_sha256": "bf72cc1d68b43ce9ab411a50b6975cba2e16c4b896c5ba6548cfd93d62705fdb",
+  "training_negative_flags": 0,
+  "training_latest_followup_epoch": 1704067020,
+  "inherited_creation_only_posts": 81011,
+  "evaluation_posts": 47741,
+  "evaluation_ids_sha256": "9485df34dd3d83d1e3d29223d4245a85ab229a76439591a948c90dedd3ad0109",
+  "evaluation_rows_sha256": "a17e984ee7ad9673e8b38acdcdd36b4ba3ff9e49678114cad25a1358133a0e26",
+  "evaluation_created_min": "2024-01-01T00:01:05",
+  "evaluation_created_max": "2024-06-11T00:00:38",
+  "evaluation_latest_followup": "2024-06-12T12:00:38",
+  "evaluation_negative_flags": 0,
+  "evaluation_zero_prefix": 552,
+  "evaluation_zero_future": 3734,
+  "panel_followup_bins": 144,
+  "completeness_scope": "Source provides144quarter-hour bins per post; this is not independent audit of administrative collection censoring.",
+  "evaluation_hashes": {
+    "features": "035a4ed42948cb7fc5601eb25777e7985bde9a161e3ba85afbcf9b0663b47c41",
+    "true_R": "8f08be6c56fd57df45f4e9fe879f4415f35107ec63fac87e93f429d1f034902c",
+    "velocity": "26b69626fa3cc0ba20c79632af2d4ec798874c68e00f1ac7d110e342d9e76fff",
+    "prefix": "2c97f46e5977ed5f50161e8e0be0f8a5b4e704f496c1b86ef9a0894f312d38d7"
+  }
+}

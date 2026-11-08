@@ -1,0 +1,176 @@
+{
+  "velocity": {
+    "n": 47741,
+    "truth_sum": 37145917.0,
+    "budgets": {
+      "0.02": {
+        "K": 955,
+        "selected_true_R_sum": 12601655.0,
+        "selected_true_R_mean": 13195.450261780104,
+        "oracle_true_R_sum": 13453401.0,
+        "oracle_true_R_mean": 14087.330890052355,
+        "fraction_of_same_budget_true_R_oracle": 0.9366891687834177,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "8f14cd0e683322f47058e7c7fa8ce803270457908e750007f55a519e9e079149",
+        "threshold_score": 617.0,
+        "threshold_tie_n": 5,
+        "selected_threshold_tie_n": 4
+      },
+      "0.05": {
+        "K": 2387,
+        "selected_true_R_sum": 19332236.0,
+        "selected_true_R_mean": 8098.967741935484,
+        "oracle_true_R_sum": 20443925.0,
+        "oracle_true_R_mean": 8564.69417679095,
+        "fraction_of_same_budget_true_R_oracle": 0.9456225260071146,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "741ff4184a15d0a30060cb2bffc4cf483bcfacd4624d3f2e43cb189edc02ebf3",
+        "threshold_score": 328.0,
+        "threshold_tie_n": 10,
+        "selected_threshold_tie_n": 9
+      },
+      "0.1": {
+        "K": 4774,
+        "selected_true_R_sum": 25644623.0,
+        "selected_true_R_mean": 5371.726644323418,
+        "oracle_true_R_sum": 26876034.0,
+        "oracle_true_R_mean": 5629.667783829074,
+        "fraction_of_same_budget_true_R_oracle": 0.9541818186418428,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "2b076c06cb23a6e119b9a8dce65445dec6970a8c51f23786ec6438523b7852e6",
+        "threshold_score": 176.0,
+        "threshold_tie_n": 33,
+        "selected_threshold_tie_n": 6
+      },
+      "0.2": {
+        "K": 9548,
+        "selected_true_R_sum": 32089554.0,
+        "selected_true_R_mean": 3360.866568914956,
+        "oracle_true_R_sum": 32920863.0,
+        "oracle_true_R_mean": 3447.9328655215754,
+        "fraction_of_same_budget_true_R_oracle": 0.9747482622190068,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "52d0e3231d1b8ac6f80b061c3285580a3de81f04203b227b277d9e2df0ec3654",
+        "threshold_score": 69.0,
+        "threshold_tie_n": 64,
+        "selected_threshold_tie_n": 44
+      }
+    }
+  },
+  "velocity_horizon": {
+    "n": 47741,
+    "truth_sum": 37145917.0,
+    "budgets": {
+      "0.02": {
+        "K": 955,
+        "selected_true_R_sum": 12601655.0,
+        "selected_true_R_mean": 13195.450261780104,
+        "oracle_true_R_sum": 13453401.0,
+        "oracle_true_R_mean": 14087.330890052355,
+        "fraction_of_same_budget_true_R_oracle": 0.9366891687834177,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "8f14cd0e683322f47058e7c7fa8ce803270457908e750007f55a519e9e079149",
+        "threshold_score": 17276.0,
+        "threshold_tie_n": 5,
+        "selected_threshold_tie_n": 4
+      },
+      "0.05": {
+        "K": 2387,
+        "selected_true_R_sum": 19332236.0,
+        "selected_true_R_mean": 8098.967741935484,
+        "oracle_true_R_sum": 20443925.0,
+        "oracle_true_R_mean": 8564.69417679095,
+        "fraction_of_same_budget_true_R_oracle": 0.9456225260071146,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "741ff4184a15d0a30060cb2bffc4cf483bcfacd4624d3f2e43cb189edc02ebf3",
+        "threshold_score": 9184.0,
+        "threshold_tie_n": 10,
+        "selected_threshold_tie_n": 9
+      },
+      "0.1": {
+        "K": 4774,
+        "selected_true_R_sum": 25644623.0,
+        "selected_true_R_mean": 5371.726644323418,
+        "oracle_true_R_sum": 26876034.0,
+        "oracle_true_R_mean": 5629.667783829074,
+        "fraction_of_same_budget_true_R_oracle": 0.9541818186418428,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "2b076c06cb23a6e119b9a8dce65445dec6970a8c51f23786ec6438523b7852e6",
+        "threshold_score": 4928.0,
+        "threshold_tie_n": 33,
+        "selected_threshold_tie_n": 6
+      },
+      "0.2": {
+        "K": 9548,
+        "selected_true_R_sum": 32089554.0,
+        "selected_true_R_mean": 3360.866568914956,
+        "oracle_true_R_sum": 32920863.0,
+        "oracle_true_R_mean": 3447.9328655215754,
+        "fraction_of_same_budget_true_R_oracle": 0.9747482622190068,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "52d0e3231d1b8ac6f80b061c3285580a3de81f04203b227b277d9e2df0ec3654",
+        "threshold_score": 1932.0,
+        "threshold_tie_n": 64,
+        "selected_threshold_tie_n": 44
+      }
+    }
+  },
+  "size_so_far": {
+    "n": 47741,
+    "truth_sum": 37145917.0,
+    "budgets": {
+      "0.02": {
+        "K": 955,
+        "selected_true_R_sum": 11430739.0,
+        "selected_true_R_mean": 11969.360209424083,
+        "oracle_true_R_sum": 13453401.0,
+        "oracle_true_R_mean": 14087.330890052355,
+        "fraction_of_same_budget_true_R_oracle": 0.8496542249799883,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "e157c810c763a3ccaa689427f0878c4b8a5075aab37d432b304b2e747ddf348a",
+        "threshold_score": 7963.0,
+        "threshold_tie_n": 1,
+        "selected_threshold_tie_n": 1
+      },
+      "0.05": {
+        "K": 2387,
+        "selected_true_R_sum": 17788465.0,
+        "selected_true_R_mean": 7452.226644323418,
+        "oracle_true_R_sum": 20443925.0,
+        "oracle_true_R_mean": 8564.69417679095,
+        "fraction_of_same_budget_true_R_oracle": 0.8701100693726865,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "435fede73e43a2471991eb4bbbb368573f990ccdcaf7761ab16e4056e6578dbb",
+        "threshold_score": 4457.0,
+        "threshold_tie_n": 2,
+        "selected_threshold_tie_n": 1
+      },
+      "0.1": {
+        "K": 4774,
+        "selected_true_R_sum": 24213145.0,
+        "selected_true_R_mean": 5071.877880184332,
+        "oracle_true_R_sum": 26876034.0,
+        "oracle_true_R_mean": 5629.667783829074,
+        "fraction_of_same_budget_true_R_oracle": 0.9009195702014665,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "ee2e334c592453a466a03cd04a834ae15661b1461a415aab4f15830ba0222e03",
+        "threshold_score": 2628.0,
+        "threshold_tie_n": 4,
+        "selected_threshold_tie_n": 1
+      },
+      "0.2": {
+        "K": 9548,
+        "selected_true_R_sum": 31092326.0,
+        "selected_true_R_mean": 3256.4229157938835,
+        "oracle_true_R_sum": 32920863.0,
+        "oracle_true_R_mean": 3447.9328655215754,
+        "fraction_of_same_budget_true_R_oracle": 0.9444565897315632,
+        "normalizer_status": "supported",
+        "selected_ids_sha256": "c6683f497e21fba123ae513768907f74f887d72c1f896214979851a86ba5cfb3",
+        "threshold_score": 1140.0,
+        "threshold_tie_n": 8,
+        "selected_threshold_tie_n": 4
+      }
+    }
+  }
+}
