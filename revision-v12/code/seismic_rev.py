@@ -66,10 +66,11 @@ def cascade_rep(name, d, seed):
     past = [C.times(i)[C.times(i) <= tau[i]] for i in idx]
     s["seismic"] = seismic_scores(past, tau, H, s0)
     s["seismic_final"] = N + seismic_scores(past, tau, np.inf, s0)  # SEISMIC's published target: final popularity
+    s["seismic_final_H"] = N + s["seismic"]  # final size truncated at the value horizon H
     R = C.V - N; tie = rng.permutation(C.n); out = {}
     for sub, m in (("false", C.labels == CFG["primary_label"]), ("all", np.ones(C.n, bool))):
         out[sub] = {str(q): {r: oracle_value(v[m], R[m], q, tie[m]) for r, v in s.items()} for q in BUDGETS}
-        out[sub]["alpha"] = {str(al): {r: oracle_value(s[r][m], R[m] + al * N[m], 0.1, tie[m]) for r in ("R", "V", "V2", "conv", "R2", "velocity", "seismic", "seismic_final")} for al in ALPHAS}
+        out[sub]["alpha"] = {str(al): {r: oracle_value(s[r][m], R[m] + al * N[m], 0.1, tie[m]) for r in ("R", "V", "V2", "conv", "R2", "velocity", "seismic", "seismic_final", "seismic_final_H")} for al in ALPHAS}
     return out
 
 
@@ -94,8 +95,9 @@ def x_rep(d, seed):
         sc_inf[i] = p * (w * (1 - Phi(t[i] - ts, S0))).sum()
     s["seismic"] = sc
     s["seismic_final"] = N + sc_inf
+    s["seismic_final_H"] = N + sc
     tie = rng.permutation(n); out = {"all": {str(q): {r: oracle_value(v, R, q, tie) for r, v in s.items()} for q in BUDGETS}}
-    out["all"]["alpha"] = {str(al): {r: oracle_value(s[r], R + al * N, 0.1, tie) for r in ("R", "V", "V2", "conv", "R2", "velocity", "seismic", "seismic_final")} for al in ALPHAS}
+    out["all"]["alpha"] = {str(al): {r: oracle_value(s[r], R + al * N, 0.1, tie) for r in ("R", "V", "V2", "conv", "R2", "velocity", "seismic", "seismic_final", "seismic_final_H")} for al in ALPHAS}
     # decision-age strata (Q: does the target or feature gap change for early reviews?)
     age_h = k / 4.0; strata = {"<1h": age_h < 1, "1-6h": (age_h >= 1) & (age_h < 6), ">=6h": age_h >= 6}
     out["age_strata"] = {nm: {"n": int(m.sum()), **{r: oracle_value(s[r][m], R[m], 0.1, tie[m]) for r in ("R", "V", "R2", "conv", "seismic", "velocity")}} for nm, m in strata.items()}
