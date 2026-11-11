@@ -134,7 +134,7 @@ for (src, sub), l in ((("twitter", "false"), "Twitter, false"), (("twitter", "al
     z = se["sources"][src][sub]["0.1"]
     w(f"{l} & {f(z['R'])} & {f(z['V'])} & {f(z['R2'])} & {f(z['V2'])} & {f(z['seismic'])} & {f(z['seismic_final'])} & {f(z['velocity'])}\\\\")
 w(r"\bottomrule\end{tabular}\end{center}")
-w(r"The target change matters within the published point-process method itself: ranking by SEISMIC's final-popularity output instead of its own expected remaining spread costs 11--20 points. It also matters at both input levels: $\hat R_2-\hat V_2$ is positive in every setting. A terminal model with only two inputs beats the ten-input terminal model, because richer inputs let it reproduce the observed prefix that the terminal target rewards.")
+w(r"The target change matters within the point-process estimator itself: ranking by its final-popularity output instead of its own expected remaining spread costs 11--20 points. Truncating the final output at the value horizon $H$ instead of $H\to\infty$ changes these values by at most 0.2 points, so the gap is not a horizon mismatch. It also matters at both input levels: $\hat R_2-\hat V_2$ is positive in every setting. A terminal model with only two inputs beats the ten-input terminal model, because richer inputs let it reproduce the observed prefix that the terminal target rewards.")
 w(r"\begin{center}\small\begin{tabular}{@{}l" + "r" * len(se["sources"]["x"]["all"]["alpha"]) + r"@{}}\toprule $\alpha$ & " + " & ".join(se["sources"]["x"]["all"]["alpha"]) + r"\\\midrule")
 for (src, sub), l in ((("twitter", "false"), "Twitter, false"), (("weibo", "false"), "Weibo, false"), (("x", "all"), "X")):
     al = se["sources"][src][sub]["alpha"]

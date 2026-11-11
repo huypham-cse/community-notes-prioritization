@@ -131,6 +131,7 @@ se = J("seismic.json")
 cells = {"twitter": se["sources"]["twitter"]["false"], "weibo": se["sources"]["weibo"]["false"], "x": se["sources"]["x"]["all"]}
 sg = {k: v["0.1"]["seismic"] - v["0.1"]["seismic_final"] for k, v in cells.items()}
 put("SeisGapMin", f"{100 * min(sg.values()):.0f}"); put("SeisGapMax", f"{100 * max(sg.values()):.0f}")
+put("SeisTruncMax", f"{100 * max(abs(v['0.1']['seismic_final_H'] - v['0.1']['seismic_final']) for v in cells.values()):.1f}")
 for k, tag in (("twitter", "Tw"), ("weibo", "Wb"), ("x", "X")):
     put(f"Seis{tag}Rem", p1(cells[k]["0.1"]["seismic"])); put(f"Seis{tag}Fin", p1(cells[k]["0.1"]["seismic_final"]))
 vg = [v["0.1"]["R2"] - v["0.1"]["V2"] for v in cells.values()]
