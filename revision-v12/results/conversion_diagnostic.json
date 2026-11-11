@@ -23,10 +23,18 @@
    "conversion_share": 0.7419722549691371
   },
   "queue": {
-   "error_to_remaining": 0.5259554028208268,
+   "error_to_remaining": 0.4955023922633347,
+   "data": "pre-2024 training posts, cross-fitted",
    "conversion_share": 0.9578456698051189
   }
  },
- "spearman": -0.942857142857143,
- "seconds": 162.9
+ "spearman_settings": [
+  "x",
+  "queue",
+  "twitter-all",
+  "weibo-all"
+ ],
+ "note": "descriptive association across settings; the criterion was formulated after inspecting these settings",
+ "spearman": -1.0,
+ "seconds": 56.8
 }
