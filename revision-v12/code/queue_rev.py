@@ -32,14 +32,16 @@ def state():
         U = (P.group == "untreated") & np.isfinite(P.flag_h) & (P.flag_h < 36)
         rows, cum, kdisp, treated, _, _ = L.build_population(P, z, cf, L.SPLIT, created.max() + 1)
         tr = np.where(U & (created < L.SPLIT))[0]
-        _S = dict(P=P, z=z, created=created, rows=rows, cum=cum, tr=tr)
+        _S = dict(P=P, z=z, created=created, rows=rows, cum=cum, tr=tr, observed=kdisp >= 10 ** 6)
     return _S
 
 
-def fit_models(S, tr, seed, cols):
+def fit_models(S, tr, seed, cols, r2_poisson=False):
     X, N, V, R = L.training_rows(S["P"], tr, np.random.default_rng(L.CFG["seed"] + seed))
+    # r2_poisson: two-input model fit with Poisson loss on raw remaining spread (ranking only, so no log needed)
+    r2 = learner(seed, loss="poisson").fit(X[:, TWO], R) if r2_poisson else learner(seed).fit(X[:, TWO], np.log1p(R))
     return {"V": learner(seed).fit(X[:, cols], np.log1p(V)), "R": learner(seed).fit(X[:, cols], np.log1p(R)),
-            "Vp": learner(seed, loss="poisson").fit(X[:, cols], V), "R2": learner(seed).fit(X[:, TWO], np.log1p(R))}
+            "Vp": learner(seed, loss="poisson").fit(X[:, cols], V), "R2": r2}
 
 
 def tables(S, M, cols):
@@ -96,13 +98,25 @@ def variant_job(name, seed):
         tr = tr[S["created"][tr] + 36 * 3600 <= L.SPLIT]
     if name == "no_author":
         cols = NO_AUTHOR
-    M = fit_models(S, tr, seed, cols); T = tables(S, M, cols); VT = value_tables(S["cum"])
+    M = fit_models(S, tr, seed, cols, r2_poisson=name == "r2_poisson"); T = tables(S, M, cols); VT = value_tables(S["cum"])
     res = {"n_train_posts": int(len(tr))}
     for meas, val in VT.items():
         res[meas] = {}
         for cap in CAPS if meas == "remaining" else (0.1,):
             w = replay(S, T, val, cap)
             res[meas][str(cap)] = {p: float(w[p].sum() / w["greedy"].sum()) for p in POLS}
+    return res
+
+
+def observed_job(seed):
+    """Replay only the queue posts whose paths are fully observed (no displayed note, no imputation)."""
+    S = dict(state()); m = S["observed"]
+    M = fit_models(S, S["tr"], seed, ALL_COLS)
+    S["rows"], S["cum"] = S["rows"][m], S["cum"][m]
+    T = tables(S, M, ALL_COLS); val = value_tables(S["cum"])["remaining"]
+    res = {"n_posts": int(m.sum())}
+    for cap in CAPS:
+        w = replay(S, T, val, cap); res[str(cap)] = {p: float(w[p].sum() / w["greedy"].sum()) for p in POLS}
     return res
 
 
@@ -123,11 +137,19 @@ def refit_job(b, seed):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["variants", "refit"])
+    ap.add_argument("what", choices=["variants", "refit", "observed", "r2loss"])
     ap.add_argument("--n-boot", type=int, default=30)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--jobs", type=int, default=3)
     a = ap.parse_args(); Tm = Timer()
+    if a.what == "observed":
+        save("queue_observed.json", {"seed": a.seed, "rho": L.RHO_CONST, "lag_h": 0, **observed_job(a.seed), "seconds": Tm(),
+                                     "note": "never-displayed queue posts only (observed paths, no imputation); seed-0 models; % of aligned greedy on this population"})
+        return
+    if a.what == "r2loss":
+        save("queue_r2loss.json", {"seed": a.seed, "rho": L.RHO_CONST, "lag_h": 0, **variant_job("r2_poisson", a.seed), "seconds": Tm(),
+                                   "note": "two-input remaining model fit with Poisson loss on raw counts; other rules as in base"})
+        return
     if a.what == "variants":
         names = ("base", "drop_boundary", "no_author")
         res = Parallel(n_jobs=a.jobs)(delayed(variant_job)(nm, a.seed) for nm in names)
