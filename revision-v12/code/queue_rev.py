@@ -120,6 +120,17 @@ def observed_job(seed):
     return res
 
 
+def decay_job(seed):
+    """Note effect decaying with post age at service: credit of serving at bin kv is remaining spread x 0.5^(kv / half-life)."""
+    S = state(); M = fit_models(S, S["tr"], seed, ALL_COLS); T = tables(S, M, ALL_COLS)
+    rem = (S["cum"][:, [NB]] - S["cum"]).astype(float); res = {}
+    for name, hl in (("effect_half_life_6h", 24), ("effect_half_life_12h", 48), ("effect_half_life_24h", 96)):
+        val = rem * 0.5 ** (np.arange(NB + 1)[None, :] / hl); res[name] = {}
+        for cap in CAPS:
+            w = replay(S, T, val, cap); res[name][str(cap)] = {p: float(w[p].sum() / w["greedy"].sum()) for p in POLS}
+    return res
+
+
 def refit_job(b, seed):
     S = state(); rng = np.random.default_rng([seed, b, 41]); tr = S["tr"]
     if b > 0:  # calendar-week block bootstrap of the training posts
@@ -137,7 +148,7 @@ def refit_job(b, seed):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["variants", "refit", "observed", "r2loss"])
+    ap.add_argument("what", choices=["variants", "refit", "observed", "r2loss", "decay"])
     ap.add_argument("--n-boot", type=int, default=30)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--jobs", type=int, default=3)
@@ -145,6 +156,10 @@ def main():
     if a.what == "observed":
         save("queue_observed.json", {"seed": a.seed, "rho": L.RHO_CONST, "lag_h": 0, **observed_job(a.seed), "seconds": Tm(),
                                      "note": "never-displayed queue posts only (observed paths, no imputation); seed-0 models; % of aligned greedy on this population"})
+        return
+    if a.what == "decay":
+        save("queue_decay.json", {"seed": a.seed, "rho": L.RHO_CONST, "lag_h": 0, **decay_job(a.seed), "seconds": Tm(),
+                                  "note": "note effect halves every 6/12/24 h of post age at service; greedy uses the same value"})
         return
     if a.what == "r2loss":
         save("queue_r2loss.json", {"seed": a.seed, "rho": L.RHO_CONST, "lag_h": 0, **variant_job("r2_poisson", a.seed), "seconds": Tm(),
