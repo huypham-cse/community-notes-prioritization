@@ -12,6 +12,6 @@ Remaining shared objection: the target gap is partly implied by the remaining-sp
 | "never-noted" vs "never-displayed" (M) | Unified to "never-displayed". |
 | Stale DiagN macro (6 vs 4) (DA) | Fixed (4). |
 | S10.5 numbers differ from Table 2 (DA) | S10.5 states rows are the reimplementation, within 0.6 points of Table 2. |
-| X bootstrap ignores author/time clustering (M) | Temporal splits (S10.8) give 9.38–12.x per split; author ids are not in the released panel. Not further addressed. |
+| X bootstrap ignores author/time clustering (M) | Temporal splits (S10.8) give 9.38–12.64 points per split (12 splits), wider than the post-level bootstrap; author ids are not in the released panel, so author-clustered resampling was not run. |
 | Displayed-post selection bias on X (M, D) | Not addressed (scope item 5). |
 | Content/note/rater inputs; harm-weighted value (D, DA) | Not addressed: ethics scope; listed in Evidence scope (1). |
