@@ -55,3 +55,9 @@ Every new number is produced by a script in `code/` and stored in `results/`; th
 | X temporal validation (expanding window, 12 splits) | Target gap 11.00 (min 9.38), feature gap 0.67. | §3, S10.8 |
 | Two-input queue model with Poisson loss | 2%: 86.9 (log-loss 85.7), velocity 91.8: loss is not the cause. | Finding 3, S10.8 |
 | Text | Abstract scoped to trajectory/author inputs and X learners; delay dependence reported (1.76 vs 11.91); diagnostic called a heuristic over 4 non-overlapping settings; Twitter false-subset intervals reported first; 3 related-work citations. | main.tex |
+
+## Phase 6 — after AI review round 3 (see docs/agent_review_round3.md)
+| Analysis | Result | Where |
+|---|---|---|
+| Controlled error-injection test of the heuristic (324 cells) | Spearman −0.77; recovery ≥ 88% below ratio 0.5, none above 1. | Abstract, Finding 2, S10.6 |
+| Note effect decaying with post age (half-life 6/12/24 h) | 10% queue target gap 10.68–13.35, feature gap ≤ 1.62. | Results, S10.8 |
