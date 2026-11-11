@@ -82,7 +82,7 @@ w(r"\bottomrule\end{tabular}\end{center}")
 
 # S10.5 queue sensitivity
 w(r"\subsection{Queue training-set and input sensitivity}")
-w(r"Seed-0 models, constant $r$, no lag; values are \%% of aligned greedy. ``Drop boundary'' retrains without the training posts whose 36-hour outcome windows reach 1 January 2024 (%s training posts remain). ``No author inputs'' removes follower and verification snapshots from the full models." % f"{qv['variants']['drop_boundary']['n_train_posts']:,}")
+w(r"Seed-0 models, constant $r$, no lag; values are \%% of aligned greedy. ``Drop boundary'' retrains without the training posts whose 36-hour outcome windows reach 1 January 2024 (%s training posts remain). ``No author inputs'' removes follower and verification snapshots from the full models. All rows come from the reimplementation; its main-training row is within 0.6 points of the 2\%% and 10\%% columns of Table 2." % f"{qv['variants']['drop_boundary']['n_train_posts']:,}")
 w(r"\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule Variant & Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule")
 for v, l in (("base", "Main training"), ("drop_boundary", "Drop boundary"), ("no_author", "No author inputs")):
     for cap in ("0.02", "0.05", "0.1", "0.2"):
@@ -109,6 +109,15 @@ for k in sorted(cd["settings"], key=lambda k: cd["settings"][k]["error_to_remain
     z = cd["settings"][k]; w(f"{lab[k]} & {z['error_to_remaining']:.2f} & {100 * z['conversion_share']:.0f}\\%\\\\")
 w(r"\bottomrule\end{tabular}\end{center}")
 w(r"Across the %d non-overlapping settings (X, queue, all Twitter, all Weibo; the false subsets are nested in the latter two) the Spearman correlation is %.2f, a descriptive pattern on few settings: the criterion was formulated after inspecting them, so we offer it as a heuristic rather than a validated threshold. Neither the share of spread still to come at review nor the tail weight of final sizes explains the pattern (X is as heavy-tailed as Weibo yet converts well); the relevant quantity is the forecast's absolute error at the scale of the remaining spread, which a practitioner can measure on historical outcomes before choosing between subtraction and retraining." % (len(cd["spearman_settings"]), cd["spearman"]))
+if (RES / "diag_synth.json").exists():
+    ds = J("diag_synth.json")
+    w(r"\emph{Controlled test.} To test the heuristic away from the settings that suggested it, we inject known errors: at matched decision ages on X, all Twitter and all Weibo cascades, $\hat V=V\exp(\sigma z)$ with $z\sim\mathcal N(0,1)$ and $\sigma\in\{%s\}$ (3 draws each), scored at 2, 5, 10 and 20\%% budgets (%d cells). Recovery is the share of the terminal forecast's shortfall to the oracle that subtraction closes, $(J(\hat V-N)-J(\hat V))/(1-J(\hat V))$. Spearman correlation between the heuristic and recovery: $%.2f$." % (", ".join(f"{s:g}" for s in ds["sigmas"]), len(ds["cells"]), ds["spearman_all"]))
+    w(r"\begin{center}\small\begin{tabular}{@{}lrr@{}}\toprule Error-to-remaining & Cells & Median recovery\\\midrule")
+    for k_, z in ds["by_ratio_bin"].items():
+        a_, b_ = k_.split("-"); lab_ = f"{a_}--{b_}" if b_ != "inf" else f"$\\geq$ {a_}"
+        w(f"{lab_} & {z['n']} & ${100 * z['median_recovery']:.0f}$\\%\\\\")
+    w(r"\bottomrule\end{tabular}\end{center}")
+    w(r"Subtraction closes most of the shortfall below a ratio of about 0.5, part of it between 0.5 and 1, and none above 1, in line with the observed settings (queue 0.50 and X 0.52 convert well, Weibo 1.20 does not). A practical rule: subtract when the historical ratio is well below 1; retrain on remaining spread when it approaches or exceeds 1.")
 w(r"Evaluating all cascades instead of the false subsets raises the selected count at a 10\%% budget from 58 to 214 (Twitter) and from 231 to 466 (Weibo). Refit intervals (%d replicates, matched clock):" % ca["n_boot"])
 w(r"\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule Source & Target gap & Feature gap & $J(\hat R_2)-J(\hat V)$ & Conversion & Residual\\\midrule")
 for nm, l in (("twitter", "Twitter, all"), ("weibo", "Weibo, all")):
@@ -146,6 +155,16 @@ if (RES / "x_tuned.json").exists() and (RES / "queue_observed.json").exists():
     for cap in ("0.02", "0.05", "0.1", "0.2"):
         z = qo[cap]; w(f"{float(cap):.0%} & {f(z['R'])} & {f(z['V'])} & {f(z['conv'])} & {f(z['R2'])} & {f(z['velocity'])}\\\\".replace("%", r"\%"))
     w(r"\bottomrule\end{tabular}\end{center}")
+if (RES / "queue_decay.json").exists():
+    qd = J("queue_decay.json")
+    w(r"\emph{Note effect decaying with post age.} If a displayed note's effect halves every 6, 12 or 24 hours of post age at service (credit $=$ remaining spread $\times 0.5^{\text{age}/h}$; aligned greedy uses the same credit), seed-0 queue values are:")
+    w(r"\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule Half-life & Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule")
+    for h in ("6h", "12h", "24h"):
+        for cap in ("0.02", "0.1"):
+            z = qd[f"effect_half_life_{h}"][cap]
+            w(f"{h[:-1]} h & {float(cap):.0%} & {f(z['R'])} & {f(z['V'])} & {f(z['conv'])} & {f(z['R2'])} & {f(z['velocity'])}\\\\".replace("%", r"\%"))
+    w(r"\bottomrule\end{tabular}\end{center}")
+    w(r"Decaying effects widen the target gap (late service of a large post is worth less) and leave the feature gap small at 10\% capacity; at 2\% capacity last-hour reposts beat the full model for 6- and 12-hour half-lives and trail it by 0.7 points for 24 hours, reinforcing that tight capacity favours the raw signal.")
 if (RES / "x_temporal.json").exists():
     xp = J("x_temporal.json"); v = xp["values"]["0.1"]; g = xp["per_split_gaps"]["0.1"]
     w(r"\emph{Temporal validation.} Instead of shuffled cross-fitting, X posts are cut into creation-time quintiles; for each of the last four, all models are trained on earlier quintiles only (%d age draws, %d splits). Values at a 10\%% budget: $\hat R$ %s, $\hat V$ %s, $\hat R_2$ %s, $\hat V-N$ %s, last hour %s; target gap %s (smallest split %s) and feature gap %s points." % (

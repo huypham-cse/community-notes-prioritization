@@ -83,7 +83,7 @@ Last-hour reposts & 86.46 & 90.96\\
 20\% & 96.17 & 96.25 & 96.03 & 95.13\\
 \bottomrule\end{tabular}\end{center}
 \subsection{Queue training-set and input sensitivity}
-Seed-0 models, constant $r$, no lag; values are \% of aligned greedy. ``Drop boundary'' retrains without the training posts whose 36-hour outcome windows reach 1 January 2024 (80,255 training posts remain). ``No author inputs'' removes follower and verification snapshots from the full models.
+Seed-0 models, constant $r$, no lag; values are \% of aligned greedy. ``Drop boundary'' retrains without the training posts whose 36-hour outcome windows reach 1 January 2024 (80,255 training posts remain). ``No author inputs'' removes follower and verification snapshots from the full models. All rows come from the reimplementation; its main-training row is within 0.6 points of the 2\% and 10\% columns of Table 2.
 \begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule Variant & Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule
 Main training & 2\% & 93.11 & 78.12 & 83.60 & 85.68 & 91.76\\
 Main training & 5\% & 94.26 & 81.96 & 88.60 & 91.19 & 92.05\\
@@ -122,6 +122,16 @@ Weibo, false & 1.10 & 11\%\\
 Weibo, all cascades & 1.20 & 2\%\\
 \bottomrule\end{tabular}\end{center}
 Across the 4 non-overlapping settings (X, queue, all Twitter, all Weibo; the false subsets are nested in the latter two) the Spearman correlation is -1.00, a descriptive pattern on few settings: the criterion was formulated after inspecting them, so we offer it as a heuristic rather than a validated threshold. Neither the share of spread still to come at review nor the tail weight of final sizes explains the pattern (X is as heavy-tailed as Weibo yet converts well); the relevant quantity is the forecast's absolute error at the scale of the remaining spread, which a practitioner can measure on historical outcomes before choosing between subtraction and retraining.
+\emph{Controlled test.} To test the heuristic away from the settings that suggested it, we inject known errors: at matched decision ages on X, all Twitter and all Weibo cascades, $\hat V=V\exp(\sigma z)$ with $z\sim\mathcal N(0,1)$ and $\sigma\in\{0.05, 0.1, 0.2, 0.35, 0.5, 0.75, 1, 1.5, 2\}$ (3 draws each), scored at 2, 5, 10 and 20\% budgets (324 cells). Recovery is the share of the terminal forecast's shortfall to the oracle that subtraction closes, $(J(\hat V-N)-J(\hat V))/(1-J(\hat V))$. Spearman correlation between the heuristic and recovery: $-0.77$.
+\begin{center}\small\begin{tabular}{@{}lrr@{}}\toprule Error-to-remaining & Cells & Median recovery\\\midrule
+0--0.25 & 24 & $96$\%\\
+0.25--0.5 & 36 & $88$\%\\
+0.5--0.75 & 12 & $61$\%\\
+0.75--1 & 36 & $62$\%\\
+1--1.5 & 12 & $-4$\%\\
+$\geq$ 1.5 & 204 & $-5$\%\\
+\bottomrule\end{tabular}\end{center}
+Subtraction closes most of the shortfall below a ratio of about 0.5, part of it between 0.5 and 1, and none above 1, in line with the observed settings (queue 0.50 and X 0.52 convert well, Weibo 1.20 does not). A practical rule: subtract when the historical ratio is well below 1; retrain on remaining spread when it approaches or exceeds 1.
 Evaluating all cascades instead of the false subsets raises the selected count at a 10\% budget from 58 to 214 (Twitter) and from 231 to 466 (Weibo). Refit intervals (300 replicates, matched clock):
 \begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule Source & Target gap & Feature gap & $J(\hat R_2)-J(\hat V)$ & Conversion & Residual\\\midrule
 Twitter, all & 22.13 [17.18, 27.77] & 2.04 [-1.21, 5.69] & 20.09 [14.74, 26.13] & 15.75 [10.12, 21.83] & 6.38 [3.13, 10.16]\\
@@ -152,5 +162,15 @@ Final-size ranking overtakes remaining-spread ranking only when an already-made 
 10\% & 96.76 & 87.66 & 96.33 & 95.94 & 95.27\\
 20\% & 98.42 & 93.49 & 98.20 & 98.14 & 97.56\\
 \bottomrule\end{tabular}\end{center}
+\emph{Note effect decaying with post age.} If a displayed note's effect halves every 6, 12 or 24 hours of post age at service (credit $=$ remaining spread $\times 0.5^{\text{age}/h}$; aligned greedy uses the same credit), seed-0 queue values are:
+\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule Half-life & Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule
+6 h & 2\% & 82.60 & 63.87 & 71.40 & 68.36 & 84.75\\
+6 h & 10\% & 90.08 & 76.73 & 90.70 & 88.47 & 89.71\\
+12 h & 2\% & 88.28 & 70.17 & 77.70 & 77.30 & 88.47\\
+12 h & 10\% & 93.59 & 81.67 & 93.77 & 92.35 & 92.35\\
+24 h & 2\% & 91.00 & 73.99 & 80.87 & 81.78 & 90.32\\
+24 h & 10\% & 95.19 & 84.51 & 95.10 & 94.17 & 93.65\\
+\bottomrule\end{tabular}\end{center}
+Decaying effects widen the target gap (late service of a large post is worth less) and leave the feature gap small at 10\% capacity; at 2\% capacity last-hour reposts beat the full model for 6- and 12-hour half-lives and trail it by 0.7 points for 24 hours, reinforcing that tight capacity favours the raw signal.
 \emph{Temporal validation.} Instead of shuffled cross-fitting, X posts are cut into creation-time quintiles; for each of the last four, all models are trained on earlier quintiles only (3 age draws, 12 splits). Values at a 10\% budget: $\hat R$ 92.88, $\hat V$ 81.88, $\hat R_2$ 92.21, $\hat V-N$ 90.44, last hour 91.04; target gap 11.00 (smallest split 9.38) and feature gap 0.67 points.
 \emph{Loss of the two-input queue model.} Refitting the two-input remaining model with a Poisson loss on raw counts (other rules unchanged, seed 0) gives, at 2/5/10/20\% capacity, 86.88, 91.16, 95.54, 97.85. Last-hour reposts reach 91.76, 92.05, 94.77, 97.25 at the same capacities.
