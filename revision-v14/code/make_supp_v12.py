@@ -13,7 +13,7 @@ L = []
 w = L.append
 
 w(r"\section{Revision analyses}")
-w(r"All analyses in this section are new; scripts are in \nolinkurl{revision-v12/code/} and results in \nolinkurl{revision-v12/results/} of the artifact. Hyperparameters are those of the main text unless stated. Seeds are recorded in each result file.")
+w(r"All analyses in this section are new; scripts and result files are in the artifact's revision code and results folders. Hyperparameters are those of the main text unless stated. Seeds are recorded in each result file.")
 
 # S10.1 refit intervals
 w(r"\subsection{Intervals that refit every model}")
