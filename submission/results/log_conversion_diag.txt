@@ -1,0 +1,10 @@
+twitter 27.3
+weibo 57.6
+wrote D:\2026-11-02-WSDM-10-CounterAct-20261105T060704Z-1-001\2026-11-02-WSDM-10-CounterAct\revision-work\v12\results\conversion_diagnostic.json
+twitter-false 0.66 0.56
+twitter-all 0.62 0.71
+weibo-false 1.1 0.11
+weibo-all 1.2 0.02
+x 0.52 0.74
+queue 0.5 0.96
+spearman -1.0

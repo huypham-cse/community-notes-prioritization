@@ -1,0 +1,3 @@
+twitter done 988.1
+weibo done 1944.9
+wrote D:\2026-11-02-WSDM-10-CounterAct-20261105T060704Z-1-001\2026-11-02-WSDM-10-CounterAct\revision-work\v12\results\cascade_refit.json

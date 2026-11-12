@@ -1,7 +1,7 @@
 {
   "scope": "Anonymized copy of artifact code/results/docs; data/ and work/ excluded.",
   "source_root": "<WORKSPACE>/WSDM-10-CounterAct/WSDM-10-CounterAct/artifact",
-  "files": 989,
+  "files": 988,
   "changed": {
     "results/acceptance-v2/verification.json": {
       "original_sha256": "e550392abcb4983deab98c20cc8e1a0fad98c4d00245fc9b833f331898883163",
@@ -108,7 +108,7 @@
     "code/acceptance_overlap_v2.py": "a98f775bbe1840900c43279b5ec6c98e558d950f46f67279c24f546aedf9b2fb",
     "code/acceptance_queue_shape_fix_v2.py": "e42f5adad501eed828be6ae141212031b973c219d18001d0b97c554c1e2a651e",
     "code/acceptance_queue_v2.py": "fd93a26ac9ede4142d22c6d9410fac90b40301e83e9a4a142153d7eb4c966997",
-    "code/audit_project_v5.py": "e1a404bf3d7025d69110e1f5d7473212e752ca0b298d6b94f9b7e89d3afb230a",
+    "code/audit_project_v5.py": "bd1fa5bd6fe567c4e13de3e172c2463d6f72b3690187b07748e680ffa7a0fa39",
     "code/audit_runtime_models_v5.py": "5649abcd124ea59bc54c5b1f0357cf2aba39d6bda79bec467675e3fdd78cc36f",
     "code/build_canonical_package.py": "ece2a8c3b57f64d6f152e49692f2ccef4f01f08da39c197e275b20afa8528128",
     "code/build_revision_documents.py": "c26523866fcc5a0ff231cb68fe8baccf081256d709e1deff02db50676198ad8f",
@@ -219,8 +219,7 @@
     "results/x_scaled.json": "f53a2d4e18948f724ddaee6024275217632bf1332e4c41e9ee1e4ef8e61fab03",
     "docs/protocols/CROSS-SOURCE-PROTOCOL.md": "a41a6ab697f4690f5eb4b667288245dce4d4e85a186f48f40aba983e09f3e0e2",
     "docs/protocols/QUEUE-PROTOCOL.md": "861918cc271269d03ffeb3b41814e2dafc766df1611fdfb2ce1c15a36a7a3e59",
-    "docs/protocols/TERMINAL-LOSS-CONTROL-PROTOCOL.md": "27bdb8739ebf2c9168a26acb313b3320a6ed4d396b0dad62a667c60744782edc",
-    "docs/protocols/TERMINAL-LOSS-CONTROL-PROTOCOL.vi.md": "34cbb9ca6483fb9ea8f2658681d53360497bfe3d84fd8c2d5aa82314bcef2d7e",
+    "docs/protocols/TERMINAL-LOSS-CONTROL-PROTOCOL.md": "923743d9a7685929077138090fdf8a5a3daf9dd03d1f48aca91832117c003ff5",
     "results/acceptance-v2/balance-execution.log": "9e36ea0671b8dc42f8699cc341c825f08eccd2751aec95395e4f485608cbfd1f",
     "results/acceptance-v2/design_feasibility.json": "0578bb2c3fc245af84096c5bb0982c94821ea9f26aa4c618fd4905d43e889aee",
     "results/acceptance-v2/effects-execution-r2.log": "030fb5c26f0829ef1f4f34afb4ddc2bb9bb2b7c54a1689e4a3e7112649f64135",

@@ -1,7 +1,7 @@
 # Terminal-loss control protocol
 
-English translation of the protocol written before any model in this control was fitted (original
-in `TERMINAL-LOSS-CONTROL-PROTOCOL.vi.md`; the run's `summary.json` records the original's SHA-256).
+Protocol written before any model in this control was fitted (the run's `summary.json` records the
+SHA-256 of the pre-fit protocol file).
 
 ## Question
 

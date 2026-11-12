@@ -1,6 +1,11 @@
-# Artifact: Fact-Checking What Is Still Spreading — Align the Target, Then Price the Features
+# Artifact: When Can a Virality Forecast Order a Fact-Checking Queue? Evidence from Displayed Community Notes
 
 Code and aggregate results for the anonymous WSDM 2027 short-paper submission and its supplement.
+
+**Start here:** `submission/` holds the submitted paper (`paper/main.pdf`, `paper/supplement.pdf`, LaTeX source), the
+scripts behind its displayed-note evaluation and robustness checks, their aggregate results, and a map from every
+table and figure to its script and result file (`submission/README.md`). The folders below hold the shared loaders
+and the earlier benchmark and queue-replay runs that the paper's benchmark rows and supplement S1--S9 read.
 All absolute local paths in this copy are replaced by `<WORKSPACE>` or `<USER_HOME>`.
 
 ## What is and is not included
@@ -13,7 +18,9 @@ All absolute local paths in this copy are replaced by `<WORKSPACE>` or `<USER_HO
 
 Python 3.12.10, numpy 2.5.3, scipy 1.18.1, scikit-learn 1.9.1, one CPU thread per process (versions are also recorded in each run's manifest). The legacy README's runtime note describes earlier runs.
 
-## Paper element → script → result
+## Benchmark and queue-replay runs: element → script → result
+
+"Table" and "Fig." below refer to the benchmark tables of the supplement and to the queue panel of Figure 2.
 
 | Paper element | Script (in `code/`) | Result |
 |---|---|---|

@@ -1,0 +1,10 @@
+0 R {'max_leaf_nodes': 31, 'learning_rate': 0.03, 'min_samples_leaf': 200} 141.1
+0 V {'max_leaf_nodes': 31, 'learning_rate': 0.03, 'min_samples_leaf': 200} 219.5
+0 R2 {'max_leaf_nodes': 15, 'learning_rate': 0.03, 'min_samples_leaf': 20} 328.2
+0 V2 {'max_leaf_nodes': 15, 'learning_rate': 0.08, 'min_samples_leaf': 200} 450.6
+1 R {'max_leaf_nodes': 15, 'learning_rate': 0.08, 'min_samples_leaf': 200} 691.6
+1 V {'max_leaf_nodes': 31, 'learning_rate': 0.08, 'min_samples_leaf': 200} 799.8
+1 R2 {'max_leaf_nodes': 15, 'learning_rate': 0.08, 'min_samples_leaf': 20} 921.8
+1 V2 {'max_leaf_nodes': 15, 'learning_rate': 0.08, 'min_samples_leaf': 200} 1024.3
+wrote D:\2026-11-02-WSDM-10-CounterAct-20261105T060704Z-1-001\2026-11-02-WSDM-10-CounterAct\revision-work\v12\results\x_tuned.json
+{'R': 92.98, 'V': 82.33, 'R2': 92.23, 'V2': 84.98, 'conv': 90.8, 'velocity': 91.04}

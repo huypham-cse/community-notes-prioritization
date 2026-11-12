@@ -1,0 +1,11 @@
+draw 0 fold 0 176.6
+draw 0 fold 1 359.3
+draw 0 fold 2 926.0
+draw 0 fold 3 1451.2
+draw 0 fold 4 1916.9
+draw 1 fold 0 2415.2
+draw 1 fold 1 2754.3
+draw 1 fold 2 3030.5
+draw 1 fold 3 3233.4
+draw 1 fold 4 3424.8
+wrote D:\2026-11-02-WSDM-10-CounterAct-20261105T060704Z-1-001\2026-11-02-WSDM-10-CounterAct\revision-work\v12\results\x_gru.json

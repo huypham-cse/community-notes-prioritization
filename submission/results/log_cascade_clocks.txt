@@ -1,0 +1,15 @@
+twitter C0 33.5
+twitter C1 67.3
+twitter C2 98.1
+twitter C3_0.25 128.7
+twitter C3_0.5 162.1
+twitter C3_1.0 192.7
+twitter C4 224.1
+weibo C0 264.7
+weibo C1 303.5
+weibo C2 344.8
+weibo C3_0.25 383.1
+weibo C3_0.5 424.3
+weibo C3_1.0 464.4
+weibo C4 502.6
+wrote D:\2026-11-02-WSDM-10-CounterAct-20261105T060704Z-1-001\2026-11-02-WSDM-10-CounterAct\revision-work\v12\results\cascade_clocks.json

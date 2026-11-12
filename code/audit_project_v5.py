@@ -27,7 +27,7 @@ DEFAULT_OUT=ROOT/'revision-work/EXECUTION-v5'
 OUTPUT_NAMES={'FILE-INVENTORY.json','ARCHIVE-INVENTORY.json','DATA-SCHEMAS.json','PARAMETER-REGISTRY.json',
               'MD-READ-RECEIPT.json','PRESERVATION.json','REQUIREMENTS-MAP.md','AUDIT-SUMMARY.json','OUTPUT-MANIFEST.json'}
 ID_RX=re.compile(r'(?<![A-Za-z0-9_])(?:A\d{1,2}|B\d{1,2}|R\d{1,2}(?:\.\d{1,2})?[a-z]?|[ENPIQ]\d{2}|P[012])(?![A-Za-z0-9_])')
-NEED_RX=re.compile(r'\b(must|required|shall|pending|unresolved|failed|unsupported|not done|do not|never|before|gate|stop|no.go|preserv|freeze|frozen)\b|không|chưa|phải|giữ|cổng|bắt buộc',re.I)
+NEED_RX=re.compile(r'\b(must|required|shall|pending|unresolved|failed|unsupported|not done|do not|never|before|gate|stop|no.go|preserv|freeze|frozen)\b',re.I)
 META_RX=re.compile(r'seed|split|cutoff|horizon|window|budget|capacity|lag|rho|alpha|beta|gamma|theta|learner|model|loss|fold|draw|boot|rep|config|protocol|bound|tol|threshold|age|bin|eligible|count|n_|^n$|param|training|sample|role|clip|calibrat|method|scope|design|epoch|simulation|iteration|learning|thread|version|feature|estimand|support',re.I)
 PRIVATE_RX=re.compile(r'(^|[./_])(ids?|matches|rows|indices|offsets|times_min|post_ids|tweet_ids)([./_]|$)',re.I)
 

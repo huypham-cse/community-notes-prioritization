@@ -1,0 +1,9 @@
+twitter C0 51.3
+twitter C1 129.8
+twitter C2 245.8
+twitter C4 341.4
+weibo C0 479.8
+weibo C1 619.3
+weibo C2 688.8
+weibo C4 758.6
+wrote D:\2026-11-02-WSDM-10-CounterAct-20261105T060704Z-1-001\2026-11-02-WSDM-10-CounterAct\revision-work\v12\results\conversion_shares.json

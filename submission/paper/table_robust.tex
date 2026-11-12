@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l@{\hspace{4pt}}r@{\hspace{5pt}}r@{\hspace{5pt}}l@{}}
+\toprule
+Setting & $\Rhat$ & $\Vhat$ & Reuse cost\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Averted reposts, displayed notes}}\\
+Main estimate & \BenRem & \BenFin & \BRTenCost{} \BRTenCostCI\\
+Later posts, earlier training & \BTRem & \BTFin & \BTCost\\
+Plain donor means$^\dagger$ & \BPlainRem & \BPlainFin & \BenPlainTarget{} \BenPlainTargetCIOne\\
+One random donor$^\dagger$ & \BSingleRem & \BSingleFin & \BenSingleTarget{} \BenSingleTargetCIOne\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Remaining spread}}\\
+X, 193,938 never-noted posts & \XFullOne & \XTerminalOne & \XTargetOne{} \XRefitTargetOne\\
+\quad expanding-window training & \TempR & \TempV & \TempGap\\
+\quad each model tuned for its target & \TunedR & \TunedV & \TunedGap\\
+\quad point-process outputs & \SeisXRem & \SeisXFin & \SeisXGap\\
+Twitter, 575 false cascades & \TwFullOne & \TwTerminalOne & \TwTargetOne{} \TwRefitTargetOne\\
+Weibo, 2,313 false cascades & \WbFullOne & \WbTerminalOne & \WbTargetOne{} \WbRefitTargetOne\\
+Queue replay, 104,545 posts & \QFullOne & \QTerminalOne & \QTargetOne{} \QRefitTenTargetOne\\
+\quad observed paths only & \ObsQR & \ObsQV & \ObsQGap\\
+\bottomrule
+\end{tabular}
