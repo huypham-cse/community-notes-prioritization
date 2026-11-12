@@ -137,7 +137,7 @@ w(r"\bottomrule\end{tabular}\end{center}")
 
 # S10.7 point-process baseline, 2x2 design, value of past exposure, decision-age strata
 se = J("seismic.json")
-w(r"\subsection{A published final-popularity predictor, the full $2\times2$ design and the value of past exposure}")
+w(r"\subsection{A simplified SEISMIC-style predictor, the full $2\times2$ design and the value of past exposure}")
 w(r"\emph{SEISMIC-style estimator.} Following SEISMIC (Zhao et al., KDD 2015), infectiousness at the decision age $t$ is $p_t=N(t)/\sum_i\Phi(t-t_i)$ over observed reposts $t_i$, with the power-law memory kernel $\phi(s)=c_0$ for $s\le s_0$ and $c_0(s/s_0)^{-(1+\theta)}$ after ($s_0=5$ minutes on X's clock, rescaled like the horizon; $\theta=0.242$), and expected further first-generation reposts are $p_t\sum_i[\Phi(H-t_i)-\Phi(t-t_i)]$. SEISMIC's published output is final popularity, $N(t)$ plus expected further reposts as $H\to\infty$. Per-repost follower counts are not available, so every repost has unit exposure and the branching correction is dropped; the estimator needs no training and no target choice. \emph{Two-input terminal model} $\hat V_2$ completes the target-by-input design. \emph{Value of past exposure:} rules are re-scored with value $R+\alpha N(t)$, where $\alpha$ is the worth of an already-made repost relative to a future one. Means over %d (Twitter/Weibo) and %d (X) decision-age draws at a 10\%% budget." % (se["draws"]["cascades"], se["draws"]["x"]))
 w(r"\begin{center}\small\begin{tabular}{@{}lrrrrrrr@{}}\toprule Setting & $\hat R$ & $\hat V$ & $\hat R_2$ & $\hat V_2$ & SEISMIC remaining & SEISMIC final & Last hour\\\midrule")
 for (src, sub), l in ((("twitter", "false"), "Twitter, false"), (("twitter", "all"), "Twitter, all"), (("weibo", "false"), "Weibo, false"), (("weibo", "all"), "Weibo, all"), (("x", "all"), "X")):
@@ -156,7 +156,7 @@ w(r"Final-size ranking overtakes remaining-spread ranking only when an already-m
 # S10.8 target-specific tuning (X) and observed-path queue
 if (RES / "x_tuned.json").exists() and (RES / "queue_observed.json").exists():
     xt = J("x_tuned.json"); qo = J("queue_observed.json")
-    w(r"\subsection{Target-specific tuning and observed-path queues}")
+    w(r"\subsection{Tuning, temporal validation, observed-path queues, loss and decaying effects}")
     w(r"\emph{Tuning.} On X, each model is tuned for its own target over %d settings (leaves 15--127, learning rate .03--.15, minimum leaf 20--200, up to 1,000 trees with early stopping), selected by validation error on an inner 80/20 split of training rows, then cross-fitted (%d draws). Values at a 10\%% budget: $\hat R$ %s, $\hat V$ %s, $\hat R_2$ %s, $\hat V_2$ %s, $\hat V-N$ %s, last hour %s; target gap %s and feature gap %s points." % (
         xt["grid_size"], xt["draws"], f(xt["values"]["0.1"]["R"]), f(xt["values"]["0.1"]["V"]), f(xt["values"]["0.1"]["R2"]), f(xt["values"]["0.1"]["V2"]), f(xt["values"]["0.1"]["conv"]), f(xt["values"]["0.1"]["velocity"]),
         f(xt["values"]["0.1"]["R"] - xt["values"]["0.1"]["V"]), f(xt["values"]["0.1"]["R"] - xt["values"]["0.1"]["R2"])))
@@ -183,6 +183,26 @@ if (RES / "queue_r2loss.json").exists():
     ql = J("queue_r2loss.json")["remaining"]
     w(r"\emph{Loss of the two-input queue model.} Refitting the two-input remaining model with a Poisson loss on raw counts (other rules unchanged, seed 0) gives, at 2/5/10/20\%% capacity, %s." % ", ".join(f(ql[c]["R2"]) for c in ("0.02", "0.05", "0.1", "0.2")) +
       r" Last-hour reposts reach %s at the same capacities." % ", ".join(f(ql[c]["velocity"]) for c in ("0.02", "0.05", "0.1", "0.2")))
+
+if (RES / "benefit.json").exists():
+    bj = J("benefit.json"); B = bj["budgets"]; rules = list(B["0.1"]["rules"])
+    w(r"\subsection{Value measured by estimated note benefit}")
+    w(r"Every result above scores rules by remaining reposts, an assumed value. Here value is the benefit actually estimated for a displayed note. We take the %s X posts whose note was displayed within 36 hours and review each at its actual display time (median %.1f hours). A post's benefit is the reposts its note is estimated to have averted, $(c_H-c_k)-(N_H-N_k)$, where $c$ is the no-note counterfactual path (mean increment of 20 matched never-displayed donors, rescaled to a cross-fitted regression-corrected total, as for the queue's imputed paths in Section 3) and $N$ the observed path. Notes averted %.0f\%% of counterfactual remaining reposts in total. Ranking models are trained only on never-displayed posts at sampled ages ($%d$ draws, scores averaged), so no treated outcome enters training, and the counterfactual correction is fitted independently of them. Entries are the share of the largest averted total obtainable at each budget; the last row ranks by the counterfactual remaining spread itself, an infeasible ceiling that shows how well remaining spread tracks benefit." % (f"{bj['n_posts']:,}", bj["median_display_h"], 100 * bj["averted_share"], bj["draws"]))
+    w(r"\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule Rule & 2\% & 5\% & 10\% & 20\% & Averted/post (10\%)\\\midrule")
+    for r in rules:
+        w(f"{r} & " + " & ".join(f"{100 * B[q]['rules'][r]['oracle_share']:.1f}" for q in ("0.02", "0.05", "0.1", "0.2")) + f" & {B['0.1']['rules'][r]['averted_per_post']:,.0f}\\\\")
+    w(r"\bottomrule\end{tabular}\end{center}")
+    iv_ = B["0.1"]["intervals"]
+    w(r"At 10\%%, %d post resamples with fixed scores give: predicted remaining minus predicted final size $[%.1f, %.1f]$ points; final size minus observed reposts minus predicted final size $[%.1f, %.1f]$; predicted remaining minus last-hour reposts $[%.1f, %.1f]$. The benefit estimate inherits the matching assumptions of the counterfactual. In the archived estimator run, untreated posts given pseudo display ages show an overall effect of $-1.3$\%% $[-3.7, 0.8]$ and a remaining-minus-final-size contrast of 10 $[-14, 33]$ averted reposts per checked post at 10\%%, against 359 $[315, 404]$ for noted posts, so the contrast is not produced by the estimator; its placebo slope across forecast deciles ($-1.26$ points per decile, $[-2.70, 0.09]$) shows it is not neutral to fine effect heterogeneity. We therefore use this measure to check the direction and size of the main answers, not as a causal effect of ranking." % (bj["n_boot"], *[100 * x for x in iv_["remaining_minus_final"]], *[100 * x for x in iv_["converted_minus_final"]], *[100 * x for x in iv_["remaining_minus_last_hour"]]))
+
+alts = [(p_, J(f"benefit_{p_}.json")) for p_ in ("cf_cum_plain", "cf_cum_single") if (RES / f"benefit_{p_}.json").exists()]
+if alts:
+    w(r"\emph{Counterfactual choice.} Because the corrected counterfactual is itself a remaining-spread estimate, we repeat the check with counterfactual paths that share less with the ranking models: plain donor means without regression correction, and one random donor per post. Values at 10\% (predicted remaining / predicted final size / final size minus observed / two inputs / last hour / counterfactual-remaining ceiling):")
+    for p_, bq in alts:
+        rr = bq["budgets"]["0.1"]["rules"]; iv2 = bq["budgets"]["0.1"]["intervals"]["remaining_minus_final"]
+        w(r"%s: %s; remaining minus final size $[%.1f, %.1f]$ (%d post resamples, fixed scores)." % ({"cf_cum_plain": "Plain matching", "cf_cum_single": "Single donor"}[p_],
+          " / ".join(f"{100 * rr[r]['oracle_share']:.1f}" for r in ("Predicted remaining", "Predicted final size", "Final size minus observed", "Age + last hour (remaining)", "Last-hour reposts", "Counterfactual remaining (oracle-free)")), 100 * iv2[0], 100 * iv2[1], bq["n_boot"]))
+    w(r"With noisier counterfactuals the benefit departs further from remaining spread (the ceiling stays near 84\% while every feasible rule falls), yet the ordering is unchanged: predicted remaining beats predicted final size, subtraction recovers most of the difference, and two inputs match the full model.")
 
 (PAPER / "supp_v12.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
 print("ok", len(L))

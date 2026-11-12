@@ -1,0 +1,158 @@
+{
+ "path": "cf_cum_single",
+ "seed": 20261123,
+ "draws": 3,
+ "n_posts": 27307,
+ "median_display_h": 12.75,
+ "averted_share": 0.4482117560336658,
+ "budgets": {
+  "0.02": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.4137113540220043,
+     "averted_per_post": 3194.514652014652
+    },
+    "Predicted final size": {
+     "oracle_share": 0.32993753550466737,
+     "averted_per_post": 2547.6465201465203
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.4360840086385302,
+     "averted_per_post": 3367.2673992673995
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.4042288949583669,
+     "averted_per_post": 3121.2948717948716
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.3944909801838,
+     "averted_per_post": 3046.102564102564
+    },
+    "Reposts so far": {
+     "oracle_share": 0.19333253478716175,
+     "averted_per_post": 1492.8369963369964
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.8522721208160826,
+     "averted_per_post": 6580.906593406594
+    }
+   },
+   "intervals": {}
+  },
+  "0.05": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.522716512823386,
+     "averted_per_post": 2460.547252747253
+    },
+    "Predicted final size": {
+     "oracle_share": 0.4154926486723722,
+     "averted_per_post": 1955.8197802197801
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.5214644448490904,
+     "averted_per_post": 2454.65347985348
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.5027469235234703,
+     "averted_per_post": 2366.5457875457873
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.5044872124095577,
+     "averted_per_post": 2374.737728937729
+    },
+    "Reposts so far": {
+     "oracle_share": 0.30906064553480966,
+     "averted_per_post": 1454.8197802197801
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.8502251232224759,
+     "averted_per_post": 4002.205860805861
+    }
+   },
+   "intervals": {}
+  },
+  "0.1": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.5902820957207323,
+     "averted_per_post": 1781.5269132186013
+    },
+    "Predicted final size": {
+     "oracle_share": 0.5197185533608778,
+     "averted_per_post": 1568.5595020139144
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.5949639759706348,
+     "averted_per_post": 1795.6572683998536
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.5836091727970504,
+     "averted_per_post": 1761.3874038813622
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.5711309124813541,
+     "averted_per_post": 1723.7268399853533
+    },
+    "Reposts so far": {
+     "oracle_share": 0.4257479149011546,
+     "averted_per_post": 1284.9472720615158
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.8419920617925692,
+     "averted_per_post": 2541.2112779201757
+    }
+   },
+   "intervals": {
+    "remaining_minus_final": [
+     0.05479316197028603,
+     0.09018807846559113
+    ],
+    "remaining_minus_last_hour": [
+     0.006541705683171989,
+     0.029980056450864538
+    ],
+    "converted_minus_final": [
+     0.04393639224189196,
+     0.08859047022036033
+    ]
+   }
+  },
+  "0.2": {
+   "rules": {
+    "Predicted remaining": {
+     "oracle_share": 0.689424907308958,
+     "averted_per_post": 1226.1743270463285
+    },
+    "Predicted final size": {
+     "oracle_share": 0.6315668145117658,
+     "averted_per_post": 1123.2710126350485
+    },
+    "Age + last hour (remaining)": {
+     "oracle_share": 0.696312527908212,
+     "averted_per_post": 1238.424281267167
+    },
+    "Final size minus observed": {
+     "oracle_share": 0.6853955200453676,
+     "averted_per_post": 1219.007874015748
+    },
+    "Last-hour reposts": {
+     "oracle_share": 0.6738370801850743,
+     "averted_per_post": 1198.4506500640907
+    },
+    "Reposts so far": {
+     "oracle_share": 0.5683980148348909,
+     "averted_per_post": 1010.9223585423915
+    },
+    "Counterfactual remaining (oracle-free)": {
+     "oracle_share": 0.8319557302785657,
+     "averted_per_post": 1479.6720380882623
+    }
+   },
+   "intervals": {}
+  }
+ },
+ "n_boot": 300,
+ "seconds": 17.4,
+ "note": "benefit = estimated reposts averted by the displayed note (cross-fitted bias-corrected counterfactual); oracle_share uses the same benefit as gain"
+}
