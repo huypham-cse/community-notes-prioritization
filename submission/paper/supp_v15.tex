@@ -26,3 +26,30 @@ $\geq$24 & 5,013 & 98\% & 86.1 & 71.8 & 75.1 & 71.6 & 14.2 [10.4, 17.9] & 0.71 &
 The reuse cost rises with every later bin. Subtraction closes the gap in every bin up to 24 hours and stops doing so afterwards, in the bin where the error-to-remaining ratio is highest; the Poisson-loss forecast, whose ratio there exceeds 2, recovers nothing. The first bin holds few posts and its interval is wide.
 
 \emph{Temporal hold-out.} Ranking models are trained only on the 95,795 never-displayed posts created before the panel's median creation time and evaluated on the 12,480 notes displayed on posts created after it (five age draws). At a 10\% budget: predicted remaining 89.5, predicted final size 81.0, final size minus observed 89.3, two inputs 89.5, last-hour reposts 87.9. For notes shown after 12 hours: 93.4, 78.2, 92.1, 93.4 and 90.6.
+
+\emph{Display delay under the simpler counterfactuals.} Reuse cost at a 10\% budget inside each delay group, for the main counterfactual and the two of S10.9 that share less with the ranking models:
+\begin{center}\small\begin{tabular}{@{}lrrrr@{}}\toprule Counterfactual & All notes & $<$6 h & 6--12 h & $\geq$12 h\\\midrule
+Cross-fitted correction (main) & 11.6 & 1.4 & 1.9 & 17.2\\
+Plain donor means & 8.8 & -2.1 & -3.8 & 10.5\\
+One random donor & 7.1 & -0.5 & -3.4 & 7.3\\
+\bottomrule\end{tabular}\end{center}
+All three constructions place the cost in notes shown after twelve hours. With the two simpler constructions there is no cost before twelve hours, and inside the seven narrower bins of the table above the final-size forecast is not worse than the remaining forecast (differences of $-1$ to $-9$ points): their cost comes from late posts of different ages competing for the same reviews. The rise across narrow bins in the main-text figure therefore rests on the regression-corrected counterfactual.
+
+\emph{Target contrast inside a neural sequence model.} The GRU of S10.4 (one layer, 32 hidden units, the full 15-minute repost sequence up to the review bin plus age, followers and verification; 8 epochs, one age draw) is trained twice, on log remaining spread and on log final size. Values at 2/5/10/20\% budgets.
+\begin{center}\small\begin{tabular}{@{}llrrrr@{}}\toprule Value & Score & 2\% & 5\% & 10\% & 20\%\\\midrule
+Remaining spread, never-displayed X posts (cross-fitted) & GRU, remaining & 87.3 & 89.6 & 92.3 & 96.0\\
+ & GRU, final size & 73.3 & 76.7 & 81.3 & 89.2\\
+ & GRU, final size minus observed & 83.3 & 86.5 & 89.5 & 93.4\\
+Averted reposts, displayed notes & GRU, remaining & 81.3 & 86.2 & 87.7 & 90.4\\
+ & GRU, final size & 64.6 & 71.4 & 76.7 & 82.3\\
+ & GRU, final size minus observed & 82.1 & 86.4 & 87.4 & 90.2\\
+\bottomrule\end{tabular}\end{center}
+For notes shown after 12 hours (10\% budget) the three scores reach 86.9, 71.2 and 86.5.
+
+\emph{Is the value measure a rescaled remaining spread?} If notes averted a constant share of each post's no-note remaining spread, averted reposts would be proportional to it and a remaining-spread forecast would win by construction. They do not. The table gives the share of no-note remaining spread that notes averted, by display delay, with the rank correlation between a post's averted reposts and its no-note remaining spread and the overlap of their top deciles.
+\begin{center}\small\begin{tabular}{@{}lrrrrrrrr@{}}\toprule Counterfactual & All & $<$6 h & 6--12 h & 12--18 h & 18--24 h & $\geq$24 h & Rank corr. & Top-decile overlap\\\midrule
+Cross-fitted correction (main) & 51\% & 53\% & 51\% & 48\% & 43\% & 37\% & 0.78 & 79\%\\
+Plain donor means & 46\% & 52\% & 47\% & 40\% & 32\% & 19\% & 0.72 & 77\%\\
+One random donor & 45\% & 51\% & 45\% & 39\% & 29\% & 15\% & 0.60 & 79\%\\
+\bottomrule\end{tabular}\end{center}
+The averted share falls with delay under every construction, so a late review is worth less than its remaining spread suggests, and about a fifth of the posts with the largest remaining spread are not among those with the largest averted reposts.

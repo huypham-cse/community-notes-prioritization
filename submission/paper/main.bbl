@@ -2,7 +2,7 @@
 %%% Do NOT edit. File created by BibTeX with style
 %%% ACM-Reference-Format-Journals [18-Jan-2012].
 
-\begin{thebibliography}{30}
+\begin{thebibliography}{29}
 
 %%% ====================================================================
 %%% NOTE TO THE USER: you can override these defaults by providing
@@ -39,19 +39,6 @@
 \@ifundefined{NAT@parse@date}{}{\let\NAT@parse@date@orig\NAT@parse@date}
 \@ifundefined{NAT@parse@date}{}{\def\NAT@parse@date#1#2#3#4#5#6@@{\NAT@parse@date@orig#1#2#3#4#5#6@@\def\NAT@tempyear{0000}\def\NAT@tempexlab{{?}}\ifx\NAT@year\NAT@tempyear\ifx\NAT@exlab\NAT@tempexlab\def\NAT@date{[n.\,d.]}\else\edef\NAT@date{[n.\,d.]\NAT@exlab}\fi\fi}}
 \makeatother
-
-\bibitem[Allen et~al\mbox{.}(2021)]%
-        {allen2021scaling}
-\bibfield{author}{\bibinfo{person}{Jennifer Allen}, \bibinfo{person}{Antonio~A.
-  Arechar}, \bibinfo{person}{Gordon Pennycook}, {and} \bibinfo{person}{David~G.
-  Rand}.} \bibinfo{year}{2021}\natexlab{}.
-\newblock \showarticletitle{Scaling Up Fact-Checking Using the Wisdom of
-  Crowds}.
-\newblock \bibinfo{journal}{\emph{Science Advances}} \bibinfo{volume}{7},
-  \bibinfo{number}{36} (\bibinfo{year}{2021}), \bibinfo{pages}{eabf4393}.
-\newblock
-\href{https://doi.org/10.1126/sciadv.abf4393}{doi:\nolinkurl{10.1126/sciadv.abf4393}}
-
 
 \bibitem[Ascarza(2018)]%
         {ascarza2018retention}

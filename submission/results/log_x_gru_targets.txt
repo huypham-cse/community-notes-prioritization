@@ -1,0 +1,8 @@
+fold 0 304.3
+fold 1 550.1
+fold 2 785.1
+fold 3 1036.6
+fold 4 1294.3
+bench {'gru_remaining': 92.31, 'gru_final': 81.34, 'gru_final_minus_N': 89.52, 'velocity': 90.87}
+displayed {'gru_remaining': 87.72, 'gru_final': 76.72, 'gru_final_minus_N': 87.37} {'gru_remaining': 86.94, 'gru_final': 71.18, 'gru_final_minus_N': 86.54}
+wrote D:\2026-11-02-WSDM-10-CounterAct-20261105T060704Z-1-001\2026-11-02-WSDM-10-CounterAct\revision-work\v15\results\x_gru_targets.json

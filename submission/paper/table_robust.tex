@@ -7,11 +7,13 @@ Main estimate & \BenRem & \BenFin & \BRTenCost{} \BRTenCostCI\\
 Later posts, earlier training & \BTRem & \BTFin & \BTCost\\
 Plain donor means$^\dagger$ & \BPlainRem & \BPlainFin & \BenPlainTarget{} \BenPlainTargetCIOne\\
 One random donor$^\dagger$ & \BSingleRem & \BSingleFin & \BenSingleTarget{} \BenSingleTargetCIOne\\
+Neural sequence model (GRU) & \GruDispR & \GruDispV & \GruDispGap\\
 \midrule
 \multicolumn{4}{@{}l}{\emph{Remaining spread}}\\
 X, 193,938 never-noted posts & \XFullOne & \XTerminalOne & \XTargetOne{} \XRefitTargetOne\\
 \quad expanding-window training & \TempR & \TempV & \TempGap\\
 \quad each model tuned for its target & \TunedR & \TunedV & \TunedGap\\
+\quad neural sequence model (GRU) & \GruBenR & \GruBenV & \GruBenGap\\
 \quad point-process outputs & \SeisXRem & \SeisXFin & \SeisXGap\\
 Twitter, 575 false cascades & \TwFullOne & \TwTerminalOne & \TwTargetOne{} \TwRefitTargetOne\\
 Weibo, 2,313 false cascades & \WbFullOne & \WbTerminalOne & \WbTargetOne{} \WbRefitTargetOne\\
