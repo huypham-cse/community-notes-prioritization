@@ -1,0 +1,111 @@
+\ifdefined\pdfminorversion\pdfminorversion=7\fi
+\documentclass[sigconf,review,anonymous]{acmart}
+\usepackage{booktabs,amsmath,graphicx}
+\copyrightyear{2027}\acmYear{2027}\setcopyright{none}
+\acmConference[WSDM '27]{Proceedings of the 20th ACM International Conference on Web Search and Data Mining}{February 15--19, 2027}{Hong Kong}
+\acmBooktitle{Proceedings of the 20th ACM International Conference on Web Search and Data Mining (WSDM '27)}
+\acmSubmissionID{110}\acmDOI{}\acmISBN{}
+\settopmatter{printacmref=false}
+\input{numbers}
+\input{finding-ratios}
+\input{decomposition}
+\input{numbers_v12}
+\newcommand{\Rhat}{\hat R}\newcommand{\Rtwo}{\hat R_2}\newcommand{\Vhat}{\hat V}
+\newcommand{\ArtifactLink}{\url{https://anonymous.4open.science/r/WSDM-ShortPaper/}}
+\emergencystretch=1.5em
+\begin{document}
+\title{When Can a Virality Forecast Order a Fact-Checking Queue? Evidence from Displayed Community Notes}
+\author{Anonymous Author(s)}
+\affiliation{\institution{Anonymous Institution}\city{}\country{}}
+\begin{abstract}
+Fact-checks arrive after much of a claim's audience has been reached, and virality forecasts are proposed to decide what to check first. A virality forecast, however, predicts final size, while a note can only act on spread still to come. Using \BenN{} X posts whose Community Notes were displayed, we score queue orderings by the reposts each note is estimated to have averted at its actual display time. At a 10\% budget, ranking by a final-size forecast captures \BenFin\% of the attainable averted reposts and a remaining-spread forecast \BenRem\%; the gap is \BenEarlyGap{} points for notes shown within 6 hours but \BenLateGap{} for notes shown after 12 hours. Subtracting the reposts already observed recovers \BenConvShare\% of it, and a two-input model (post age, last-hour reposts) matches a ten-input one. The same ordering holds on 193,938 never-displayed X posts, Twitter and Weibo rumour cascades and a replayed 104,545-post flagged queue (9--13 points), inside a SEISMIC-style point-process predictor, and under refitting, temporal validation and per-target tuning. Subtraction fails where the forecast errs by more than the spread left to act on. For queue designers, review delay and the prediction target matter far more than model size.
+\end{abstract}
+\begin{CCSXML}
+<ccs2012><concept><concept_id>10002951.10003260.10003282.10003292</concept_id>
+<concept_desc>Information systems~Social networks</concept_desc>
+<concept_significance>500</concept_significance></concept>
+<concept><concept_id>10002951.10003227.10003351</concept_id>
+<concept_desc>Information systems~Data mining</concept_desc>
+<concept_significance>300</concept_significance></concept></ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Information systems~Social networks}
+\ccsdesc[300]{Information systems~Data mining}
+\keywords{misinformation, fact-checking, Community Notes, information cascades, popularity prediction, moderation queues}
+\maketitle
+\raggedbottom\emergencystretch=1.5em
+
+\section{Introduction}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\columnwidth]{assets/fig1_overview.pdf}
+\caption{At an 8-hour review, this flagged post (note never displayed) has 1{,}351 reposts and 1{,}369 still to come; a final-size ranking credits both halves. Step 4 is schematic.}
+\Description{A four-step walkthrough. A numerical panel shows the reposts observed before and after an 8-hour review time for one flagged post. The bottom panel is a schematic contrast between a large finished post and a smaller growing post.}
+\label{fig:walkthrough}
+\end{figure}
+Fact-checks come late: claims are first checked after gathering, on average, 35\% of the online attention they will ever receive~\cite{hortaribeiro2022attention}, and Community Notes often appear hours after a post~\cite{razuvayevskaya2025timeliness}, although displayed notes reduce resharing~\cite{slaughter2025community,chuai2026community,prollochs2022community} and crowds can match professional fact-checkers~\cite{allen2021scaling}. To decide what to check first, platforms and researchers turn to virality: Meta weighs how quickly content is being shared~\cite{meta2026prioritizing}, fact-checkers rate likelihood of spread~\cite{sehat2023misinformation}, and viral-post detectors are motivated by early checking of misleading content~\cite{elmas2023virality}, drawing on a long line of popularity models that forecast how large a cascade will become~\cite{szabo2010predicting,cheng2014can,zhao2015seismic,rizoiu2017hip,haimovich2022popularity}. A final-size forecast, however, also credits the audience a note can no longer reach (Figure~\ref{fig:walkthrough}).
+
+We ask three questions a team holding such a forecast faces. (RQ1)~How much does ordering a fact-checking queue by it cost, and when? (RQ2)~Does subtracting the reposts already observed fix it? (RQ3)~What else (inputs, model size, capacity) is worth paying for? Instead of assuming what a review is worth, we answer on \BenN{} X posts whose notes were actually displayed, scoring each ordering by the reposts its notes are estimated to have averted at their real display times, and we replicate the answers at scale on remaining-spread benchmarks from three cascade sources and a queue replay. Cascade increment and time-dependent point-process predictors~\cite{li2017deepcas,cao2017deephawkes,chen2019cascn,kobayashi2016tideh} and forecaster comparisons~\cite{mishra2016feature,martin2016limits} report accuracy, not decision value under a review budget, and decision-focused learning trains predictors for the decisions they feed~\cite{elmachtoub2022spo}; moderation schedulers~\cite{gocmen2025scheduling,makhijani2021quest}, check-worthiness models~\cite{hassan2017claimbuster} and exposure-based interventions~\cite{kim2018curb,farajtabar2017fake} decide \emph{whether} or \emph{how} to intervene. We measure, for flagged-post queues, how much of that accuracy--decision gap~\cite{fernandezloria2022causal,ascarza2018retention} comes from the choice of target, and how cheaply it can be closed.
+
+\textbf{Contributions.} (i)~\emph{An evaluation on real note displays}: ordering by final size forgoes \BenTarget{} points of the attainable averted reposts, and the loss is a late-review phenomenon (\BenEarlyGap{} points within 6 hours, \BenLateGap{} after 12), stable across six counterfactual constructions and replicated on 193,938 X posts, two rumour corpora and a queue replay with intervals that refit every model. (ii)~\emph{A one-line fix and its limit}: subtracting observed reposts recovers \BenConvShare\% of the loss, and fails when the forecast's historical error exceeds the spread left to act on. (iii)~\emph{Model size barely matters}: once the target is aligned, two inputs match ten, and a larger boosted model, a GRU or per-target tuning add nothing at 10\% capacity.
+
+\section{What is left to act on}
+\label{sec:objective}
+Let $N_i(t)$ be the reposts of post $i$ by age $t$ and $H$ a finite horizon. The remaining spread is $R_i(t;H)=N_i(H)-N_i(t)$. A final-size forecast $\Vhat$ credits both reposts already received and reposts still to come; a remaining forecast $\Rhat$ and the converted forecast $\Vhat-N$ credit only the latter. Because $\Vhat-N=R+(\Vhat-V)$, subtraction ranks by remaining spread plus the forecast's error, which we summarize by the \emph{error-to-remaining ratio}, the median of $|\Vhat-V|/\max(R,1)$ on historical outcomes.
+
+At budget $q$, a score selects $K=\max\{1,\operatorname{round}(qn)\}$ posts, and $J(s)$ is the value of that selection divided by the largest value obtainable from any $K$ posts. For displayed notes, a post's value is its \emph{averted reposts}, $(c_H-c_k)-(N_H-N_k)$, the gap between a no-note counterfactual path $c$ and the observed path after the display bin $k$; for the benchmarks it is the remaining spread $R$. The \emph{reuse cost} is $J(\Rhat)-J(\Vhat)$; it splits exactly into a conversion gain $J(\Vhat-N)-J(\Vhat)$ and a retraining residual. The feature gap is $J(\Rhat)-J(\Rtwo)$, with $\Rtwo$ using only age and last-hour reposts.
+
+\section{Data and comparisons}
+\label{sec:setup}
+\begin{table*}[t]
+\caption{Top-decile selection value: \% of the largest total attainable with the same number of posts. Left: averted reposts of displayed Community Notes at their actual display times (all; shown within 6 hours; after 12 hours). Right: remaining spread on never-displayed X posts and false Twitter/Weibo cascades. Bold: best rule.}
+\label{tab:opportunity}
+\centering\small
+\setlength{\tabcolsep}{6pt}
+\input{table_opportunity}
+\end{table*}
+\textbf{Displayed notes.} The X replication panel of Chuai et al.~\cite{chuai2026community} records reposts in 15-minute bins over 36 hours. For the \BenN{} posts whose note was displayed within 36 hours (median \BenMedH{} hours), the counterfactual path is the mean increment of 20 matched never-displayed donors after the display bin, matched on repost history and followers and rescaled to a cross-fitted regression-corrected total. Notes avert about half of counterfactual remaining reposts. Ranking models are trained only on never-displayed posts, so no displayed post's outcome enters training.
+
+\textbf{Benchmarks.} The X benchmark keeps 193,938 posts flagged as misleading whose notes were never shown. Twitter 15/16 (575 false of 2,139 cascades) and Weibo (2,313 of 4,664)~\cite{ma2017detect,ma2016detecting} receive decision ages from the empirical Community Note delay distribution, on a clock matched by false-cascade half-life (S2). The queue replays 104,545 posts flagged January--June 2024: a post enters at its first misleading note, leaves at 36 hours, and every 15 minutes each rule serves its highest-scoring posts under a capacity set as a share of arrivals; serving credits $r=.461$~\cite{slaughter2025community} of the reposts after service, and values are divided by \emph{aligned greedy}, a hindsight rule (99.31--99.66\% of exact assignment). Queue models train on 81,011 posts created before 2024; 12.1\% of post-display paths are imputed as above.
+
+\textbf{Forecasts and intervals.} Remaining, final-size and two-input forecasts share folds, decision ages and hyperparameters: gradient-boosted trees on log1p targets with ten prefix count/time inputs (queue: plus follower and verification snapshots), 200 iterations, learning rate .08, 31 leaves, minimum leaf 50. $\Vhat-N$ uses a Poisson-loss count model (benchmarks: the back-transformed forecast). Comparators include last-hour reposts, a decayed count and an HOaRC-style index~\cite{gocmen2025scheduling}. \emph{Refit intervals} refit every model in \CascRefitB{} (Twitter, Weibo), \XRefitB{} (X) or \QRefitB{} (queue, calendar-week) resamples with fresh decision ages; intervals on displayed notes resample posts with scores fixed. All are 2.5th--97.5th percentiles.
+
+\begin{table*}[t]
+\caption{Dynamic queue on 104,545 flagged posts. Values are percentages of the same-cell aligned greedy benchmark, a hindsight rule rather than an optimum. The primary 10\%-capacity/no-lag column includes conditional calendar-week ranges. Bold marks the best printed rule. All scenarios and policies appear in Supplementary S3.}
+\label{tab:queue}
+\centering\small
+\setlength{\tabcolsep}{6pt}
+\input{table_queue}
+\end{table*}
+
+\section{Results}
+\label{sec:results}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{assets/fig_main.pdf}
+\caption{(a) Averted reposts captured at a 10\% budget (\% of the attainable total) on displayed Community Notes, by time from posting to display. (b) Queue value (\% of aligned greedy) by capacity, no lag; Table~\ref{tab:queue} gives exact values.}
+\Description{Panel (a): line plot over three display-delay groups. The predicted remaining, final size minus observed and last-hour lines stay between 84 and 89 percent; the predicted final size line falls from 88 percent for notes shown within 6 hours to 70 percent for notes shown after 12 hours. Panel (b): queue value as a percentage of aligned greedy across review capacities for each rule.}
+\label{fig:main}
+\end{figure}
+\textbf{Finding 1: ordering by final size is costly, and the cost sits in late reviews (RQ1).} On displayed notes, the remaining forecast captures \BenRem\% of the attainable averted reposts at a 10\% budget and the final-size forecast \BenFin\% (difference \BenTargetCI; Table~\ref{tab:opportunity}). The loss is concentrated where notes arrive late: \BenEarlyGap{} points \BenEarlyCI{} for notes shown within 6 hours, \BenMidGap{} at 6--12 hours, and \BenLateGap{} \BenLateCI{} after 12 hours, where the final-size forecast falls to \BenLateFin\% (Figure~\ref{fig:main}(a)). The reason is visible in the data: by the time a late note appears, the median post has already received \BenLateObs\% of the reposts it would have reached without the note (\BenEarlyObs\% for notes within 6 hours), and a final-size forecast still ranks posts by that spent audience. Tighter budgets raise the stakes: at 2\% the loss is \BenTwoTarget{} points (S10.9). The ordering does not depend on how the counterfactual is built: with plain donor means or a single random donor per post the loss is \BenPlainTarget{} and \BenSingleTarget{} points; across six donor and correction choices, including ranking models and donors drawn from disjoint halves of the never-displayed posts, remaining minus final size stays between 217 and 363 averted reposts per checked post with intervals above zero; and untreated posts given pseudo display ages show no contrast (S10.9). The remaining-spread benchmarks replicate it at scale: the reuse cost is \TwTarget{} points on Twitter, \WbTarget{} on Weibo, \XTarget{} on X and \QTarget{} in the queue at 10\% capacity, with refit intervals excluding zero everywhere (\TwRefitTarget, \WbRefitTarget, \XRefitTarget, \QRefitTenTarget). It also appears inside a SEISMIC-style point-process estimator~\cite{zhao2015seismic}, which reaches \SeisXFin\% on X when ranked by its final-popularity output but \SeisXRem\% when ranked by its own expected remaining spread (S10.7). On X the benchmark cost is \AgeEarlyGap{} points for reviews at 1--6 hours and \AgeLateGap{} beyond 6 hours, and on Twitter and Weibo it vanishes when every cascade is reviewed at the same point of its own life cycle (S10.2): final size misranks precisely because real reviews are not synchronized with cascades. Training only on earlier posts (\TempTarget{} points) or tuning each model for its own target (\TunedTarget) leaves it intact (S10.8).
+
+\textbf{Finding 2: subtraction recovers most of the loss, unless the forecast errs by more than what remains (RQ2).} On displayed notes, subtracting observed reposts lifts the final-size forecast to \BenConv\%, recovering \BenConvShare\% of the loss, and after 12 hours to \BenLateConv\% against \BenLateRem\% for retraining. In the benchmarks it recovers \DiagShareMin--\DiagShareMax\% of the cost on X, the queue and all Twitter cascades (\QConvGain{} of \QTarget{} points in the queue). It fails on Weibo, where the final-size forecast's historical error-to-remaining ratio is \DiagWb{} (X: \DiagX; queue: \DiagQ) and only retraining recovers the cost (\WbAllRefitResid; S10.6). The ratio marks this limit: none of the \ObsHighN{} real forecasts with a ratio above 1 recovers more than \ObsHighMax\% of its shortfall by subtraction, and among \StructCells{} cells with known injected errors, median recovery above 1 is at most \StructHigh\% under each of four error structures (S10.6).
+
+\textbf{Finding 3: once the target is aligned, model size barely matters (RQ3).} On displayed notes the two-input model reaches \BenTwo\% against \BenRem\% for the full model, and it stays within a point in every display-age group (Table~\ref{tab:opportunity}). The benchmarks agree: richer trajectory and author inputs add \XFeature{} points on X (refit interval \XRefitFeature) and \QFeature{} in the queue at 10\% capacity (\QRefitTenFeature). A much larger boosted model with 24 more history inputs (\XSRhistbig\% against our \XSR\%) and a GRU on the full 15-minute sequence (\XGru\% against \XGruR\%) add nothing (S10.4). In the queue the two-input model keeps \QRetention\% of the full model's total value at 10\% capacity (\QLagRetention\% with a 7-hour service lag), and rules that need no learning (HOaRC-style, last-hour reposts) come within 1.7 points of it (Figure~\ref{fig:main}(b)), and under reposts discounted with a 6- or 12-hour half-life, reposts in the next 6 hours or top-decile precision, reuse costs remain at least \AltTargetMin{} points while input gains stay below 2 (S10.3). If a note's effect halves every 6--24 hours, the queue's reuse cost widens to \DecayTargetMin--\DecayTargetMax{} points (S10.8).
+
+\section{A decision guide}
+\label{sec:scope}
+\textbf{Before ordering a queue by a virality forecast.} (1)~\emph{Look at review delay.} If notes mostly appear within about six hours, a final-size ranking loses little; with longer backlogs, aligning the target is worth over ten points, unless reaching users who already reposted is worth more than about a fifth of reaching new ones (S10.7). (2)~\emph{Subtract before retraining.} At 10\% capacity, ranking by the forecast minus the reposts already observed recovers most of the loss; retrain on remaining spread only if the forecast's historical error-to-remaining ratio reaches 1. (3)~\emph{Do not pay for model size.} Two inputs, age and last-hour reposts, match the full model at 10\% capacity; report learned priorities against velocity rules.
+
+\textbf{Scope.} Inputs are trajectory and author variables; averted reposts rest on matched counterfactuals, which move small contrasts among aligned rules (S6) but not the target contrast; rumour review ages are taken from X. Reposts measure exposure, not truth or harm.
+
+\section*{Ethical Considerations}
+\textbf{Offline scope.} This is a retrospective analysis of public research releases. We made no intervention and contacted no account holder. Reposts are an exposure-volume proxy, not a measure of truth, harm or fairness.
+
+\textbf{Incorrect flags and uneven harms.} Faster attention to a growing but wrongly flagged post can increase suppression harm. A volume priority can also neglect an old post that still harms the people it names. Deployment would need correctness adjudication, effort accounting, appeals and assessment across topics, languages and groups.
+
+\textbf{Data and release.} We use counts, timestamps, labels and author metadata, not post text. Code and aggregate results: \ArtifactLink; raw records are not released.
+
+\clearpage
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}
