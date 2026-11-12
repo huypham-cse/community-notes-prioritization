@@ -1,0 +1,208 @@
+\section{Revision analyses}
+All analyses in this section are new; scripts are in \nolinkurl{revision-v12/code/} and results in \nolinkurl{revision-v12/results/} of the artifact. Hyperparameters are those of the main text unless stated. Seeds are recorded in each result file.
+\subsection{Intervals that refit every model}
+Each replicate resamples cascades (Twitter, Weibo; 500 replicates) or never-displayed posts (X; 100 replicates) with replacement, draws one new decision age per item from the main design, assigns cross-fitting folds by \emph{original} identity so that bootstrap copies never straddle train and test, refits the remaining, terminal and two-input models, and evaluates the false subsets (rumour) or all posts (X) at the stated budget. Queue replicates (100) resample the pre-2024 training posts by calendar week, refit all four models and pair the 2024 replay with an independent resample of queue weeks. Entries are replicate means with 2.5th--97.5th percentiles; ``share'' is the fraction of replicates above zero. Where the conversion gain nearly closes the target gap (queue, 10\% capacity), the residual's refit distribution is right-skewed and the unresampled point (0.37) falls just below its 2.5th percentile; we read that residual as small, not as precisely estimated.
+\begin{center}\small\begin{tabular}{@{}llrrrr@{}}\toprule
+Source & Budget & Target gap & Feature gap & $J(\hat R_2)-J(\hat V)$ & Conversion\\\midrule
+Twitter & 5\% & 17.80 [3.73, 35.69] & 0.66 [-14.58, 11.77] & 17.14 [0.88, 36.30] & 9.54 [-6.46, 27.86]\\
+Twitter & 10\% & 12.57 [3.17, 26.13] & 0.90 [-6.11, 8.30] & 11.66 [1.92, 25.59] & 7.04 [-5.18, 20.83]\\
+Twitter & 20\% & 14.84 [7.14, 25.29] & 2.21 [-4.59, 10.79] & 12.63 [4.04, 22.02] & 10.43 [0.85, 20.92]\\
+Weibo & 5\% & 12.90 [4.56, 26.03] & 1.22 [-5.92, 9.05] & 11.68 [1.97, 23.29] & 1.84 [-14.37, 15.48]\\
+Weibo & 10\% & 10.83 [4.59, 20.53] & 1.48 [-2.97, 7.52] & 9.35 [2.40, 19.65] & 1.19 [-11.55, 14.72]\\
+Weibo & 20\% & 8.20 [3.46, 14.45] & 1.41 [-2.07, 6.08] & 6.79 [1.77, 13.34] & -0.79 [-13.03, 8.22]\\
+X & 2\% & 16.68 [15.42, 17.83] & 1.22 [0.79, 1.58] & 15.46 [14.34, 16.41] & 11.06 [3.60, 13.85]\\
+X & 5\% & 13.82 [13.13, 14.45] & 1.06 [0.76, 1.37] & 12.76 [12.01, 13.44] & 10.19 [5.50, 12.05]\\
+X & 10\% & 10.81 [10.40, 11.23] & 0.68 [0.50, 0.87] & 10.14 [9.67, 10.60] & 8.02 [4.28, 9.40]\\
+X & 20\% & 6.39 [6.10, 6.64] & 0.26 [0.18, 0.35] & 6.13 [5.82, 6.38] & 4.11 [1.20, 5.31]\\
+Queue & 2\% cap. & 14.99 [13.72, 17.93] & 7.42 [3.99, 11.49] & 7.56 [3.22, 13.02] & 5.48 [-8.23, 16.11]\\
+Queue & 10\% cap. & 8.88 [8.10, 9.67] & 0.78 [0.63, 1.15] & 8.10 [7.10, 8.85] & 8.51 [3.53, 8.99]\\
+\bottomrule\end{tabular}\end{center}
+Because every replicate refits the models and redraws ages, these intervals include training and decision-age variability that the conditional ranges of S2--S3 hold fixed. At the primary 10\% budget they are nonetheless narrower than the conditional ranges of the direct two-input-versus-terminal contrast in S2 ($[-2.42,29.35]$ and $[0.49,25.27]$), and exclude zero for both the target gap and that contrast. Queue entries are seed-0 point estimates with refit intervals.
+\subsection{Decision-age and clock sensitivity}
+C0 re-runs the main design with new seeds and draws (S2 reports the original run; the two differ by Monte Carlo variation in age draws and folds). C1 calibrates the matched clock with the half-life of \emph{all} cascades (label-free). C2 uses the raw 36-hour clock. C4 draws ages uniformly on $[0,H/2]$. C3 places each cascade's age at a fixed fraction $f$ of its own time to half its final size; this uses the future to place ages (never as an input) and is a mechanism check, not a deployable design. Means over 40 age draws at a 10\% budget; ``T$>$F'' is the share of draws with a larger target than feature gap.
+\begin{center}\small\begin{tabular}{@{}llrrrrrr@{}}\toprule
+& & \multicolumn{3}{c}{False subset} & \multicolumn{3}{c}{All cascades}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Source & Design & Target & Feature & T$>$F & Target & Feature & T$>$F\\\midrule
+Twitter & C0 matched (main design, re-run) & 12.26 & 1.33 & 100\% & 22.11 & 2.04 & 100\%\\
+Twitter & C1 all-cascade clock & 14.65 & 2.42 & 98\% & 20.61 & 2.21 & 100\%\\
+Twitter & C2 raw clock & 19.33 & 2.90 & 100\% & 24.56 & 2.55 & 100\%\\
+Twitter & C4 uniform ages & 8.72 & 1.37 & 98\% & 16.20 & 1.87 & 100\%\\
+Twitter & C3, $f=0.25$ & -0.01 & 1.34 & 20\% & 0.02 & 2.04 & 0\%\\
+Twitter & C3, $f=0.5$ & -0.02 & 2.16 & 0\% & 0.61 & 3.30 & 0\%\\
+Twitter & C3, $f=1$ & -0.03 & 19.83 & 0\% & -0.01 & 14.82 & 0\%\\
+Weibo & C0 matched (main design, re-run) & 10.36 & 0.44 & 100\% & 10.90 & 1.68 & 100\%\\
+Weibo & C1 all-cascade clock & 5.78 & 0.81 & 100\% & 8.79 & 1.67 & 100\%\\
+Weibo & C2 raw clock & 9.48 & 1.14 & 100\% & 10.38 & 1.69 & 100\%\\
+Weibo & C4 uniform ages & 6.81 & 2.35 & 95\% & 9.15 & 3.84 & 95\%\\
+Weibo & C3, $f=0.25$ & -0.11 & 0.84 & 2\% & -0.02 & 0.84 & 2\%\\
+Weibo & C3, $f=0.5$ & 0.10 & 2.99 & 0\% & 0.21 & 3.32 & 0\%\\
+Weibo & C3, $f=1$ & -0.00 & 5.46 & 0\% & -0.00 & 5.31 & 0\%\\
+\bottomrule\end{tabular}\end{center}
+Under every realistic clock (C0, C1, C2, C4) the target gap exceeds the feature gap in at least 95\% of draws. Under C3, remaining spread is close to a constant fraction of final size, so ranking by either target is nearly equivalent and the target gap disappears; at $f=1$ the age itself reveals each cascade's time scale, which inflates the value of the age input. The target gap therefore measures how unevenly review times fall across cascade life cycles.
+\subsection{Alternative value measures}
+The refit replicates of S10.1 (and, for the queue, the seed-0 models) are re-scored, without further refitting, by remaining reposts discounted with a 6- or 12-hour half-life (on the source's clock), by reposts in the next 6 hours only, and by top-decile precision against true remaining spread. Queue entries replay seed-0 models under the corresponding credit and greedy benchmark. Values at a 10\% budget or capacity.
+\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule
+Measure & Source & $\hat R$ & $\hat V$ & $\hat R_2$ & Target gap & Feature gap\\\midrule
+Remaining (main) & Twitter & 77.20 & 64.63 & 76.29 & 12.57 & 0.90\\
+Remaining (main) & Weibo & 82.01 & 71.18 & 80.53 & 10.83 & 1.48\\
+Remaining (main) & X & 92.97 & 82.16 & 92.30 & 10.81 & 0.68\\
+Remaining (main) & Queue & 96.37 & 87.49 & 95.59 & 8.88 & 0.78\\
+Discounted, 6 h & Twitter & 82.94 & 71.42 & 81.85 & 11.52 & 1.09\\
+Discounted, 6 h & Weibo & 87.01 & 77.85 & 85.66 & 9.16 & 1.35\\
+Discounted, 6 h & X & 95.26 & 86.26 & 94.70 & 9.01 & 0.56\\
+Discounted, 6 h & Queue & 97.94 & 90.28 & 97.32 & 7.66 & 0.62\\
+Discounted, 12 h & Twitter & 81.11 & 69.31 & 80.10 & 11.80 & 1.01\\
+Discounted, 12 h & Weibo & 85.10 & 75.32 & 83.66 & 9.78 & 1.44\\
+Discounted, 12 h & X & 94.31 & 84.52 & 93.70 & 9.79 & 0.62\\
+Discounted, 12 h & Queue & 97.42 & 89.28 & 96.75 & 8.14 & 0.67\\
+Next 6 h & Twitter & 83.85 & 72.80 & 82.55 & 11.06 & 1.30\\
+Next 6 h & Weibo & 88.12 & 79.88 & 86.79 & 8.24 & 1.33\\
+Next 6 h & X & 95.90 & 88.25 & 95.40 & 7.65 & 0.50\\
+Next 6 h & Queue & 97.70 & 90.87 & 97.13 & 6.83 & 0.57\\
+Top-decile precision & Twitter & 56.42 & 46.57 & 54.83 & 9.85 & 1.59\\
+Top-decile precision & Weibo & 57.73 & 44.49 & 55.75 & 13.24 & 1.98\\
+Top-decile precision & X & 81.24 & 65.03 & 80.28 & 16.22 & 0.96\\
+\bottomrule\end{tabular}\end{center}
+\subsection{Stronger learners and full-history inputs on X}
+Five decision-age draws on all 193,938 never-displayed posts with shared folds. ``Large'' is gradient boosting with up to 1,000 trees, learning rate .05, 63 leaves, minimum leaf size 20 and early stopping on a 10\% validation split. ``History'' adds 24 inputs: the counts in each of the last 16 bins and cumulative counts at 1, 2, 4, 8, 16, 32, 64 and 128 bins (capped at the decision bin).
+\begin{center}\small\begin{tabular}{@{}lrr@{}}\toprule Model & 2\% budget & 10\% budget\\\midrule
+GBT 200 iter, 11 inputs (paper) & 88.47 & 92.87\\
+GBT 200 iter, age + last-hour reposts & 87.20 & 92.14\\
+GBT up to 1000 iter, 63 leaves, early stopping, 11 inputs & 88.55 & 92.91\\
+GBT 200 iter, 11 inputs + 24 full-history inputs & 88.51 & 92.89\\
+large GBT on 35 inputs & 88.58 & 92.95\\
+large GBT on 2 inputs & 87.18 & 92.13\\
+large GBT terminal target on 35 inputs & 72.16 & 82.07\\
+Last-hour reposts & 86.46 & 90.96\\
+\bottomrule\end{tabular}\end{center}
+\paragraph{Sequence model.} A one-layer GRU (hidden size 32) reads the log-count of reposts in every 15-minute bin up to the decision bin (its output at bin $k$ depends only on bins $\le k$), concatenated with log age, log followers and verification, and predicts log1p remaining reposts (Adam, 8 epochs, mean squared error). It shares decision ages and folds with the boosted models it is compared with (2 draws).
+\begin{center}\small\begin{tabular}{@{}lrrrr@{}}\toprule Budget & GRU, full sequence & Full GBT ($\hat R$) & Two-input GBT ($\hat R_2$) & Last hour\\\midrule
+2\% & 87.93 & 88.38 & 87.21 & 86.45\\
+5\% & 89.99 & 90.46 & 89.37 & 88.45\\
+10\% & 92.53 & 93.03 & 92.21 & 91.00\\
+20\% & 96.17 & 96.25 & 96.03 & 95.13\\
+\bottomrule\end{tabular}\end{center}
+\subsection{Queue training-set and input sensitivity}
+Seed-0 models, constant $r$, no lag; values are \% of aligned greedy. ``Drop boundary'' retrains without the training posts whose 36-hour outcome windows reach 1 January 2024 (80,255 training posts remain). ``No author inputs'' removes follower and verification snapshots from the full models. All rows come from the reimplementation; its main-training row is within 0.6 points of the 2\% and 10\% columns of Table 2.
+\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule Variant & Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule
+Main training & 2\% & 93.11 & 78.12 & 83.60 & 85.68 & 91.76\\
+Main training & 5\% & 94.26 & 81.96 & 88.60 & 91.19 & 92.05\\
+Main training & 10\% & 96.37 & 87.49 & 96.00 & 95.59 & 94.77\\
+Main training & 20\% & 98.22 & 93.17 & 98.00 & 97.87 & 97.25\\
+Drop boundary & 2\% & 92.98 & 78.33 & 83.71 & 84.31 & 91.76\\
+Drop boundary & 5\% & 94.26 & 82.08 & 88.58 & 91.05 & 92.05\\
+Drop boundary & 10\% & 96.39 & 87.53 & 95.92 & 95.56 & 94.77\\
+Drop boundary & 20\% & 98.23 & 93.20 & 97.95 & 97.85 & 97.25\\
+No author inputs & 2\% & 92.68 & 78.44 & 83.21 & 85.68 & 91.76\\
+No author inputs & 5\% & 94.16 & 81.91 & 88.48 & 91.19 & 92.05\\
+No author inputs & 10\% & 96.32 & 87.42 & 95.86 & 95.59 & 94.77\\
+No author inputs & 20\% & 98.18 & 93.18 & 97.98 & 97.87 & 97.25\\
+\bottomrule\end{tabular}\end{center}
+\paragraph{Imputed post-display paths.} The 12.1\% of queue posts whose note was displayed use imputed no-note paths. We rebuild these paths with the original matching code, changing only the donor count (10, 20, 40; regression-corrected totals), dropping the correction (raw donor-mean totals) or using one random donor. Queue models are unchanged because they train on never-displayed posts. The $K=20$ rebuild reproduces the archived paths (largest absolute difference 0.11 reposts).
+\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule Paths & Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule
+Corrected, $K=10$ & 2\% & 93.00 & 78.15 & 83.60 & 84.69 & 91.65\\
+Corrected, $K=10$ & 10\% & 96.36 & 87.47 & 95.97 & 95.60 & 94.76\\
+Corrected, $K=20$ (main) & 2\% & 93.11 & 78.12 & 83.60 & 85.68 & 91.76\\
+Corrected, $K=20$ (main) & 10\% & 96.37 & 87.49 & 96.00 & 95.59 & 94.77\\
+Corrected, $K=40$ & 2\% & 93.12 & 78.18 & 83.66 & 85.65 & 91.78\\
+Corrected, $K=40$ & 10\% & 96.40 & 87.49 & 96.02 & 95.62 & 94.81\\
+Raw donor totals, $K=20$ & 2\% & 93.22 & 78.20 & 83.56 & 85.44 & 92.02\\
+Raw donor totals, $K=20$ & 10\% & 96.49 & 87.60 & 96.11 & 95.75 & 94.93\\
+Single donor & 2\% & 92.67 & 77.98 & 83.11 & 85.05 & 91.39\\
+Single donor & 10\% & 96.27 & 87.53 & 95.79 & 95.42 & 94.65\\
+\bottomrule\end{tabular}\end{center}
+\subsection{When does subtracting observed reposts suffice?}
+Since $\hat V-N=R+(\hat V-V)$, the converted score ranks by remaining spread plus the terminal forecast's error. We summarize that error relative to what remains by the median of $|\hat V-V|/\max(R,1)$ on held-out outcomes (cross-fitted for the cascade sources and X; for the queue, cross-fitted on pre-2024 training posts only, so no 2024 outcome is used). The conversion share is the conversion gain divided by the target gap at a 10\% budget or capacity, taken from refit-replicate means (queue: unresampled refit point); on the small false subsets these differ from the single-fit shares in Table 1 (Twitter 48\% there, Weibo 25\%) because single fits on these subsets are noisy (S10.1), but the ordering below does not change.
+\begin{center}\small\begin{tabular}{@{}lrr@{}}\toprule Setting & Error-to-remaining & Conversion share of target gap\\\midrule
+Queue (10\% capacity) & 0.50 & 96\%\\
+X (never displayed) & 0.52 & 74\%\\
+Twitter, all cascades & 0.62 & 71\%\\
+Twitter, false & 0.66 & 56\%\\
+Weibo, false & 1.10 & 11\%\\
+Weibo, all cascades & 1.20 & 2\%\\
+\bottomrule\end{tabular}\end{center}
+Across the 4 non-overlapping settings (X, queue, all Twitter, all Weibo; the false subsets are nested in the latter two) the Spearman correlation is -1.00, a descriptive pattern on few settings: the criterion was formulated after inspecting them, so we offer it as a heuristic rather than a validated threshold. Neither the share of spread still to come at review nor the tail weight of final sizes explains the pattern (X is as heavy-tailed as Weibo yet converts well); the relevant quantity is the forecast's absolute error at the scale of the remaining spread, which a practitioner can measure on historical outcomes before choosing between subtraction and retraining.
+\emph{Controlled test.} To test the heuristic away from the settings that suggested it, we inject known errors into terminal forecasts at matched decision ages on X, all Twitter and all Weibo cascades, under four error structures with $z\sim\mathcal N(0,1)$ and $\sigma\in\{0.05, 0.1, 0.2, 0.35, 0.5, 0.75, 1, 1.5, 2\}$ (3 draws each): i.i.d.\ $\hat V=V e^{\sigma z}$; error only on the unseen part, $\hat V=N+R e^{\sigma z}$; error shrinking as the cascade completes, $\hat V=V e^{\sigma z\sqrt{R/V}}$; and regression-style shrinkage, $\log(1+\hat V)=0.7\log(1+V)+0.3\,\overline{\log(1+V)}+\sigma z$. Each is scored at 2, 5, 10 and 20\% budgets (324 cells per structure). Recovery is the share of the terminal forecast's shortfall to the oracle that subtraction closes, $(J(\hat V-N)-J(\hat V))/(1-J(\hat V))$; entries are medians by ratio bin (--: no cells).
+\begin{center}\small\begin{tabular}{@{}lrrrr@{}}\toprule Error-to-remaining & i.i.d. & Unseen part & Age-scaled & Shrinkage\\\midrule
+0--0.25 & $96$\% & $98$\% & $97$\% & --\\
+0.25--0.5 & $88$\% & $65$\% & $86$\% & --\\
+0.5--0.75 & $61$\% & $15$\% & $66$\% & --\\
+0.75--1 & $62$\% & $-7$\% & $44$\% & --\\
+1--1.5 & $-4$\% & -- & $7$\% & $18$\%\\
+$\geq$ 1.5 & $-5$\% & -- & $-4$\% & $-71$\%\\
+Spearman & $-0.77$ & $-0.98$ & $-0.91$ & $0.02$\\\bottomrule\end{tabular}\end{center}
+Below a ratio of 0.25 subtraction closes at least 96\% of the shortfall under every structure; above 1 it closes at most 18\%. Between them recovery depends on how the error is structured: errors confined to the unseen part hurt sooner than i.i.d.\ or age-scaled errors. Shrinkage toward the mean, the typical failure of a log-target learner on large cascades, puts every cell above 1, where subtraction fails as the rule predicts (its within-structure correlation is therefore uninformative). The observed forecasts fall in the middle band (queue 0.50, X 0.52, Twitter 0.62; subtraction recovers most of the gap) and above 1 (Weibo 1.20; it recovers none). A practical rule: subtract when the historical ratio is below about 0.25, retrain when it reaches 1, and in between compare both on historical outcomes.
+\emph{Real forecasts.} The injected errors are synthetic. As an out-of-sample check on forecasts not used to formulate the rule, we score four real final-size forecasts (gradient boosting on log targets with the full or the two-input features, gradient boosting with a Poisson loss on raw counts, and the SEISMIC-style final popularity) on X (all posts and the 1--6 h and $\geq$6 h review strata, each normalized by its own oracle; one age draw), and on Twitter and Weibo (false and all cascades; 3 age draws, averaged), with the same ratio and recovery as above at a 10\% budget. Spearman correlation across the 28 cells: $-0.60$.
+\begin{center}\small\begin{tabular}{@{}llrr@{}}\toprule Setting & Forecast & Ratio & Recovery\\\midrule
+X, 1--6 h & GBT log & 0.50 & $8$\%\\
+X, all & GBT log & 0.52 & $48$\%\\
+X, $\geq$6 h & GBT log & 0.52 & $49$\%\\
+X, 1--6 h & SEISMIC-style & 0.60 & $13$\%\\
+X, 1--6 h & GBT log, two inputs & 0.61 & $-36$\%\\
+Twitter, all & GBT log & 0.63 & $35$\%\\
+Twitter, false & GBT log & 0.66 & $9$\%\\
+Twitter, all & GBT Poisson & 0.68 & $35$\%\\
+Twitter, false & GBT Poisson & 0.70 & $10$\%\\
+X, 1--6 h & GBT Poisson & 0.72 & $1$\%\\
+X, all & SEISMIC-style & 0.81 & $23$\%\\
+X, all & GBT Poisson & 0.90 & $42$\%\\
+X, $\geq$6 h & SEISMIC-style & 0.95 & $18$\%\\
+X, $\geq$6 h & GBT Poisson & 0.95 & $44$\%\\
+Twitter, false & SEISMIC-style & 1.06 & $23$\%\\
+Weibo, false & GBT log & 1.11 & $4$\%\\
+Weibo, all & GBT log & 1.22 & $-0$\%\\
+Twitter, all & SEISMIC-style & 1.34 & $23$\%\\
+Weibo, false & GBT Poisson & 1.81 & $1$\%\\
+Weibo, all & GBT Poisson & 1.94 & $4$\%\\
+X, all & GBT log, two inputs & 2.61 & $-24$\%\\
+Weibo, false & SEISMIC-style & 2.66 & $11$\%\\
+Twitter, false & GBT log, two inputs & 2.93 & $-71$\%\\
+Twitter, all & GBT log, two inputs & 2.95 & $-56$\%\\
+X, $\geq$6 h & GBT log, two inputs & 3.83 & $-72$\%\\
+Weibo, all & SEISMIC-style & 4.73 & $12$\%\\
+Weibo, false & GBT log, two inputs & 8.30 & $-107$\%\\
+Weibo, all & GBT log, two inputs & 9.85 & $-129$\%\\
+\bottomrule\end{tabular}\end{center}
+No real forecast reaches a ratio below 0.5, so the lower end of the rule is supported only by injected errors. Above 1, no real forecast recovers more than a quarter of its shortfall, confirming the retrain end. Between 0.5 and 1 recovery varies widely (it is lowest in the 1--6 h stratum, where few reposts have yet been observed), so the ratio there warns rather than decides.
+Evaluating all cascades instead of the false subsets raises the selected count at a 10\% budget from 58 to 214 (Twitter) and from 231 to 466 (Weibo). Refit intervals (300 replicates, matched clock):
+\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule Source & Target gap & Feature gap & $J(\hat R_2)-J(\hat V)$ & Conversion & Residual\\\midrule
+Twitter, all & 22.13 [17.18, 27.77] & 2.04 [-1.21, 5.69] & 20.09 [14.74, 26.13] & 15.75 [10.12, 21.83] & 6.38 [3.13, 10.16]\\
+Weibo, all & 11.16 [6.25, 19.15] & 2.08 [-1.54, 7.16] & 9.08 [3.73, 15.89] & 0.23 [-8.76, 10.65] & 10.94 [4.63, 19.06]\\
+\bottomrule\end{tabular}\end{center}
+\subsection{A published final-popularity predictor, the full $2\times2$ design and the value of past exposure}
+\emph{SEISMIC-style estimator.} Following SEISMIC (Zhao et al., KDD 2015), infectiousness at the decision age $t$ is $p_t=N(t)/\sum_i\Phi(t-t_i)$ over observed reposts $t_i$, with the power-law memory kernel $\phi(s)=c_0$ for $s\le s_0$ and $c_0(s/s_0)^{-(1+\theta)}$ after ($s_0=5$ minutes on X's clock, rescaled like the horizon; $\theta=0.242$), and expected further first-generation reposts are $p_t\sum_i[\Phi(H-t_i)-\Phi(t-t_i)]$. SEISMIC's published output is final popularity, $N(t)$ plus expected further reposts as $H\to\infty$. Per-repost follower counts are not available, so every repost has unit exposure and the branching correction is dropped; the estimator needs no training and no target choice. \emph{Two-input terminal model} $\hat V_2$ completes the target-by-input design. \emph{Value of past exposure:} rules are re-scored with value $R+\alpha N(t)$, where $\alpha$ is the worth of an already-made repost relative to a future one. Means over 20 (Twitter/Weibo) and 3 (X) decision-age draws at a 10\% budget.
+\begin{center}\small\begin{tabular}{@{}lrrrrrrr@{}}\toprule Setting & $\hat R$ & $\hat V$ & $\hat R_2$ & $\hat V_2$ & SEISMIC remaining & SEISMIC final & Last hour\\\midrule
+Twitter, false & 74.74 & 63.03 & 73.70 & 65.76 & 73.63 & 53.96 & 74.28\\
+Twitter, all & 80.88 & 58.81 & 78.88 & 65.67 & 76.60 & 48.79 & 78.95\\
+Weibo, false & 83.02 & 72.30 & 82.19 & 76.42 & 79.39 & 68.44 & 82.93\\
+Weibo, all & 83.80 & 72.33 & 82.07 & 77.09 & 80.28 & 67.75 & 83.05\\
+X & 92.94 & 82.11 & 92.26 & 85.03 & 86.89 & 70.51 & 91.07\\
+\bottomrule\end{tabular}\end{center}
+The target change matters within the point-process estimator itself: ranking by its final-popularity output instead of its own expected remaining spread costs 11--20 points. Truncating the final output at the value horizon $H$ instead of $H\to\infty$ changes these values by at most 0.2 points, so the gap is not a horizon mismatch. It also matters at both input levels: $\hat R_2-\hat V_2$ is positive in every setting. A terminal model with only two inputs beats the ten-input terminal model, because richer inputs let it reproduce the observed prefix that the terminal target rewards.
+\begin{center}\small\begin{tabular}{@{}lrrrrrrrr@{}}\toprule $\alpha$ & 0.0 & 0.05 & 0.1 & 0.2 & 0.3 & 0.5 & 0.75 & 1.0\\\midrule
+Twitter, false: $\hat R-\hat V$ & 11.7 & 7.8 & 4.3 & -1.7 & -6.3 & -12.8 & -17.9 & -21.2\\
+Weibo, false: $\hat R-\hat V$ & 10.7 & 7.7 & 5.1 & 0.6 & -2.9 & -8.0 & -12.2 & -15.1\\
+X: $\hat R-\hat V$ & 10.8 & 8.4 & 6.2 & 2.4 & -0.8 & -5.7 & -9.9 & -12.8\\
+\bottomrule\end{tabular}\end{center}
+Final-size ranking overtakes remaining-spread ranking only when an already-made repost is worth roughly a fifth to a quarter of a future one. \emph{Decision-age strata on X} (10\% budget within stratum): for reviews at 1--6 hours (31215 posts per draw) the target gap is 1.76 points and the feature gap 1.22; at 6 hours or later (162722 posts) they are 11.91 and 0.37. No X review age falls below one hour under the empirical delay distribution. The gap grows with review age, as expected when more of the final size has already been observed.
+\subsection{Target-specific tuning and observed-path queues}
+\emph{Tuning.} On X, each model is tuned for its own target over 36 settings (leaves 15--127, learning rate .03--.15, minimum leaf 20--200, up to 1,000 trees with early stopping), selected by validation error on an inner 80/20 split of training rows, then cross-fitted (2 draws). Values at a 10\% budget: $\hat R$ 92.98, $\hat V$ 82.33, $\hat R_2$ 92.23, $\hat V_2$ 84.98, $\hat V-N$ 90.80, last hour 91.04; target gap 10.65 and feature gap 0.74 points.
+\emph{Observed-path queue.} Replaying only the 91,848 queue posts that never had a displayed note (no imputed paths), with the same seed-0 models:
+\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule
+2\% & 93.48 & 78.57 & 81.94 & 86.57 & 92.23\\
+5\% & 95.44 & 82.98 & 94.80 & 93.50 & 93.47\\
+10\% & 96.76 & 87.66 & 96.33 & 95.94 & 95.27\\
+20\% & 98.42 & 93.49 & 98.20 & 98.14 & 97.56\\
+\bottomrule\end{tabular}\end{center}
+\emph{Note effect decaying with post age.} If a displayed note's effect halves every 6, 12 or 24 hours of post age at service (credit $=$ remaining spread $\times 0.5^{\text{age}/h}$; aligned greedy uses the same credit), seed-0 queue values are:
+\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule Half-life & Capacity & $\hat R$ & $\hat V$ & $\hat V-N$ & $\hat R_2$ & Last hour\\\midrule
+6 h & 2\% & 82.60 & 63.87 & 71.40 & 68.36 & 84.75\\
+6 h & 10\% & 90.08 & 76.73 & 90.70 & 88.47 & 89.71\\
+12 h & 2\% & 88.28 & 70.17 & 77.70 & 77.30 & 88.47\\
+12 h & 10\% & 93.59 & 81.67 & 93.77 & 92.35 & 92.35\\
+24 h & 2\% & 91.00 & 73.99 & 80.87 & 81.78 & 90.32\\
+24 h & 10\% & 95.19 & 84.51 & 95.10 & 94.17 & 93.65\\
+\bottomrule\end{tabular}\end{center}
+Decaying effects widen the target gap (late service of a large post is worth less) and leave the feature gap small at 10\% capacity; at 2\% capacity last-hour reposts beat the full model for 6- and 12-hour half-lives and trail it by 0.7 points for 24 hours, reinforcing that tight capacity favours the raw signal.
+\emph{Temporal validation.} Instead of shuffled cross-fitting, X posts are cut into creation-time quintiles; for each of the last four, all models are trained on earlier quintiles only (3 age draws, 12 splits). Values at a 10\% budget: $\hat R$ 92.88, $\hat V$ 81.88, $\hat R_2$ 92.21, $\hat V-N$ 90.44, last hour 91.04; target gap 11.00 (smallest split 9.38) and feature gap 0.67 points.
+\emph{Loss of the two-input queue model.} Refitting the two-input remaining model with a Poisson loss on raw counts (other rules unchanged, seed 0) gives, at 2/5/10/20\% capacity, 86.88, 91.16, 95.54, 97.85. Last-hour reposts reach 91.76, 92.05, 94.77, 97.25 at the same capacities.
